@@ -283,3 +283,22 @@ Libraries (npm registry "latest")
 3. Get the CBIC notification number for the 24 Sept 2026 edible-oil duty change, and the current BCD on phones.
 4. Open the Apple PER PDF, the Cocoa Barometer 2025, the IEA GEVO battery chapter and one T-shirt LCA by hand, and record quotes.
 5. Confirm CORS for OWID CSV endpoints (not verified; plan is build-time snapshot regardless).
+
+---
+
+## 17. Addendum (2026-12-24, later the same day): from 8 objects to any product
+
+The owner changed the scope after this document was written. The decisions below supersede sections 7, 9 and 13 where they conflict.
+
+1. **Live data at runtime.** Frankfurter v2 (FX) and the World Bank Indicators API (CPI) are fetched in the browser. Neither needs a key, and both send CORS `*` (checked with curl). Every value is stamped "Live" or "Snapshot · as of <date>". Committed snapshots are the fallback. A weekly GitHub Actions cron refreshes FX, CPI and the Pink Sheet.
+2. **Layered estimation engine for any product.** Search accepts any product. For each stage of the price, the engine takes the best available layer:
+   - (a) curated dossier figures in `data/ledger/`;
+   - (b) live product data: Open Food Facts ingredients × Pink Sheet prices, Wikidata facts, and page-verified facts and India shopping prices from the AI gateway;
+   - (c) industry baselines in `data/industry/`, built from India's Supply and Use Tables (MoSPI), US BEA input-output and margin tables, and US EPA USEEIO;
+   - (d) Unavailable.
+
+   The UI shows the layer for every stage. This replaces the "archetype pages with only Unavailable figures" idea in section 7. Archetype keyword lists remain as a fallback map from a query to a product group.
+3. **AI is allowed where it helps.** This changes section 11 #12 and section 13. The site works fully without AI. When the shared Supabase gateway is configured, it identifies products from text, photos or barcodes. AI output is labelled "AI guess, not verified" and Illustrative. A gateway fact becomes Verified only when the gateway re-fetched the cited page and found the quote and value on it. Photos are resized in the browser, and the privacy notice says free AI tiers may use inputs to improve their services.
+4. **Stack.** Astro 7 + TypeScript + Svelte 5 islands. Reasons are in `BUILD_LOG.md`.
+5. **Verification outcomes for section 16** are recorded in `BUILD_LOG.md`. The notes and government texts are in `research/verification-notes/`.
+6. **Editorial assumptions.** A figure that is our own stated assumption (for example "FX share of Indian milk ≈ 0%") may stand without an outside source only if it is labelled Illustrative and its notes say it is an assumption.

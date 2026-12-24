@@ -50,11 +50,12 @@
 
 <style>
   .story { display: grid; gap: 2rem; }
+  .story > * { min-width: 0; }
   @media (min-width: 900px) { .story { grid-template-columns: 1fr 1fr; gap: 4rem; } }
   .graphic { position: sticky; top: 64px; z-index: 2; background: var(--paper); padding-block: .6rem; }
   @media (min-width: 900px) { .graphic { top: 0; height: 100vh; display: grid; align-items: center; background: transparent; } }
   .g-inner { width: 100%; }
-  .stack { display: flex; height: 120px; gap: 2px; border: 1px solid var(--ink); padding: 2px; background: var(--card); }
+  .stack { display: flex; height: 120px; gap: 2px; border: 1px solid var(--ink); padding: 2px; background: var(--card); overflow: hidden; }
   @media (min-width: 900px) { .stack { flex-direction: column; height: 62vh; } }
   .seg { display: flex; justify-content: space-between; align-items: center; gap: .4rem; padding: .2rem .5rem; overflow: hidden; font-size: .78rem; transition: opacity .5s, transform .6s var(--ease), box-shadow .4s; min-width: 0; min-height: 0; }
   @media (max-width: 899px) { .seg { flex-direction: column; justify-content: center; writing-mode: vertical-rl; transform: rotate(180deg); font-size: .66rem; } .seg.hl { transform: rotate(180deg) scale(1.04); } }
