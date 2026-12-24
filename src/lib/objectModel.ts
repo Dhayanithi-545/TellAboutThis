@@ -41,7 +41,13 @@ export function buildDrivers(meta: MetaLike, records: FigureRecord[], bd: Breakd
   const row = (s: string) => bd.rows.find((r) => r.stage === s && r.mid != null);
 
   return meta.drivers.map((d) => {
-    const recs = driverShares(records, d.key).filter((r) => r.label !== 'unavailable');
+    let recs = driverShares(records, d.key).filter((r) => r.label !== 'unavailable');
+    // Several commodity records (e.g. cocoa and other ingredients): keep the one for this driver's series.
+    if (recs.length > 1) {
+      const word = (d.series ?? '').split('_')[0];
+      const match = recs.filter((r) => r.series === d.series || (word && (r.id.includes(word) || r.metric.includes(word))));
+      recs = match.length ? match.slice(0, 1) : recs.slice(0, 1);
+    }
     let shareLow: number | null = null;
     let shareHigh: number | null = null;
     let label: Label = 'unavailable';

@@ -1,0 +1,38 @@
+---
+import Base from '../../layouts/Base.astro';
+import { rawIndustries } from '../../lib/data';
+import { familyOf } from '../../lib/site';
+import { url } from '../../lib/url';
+const groups = rawIndustries();
+const fams = new Map<string, typeof groups>();
+for (const g of groups) { const f = familyOf(g.id); if (!fams.has(f)) fams.set(f, []); fams.get(f)!.push(g); }
+---
+<Base title="Product groups" description="Industry-average price breakdowns for every product group, from national input-output tables, labelled as calculated estimates.">
+  <section class="wrap section first">
+    <p class="eyebrow">Layer 1 · Industry baselines</p>
+    <h1 class="h">Every product belongs to a group</h1>
+    <p class="lede">When we have no curated dossier, we start from how the whole industry spends its money: materials, labour, energy, transport, margins and tax. These are averages for the group, not any single product, and they are labelled as such.</p>
+    {groups.length === 0 && <p class="card pad">Industry baselines are being prepared. Until then, open a curated dossier from the <a href={url('objects')}>objects page</a>.</p>}
+    {[...fams.entries()].map(([f, gs]) => (
+      <div class="fam">
+        <h2 class="h2">{f}</h2>
+        <ul class="grid">
+          {gs.map((g) => (
+            <li><a class="tile" href={url(`categories/${g.id}`)}><span class="nm">{g.name}</span><span class="small muted">{(g.aliases ?? g.keywords ?? []).slice(0, 4).join(' · ')}</span></a></li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </section>
+</Base>
+<style>
+  .first { border-top: 0; }
+  .h { font-size: var(--step-3); }
+  .pad { padding: 1rem 1.2rem; }
+  .fam { margin-top: 2.5rem; }
+  .h2 { font-size: var(--step-1); font-family: var(--f-mono); text-transform: uppercase; letter-spacing: .1em; border-bottom: 2px solid var(--ink); padding-bottom: .4rem; }
+  .grid { list-style: none; padding: 0; display: grid; gap: .8rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+  .tile { display: grid; gap: .2rem; padding: .9rem 1rem; border: 1px solid var(--rule); background: var(--card); text-decoration: none; height: 100%; transition: border-color .2s, transform .2s var(--ease); }
+  .tile:hover { border-color: var(--ink); transform: translateY(-2px); color: inherit; }
+  .nm { font-family: var(--f-display); font-size: 1.1rem; line-height: 1.2; }
+</style>

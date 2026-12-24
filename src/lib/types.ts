@@ -24,7 +24,7 @@ export interface FigureRecord {
   currency: string;
   label: Label;
   confidence: Confidence;
-  source: Source;
+  source: Source | null;
   quote: string;
   locator: string;
   accessed: string;

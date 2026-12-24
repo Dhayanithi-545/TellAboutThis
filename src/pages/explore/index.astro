@@ -1,0 +1,45 @@
+---
+import Base from '../../layouts/Base.astro';
+import Explore from '../../islands/Explore.svelte';
+import { rawIndustries } from '../../lib/data';
+import { OBJECTS } from '../../content/catalog';
+import { url } from '../../lib/url';
+import { ISSUE_REQUEST } from '../../lib/site';
+const groups = rawIndustries();
+---
+<Base title="Explore any product" description="Type or photograph any product to see where its price goes: curated dossiers first, then product data, then industry averages, every figure labelled.">
+  <section class="wrap section first">
+    <p class="eyebrow">Any product</p>
+    <h1 class="h">What’s inside the price of…</h1>
+    <p class="lede">We match your product to a curated dossier if we have one, add facts from open product databases and live prices where available, and fill the rest with industry averages from national input-output tables. Every stage says which layer it came from.</p>
+    <div class="tool"><Explore client:load base={url()} issueUrl={ISSUE_REQUEST} /></div>
+    <noscript>
+      <div class="card nojs">
+        <p><strong>Live lookup needs JavaScript.</strong> Without it you can still open a curated dossier or a product-group page below.</p>
+      </div>
+    </noscript>
+  </section>
+  <section class="wrap section">
+    <h2 class="h2">Or browse</h2>
+    <div class="cols">
+      <div>
+        <h3>Curated dossiers</h3>
+        <ul>{OBJECTS.map((o) => <li><a href={url(`objects/${o.slug}`)}>{o.name}</a></li>)}</ul>
+      </div>
+      <div>
+        <h3>Product groups ({groups.length})</h3>
+        <ul class="groups">{groups.map((g) => <li><a href={url(`categories/${g.id}`)}>{g.name}</a></li>)}</ul>
+      </div>
+    </div>
+  </section>
+</Base>
+<style>
+  .first { border-top: 0; }
+  .h { font-size: var(--step-3); }
+  .tool { margin-top: 2rem; }
+  .nojs { padding: 1rem 1.2rem; margin-top: 1rem; }
+  .cols { display: grid; gap: 2rem; }
+  @media (min-width: 800px) { .cols { grid-template-columns: 1fr 2fr; } .groups { columns: 2; } }
+  ul { padding-left: 1.1rem; }
+  li { margin: .25rem 0; }
+</style>

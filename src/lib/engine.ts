@@ -131,8 +131,14 @@ export function recompute(records: FigureRecord[]): { id: string; stated: number
     .map((r) => ({ id: r.id, stated: lk(r.id), computed: evaluateFormula(r.formula as string, lk) }));
 }
 
+/** The share record for a stage. If a ledger has several (a total and its parts), the largest is the stage total. */
 function shareRecord(records: FigureRecord[] | undefined, stage: PriceStage) {
-  return records?.find((r) => r.stage === stage && r.metric === SHARE_METRIC);
+  const all = (records ?? []).filter((r) => r.stage === stage && r.metric === SHARE_METRIC);
+  if (all.length <= 1) return all[0];
+  const avail = all.filter((r) => r.label !== 'unavailable');
+  if (!avail.length) return all[0];
+  const mid = (r: FigureRecord) => { const [lo, hi] = figureRange(r); return ((lo ?? 0) + (hi ?? 0)) / 2; };
+  return avail.reduce((a, b) => (mid(b) > mid(a) ? b : a));
 }
 
 function rowFromFigure(stage: PriceStage, f: FigureRecord, layer: Layer): StageRow {

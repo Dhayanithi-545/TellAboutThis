@@ -1,0 +1,66 @@
+---
+import Base from '../../layouts/Base.astro';
+import Waterfall from '../../islands/Waterfall.svelte';
+import Simulator from '../../islands/Simulator.svelte';
+import LiveBar from '../../islands/LiveBar.svelte';
+import FigureTable from '../../components/FigureTable.astro';
+import FactoryCost from '../../components/FactoryCost.astro';
+import LabelBadge from '../../components/LabelBadge.astro';
+import { rawIndustries, gstForGroup } from '../../lib/data';
+import { toProfile } from '../../lib/industry';
+import { buildBreakdown } from '../../lib/engine';
+import { buildDrivers } from '../../lib/objectModel';
+import { seriesForGroup } from '../../lib/explore';
+import { OBJECTS } from '../../content/catalog';
+import { ledgers } from '../../lib/data';
+import { url } from '../../lib/url';
+import { ISSUE_REQUEST } from '../../lib/site';
+
+export function getStaticPaths() {
+  return rawIndustries().map((g) => ({ params: { id: g.id } }));
+}
+const raw = rawIndustries().find((g) => g.id === Astro.params.id)!;
+const tax = gstForGroup(raw.id);
+const profile = toProfile(raw, tax?.gst_rate ?? 0);
+const gst = tax ? { rate: tax.gst_rate, label: (tax.label ?? 'verified') as 'verified', source: tax.source.title } : null;
+const bd = buildBreakdown({ industry: profile, gst });
+const s = seriesForGroup(raw.id);
+const drivers = buildDrivers({ drivers: [
+  ...(s ? [{ key: 'commodity' as const, name: s.name, series: s.series, explain: '' }] : []),
+  { key: 'fx' as const, name: 'USD/INR', explain: '' },
+  { key: 'freight' as const, name: 'Fuel & freight', explain: '' },
+  { key: 'disruption' as const, name: 'Disruption shock', explain: '' },
+] }, [], bd);
+const dossiers = OBJECTS.filter((o) => (ledgers().get(o.slug) ?? []).some((r) => (r as { industry?: string }).industry === raw.id));
+---
+<Base title={raw.name} description={`Industry-average price breakdown for ${raw.name}: materials, labour, margins and tax, from input-output tables.`}>
+  <section class="wrap section first">
+    <p class="eyebrow"><a href={url('categories')}>Product groups</a> / Industry baseline</p>
+    <h1 class="h">{raw.name}</h1>
+    <p class="lede">{raw.disclaimer ?? 'Industry average, not this exact product.'} Use it to understand the typical structure of prices in this group; a specific product can differ a lot.</p>
+    {dossiers.length > 0 && <p>Curated dossier{dossiers.length > 1 ? 's' : ''} in this group: {dossiers.map((d, i) => <>{i ? ', ' : ''}<a href={url(`objects/${d.slug}`)}>{d.name}</a></>)}</p>}
+    <p class="small muted">Covers: {(raw.aliases ?? raw.keywords ?? []).join(', ')}</p>
+    <div class="no-print"><LiveBar client:idle /></div>
+  </section>
+  <section class="wrap section">
+    <p class="layers small"><span class="mono">This breakdown:</span> {bd.summary}.</p>
+    <Waterfall client:visible rows={bd.rows} remainder={bd.remainder} anchor={null} id="wf-cat" />
+    <p class="small">Tax rule: {tax ? <><LabelBadge label={tax.label ?? 'verified'} compact /> GST {tax.gst_rate}% · <a href={tax.source.url} rel="noopener">{tax.notification ?? tax.source.title}</a>{tax.conditions ? ` (${tax.conditions})` : ''}</> : <><LabelBadge label="unavailable" compact /> No GST rate mapped to this group yet; the taxes stage is left out.</>}</p>
+    {raw.notes && <p class="small muted">{raw.notes}</p>}
+  </section>
+  <section class="wrap section">
+    <h2>What moves prices in this group</h2>
+    <Simulator client:visible drivers={drivers} gst={tax?.gst_rate ?? 0} gstLabel={tax ? 'verified' : 'unavailable'} objectName={raw.name} />
+  </section>
+  <section class="wrap section">
+    <h2>Figures behind this page</h2>
+    <FigureTable records={profile.records} caption={`${raw.name} baseline figures`} showStage />
+    <p class="small no-print"><a class="btn" href={`${ISSUE_REQUEST}&title=${encodeURIComponent('Product request: ' + raw.name)}`} rel="noopener">Request a curated dossier</a></p>
+  </section>
+  <section class="wrap section"><FactoryCost /></section>
+</Base>
+<style>
+  .first { border-top: 0; }
+  .h { font-size: var(--step-3); }
+  .layers { padding: .5rem .8rem; border-left: 3px solid var(--accent); background: var(--paper-2); margin-bottom: 1.2rem; }
+</style>

@@ -1,6 +1,215 @@
 ---
 import Base from '../layouts/Base.astro';
+import Glyph from '../components/Glyph.astro';
+import LabelBadge from '../components/LabelBadge.astro';
+import Search from '../islands/Search.svelte';
+import LiveBar from '../islands/LiveBar.svelte';
+import { OBJECTS } from '../content/catalog';
+import { ledgerFor, rawIndustries, snapshots } from '../lib/data';
+import { buildBreakdown, gstFromRecords } from '../lib/engine';
+import { searchDocs } from '../lib/searchDocs';
+import { LABELS, LABEL_TEXT } from '../lib/labels';
+import { url } from '../lib/url';
+import { fmtMonth } from '../lib/format';
+
+const docs = searchDocs(rawIndustries());
+const choc = ledgerFor('chocolate-bar');
+const hero = buildBreakdown({ dossier: choc, gst: gstFromRecords(choc) });
+const heroRows = hero.rows.filter((r) => r.mid != null);
+const counts = (slug: string) => {
+  const rs = ledgerFor(slug);
+  return Object.fromEntries(LABELS.map((l) => [l, rs.filter((r) => r.label === l).length])) as Record<string, number>;
+};
+type S = { name: string; unit: string; change_12m_pct: number; latest: { month: string; value: number } };
+const series = snapshots.commodities.series as Record<string, S>;
+const movers = ['cocoa', 'coffee_arabica', 'cotton', 'palm_oil', 'sugar', 'copper', 'aluminium', 'crude_oil', 'natural_rubber']
+  .filter((k) => series[k]).map((k) => ({ k, ...series[k] }));
+const edition = snapshots.commodities.edition;
+const latestMonth = movers[0]?.latest.month;
+const groupsCount = rawIndustries().length;
 ---
 <Base title="Tell About This">
-  <section class="wrap section"><p class="eyebrow">Scaffold</p><h1>The Price of Everything</h1></section>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">An atlas of everyday prices · India &amp; the world</p>
+        <h1>What’s <em>really</em> inside the price of things.</h1>
+        <p class="lede">Search any product and follow its money from raw material to your hands: who earns what, what moves the price, and what nobody discloses. Every figure carries its source and one of four labels.</p>
+        <div class="search-wrap"><Search client:load docs={docs} base={url()} /></div>
+        <p class="chips small">
+          <span class="muted">Try</span>
+          <a href={url('objects/chocolate-bar')}>Chocolate bar</a>
+          <a href={url('objects/cotton-tshirt')}>T-shirt</a>
+          <a href={url('objects/smartphone')}>Smartphone</a>
+          <a href={url('explore?q=Tesla%20Model%203')}>Tesla Model 3</a>
+          <a href={url('explore?q=wooden%20chair')}>Wooden chair</a>
+          <a href={url('explore?q=Dairy%20Milk')}>Dairy Milk</a>
+        </p>
+      </div>
+      <figure class="note" aria-labelledby="note-cap">
+        <div class="note-paper">
+          <div class="note-top"><span class="mono">₹100</span><span class="mono small">A chocolate bar, split</span></div>
+          <div class="strips">
+            {heroRows.map((r, i) => (
+              <div class={`strip strip-${r.label}`} style={`--h:${r.mid}; --i:${i}`}>
+                <span class="s-name">{r.name}</span><span class="s-val mono">₹{(r.mid as number).toFixed(1)}</span>
+              </div>
+            ))}
+          </div>
+        </div>
+        <figcaption id="note-cap" class="small muted">Shares of a plain milk-chocolate bar's price, from the FAO/BASIC value-chain study as recorded in our ledger. Hatched = <LabelBadge label="illustrative" compact /> <a href={url('objects/chocolate-bar')}>See the dossier</a></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="labels-band">
+    <div class="wrap labels">
+      {LABELS.map((l) => (
+        <div class="lab"><LabelBadge label={l} /><p class="small">{LABEL_TEXT[l].definition}</p></div>
+      ))}
+    </div>
+  </section>
+
+  <section class="wrap section" id="dossiers">
+    <div class="section-head">
+      <span class="num-index">Dossiers</span>
+      <h2>Eight objects, taken apart</h2>
+      <p class="lede">Hand-checked ledgers with a source and quote for every figure. The bar under each plate shows how much of it is verified.</p>
+    </div>
+    <ul class="grid">
+      {OBJECTS.map((o, i) => {
+        const c = counts(o.slug);
+        const tot = Object.values(c).reduce((a, b) => a + b, 0);
+        return (
+          <li data-reveal style={`--hue:${o.hue}; transition-delay:${i * 50}ms`}>
+            <a class="tile" href={url(`objects/${o.slug}`)}>
+              <span class="tile-plate"><Glyph name={o.glyph} size={96} /></span>
+              <span class="tile-name">{o.name}</span>
+              <span class="small muted">{o.kicker}</span>
+              <span class="meter" aria-label={`${c.verified} verified, ${c.calculated} calculated, ${c.illustrative} illustrative, ${c.unavailable} unavailable figures`}>
+                {LABELS.map((l) => c[l] > 0 && <span class={`m m-${l}`} style={`flex:${c[l]}`}></span>)}
+                {tot === 0 && <span class="m m-unavailable" style="flex:1"></span>}
+              </span>
+              <span class="small mono muted">{tot ? `${tot} figures · ${c.verified} verified` : 'Ledger in progress'}</span>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+
+  <section class="section markets">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="num-index">Markets</span>
+        <h2>What moved in the last 12 months</h2>
+        <p class="muted">World prices, {fmtMonth(movers[0]?.year_ago?.month ?? latestMonth ?? '2026-01')} to {latestMonth ? fmtMonth(latestMonth) : ''}. World Bank Pink Sheet ({edition}), refreshed weekly. These feed the price simulators.</p>
+      </div>
+      <ul class="movers">
+        {movers.map((m) => (
+          <li class={m.change_12m_pct >= 0 ? 'up' : 'down'}>
+            <span class="mv-name">{m.name}</span>
+            <span class="mv-pct num">{m.change_12m_pct >= 0 ? '▲' : '▼'} {Math.abs(m.change_12m_pct).toFixed(1)}%</span>
+            <span class="small muted num">{m.latest.value} {m.unit}</span>
+          </li>
+        ))}
+      </ul>
+      <div class="fxrow"><LiveBar client:idle /></div>
+    </div>
+  </section>
+
+  <section class="wrap section" id="how">
+    <div class="section-head">
+      <span class="num-index">Method</span>
+      <h2>Three layers, best first</h2>
+    </div>
+    <ol class="layers">
+      <li><span class="ln mono">1</span><h3>Curated dossier</h3><p>For our launch objects: figures we opened and quoted from the source page. Highest quality; overrides everything else.</p></li>
+      <li><span class="ln mono">2</span><h3>Product data</h3><p>Facts about the exact product from open databases (Open Food Facts, Wikidata) and live prices where available, recomputed against world commodity prices.</p></li>
+      <li><span class="ln mono">3</span><h3>Industry average</h3><p>For everything else: how the product's industry spends money, from India's supply-use tables and US input-output accounts, covering {groupsCount || 'dozens of'} product groups. Clearly labelled as an average, never as this product.</p></li>
+    </ol>
+    <p><a class="btn" href={url('explore')}>Explore any product →</a> <a class="btn ghost" href={url('methodology')}>Read the methodology</a></p>
+  </section>
+
+  <section class="section stories">
+    <div class="wrap story-grid">
+      <a class="story" href={url('objects/cotton-tshirt/story')} style="--hue:#a33a2a">
+        <span class="eyebrow">Story</span><span class="st-title">How a basic T-shirt is priced</span><span class="small">Follow a basic tee from a cotton field to a shop rail.</span>
+      </a>
+      <a class="story" href={url('objects/chocolate-bar/story')} style="--hue:#7a3b22">
+        <span class="eyebrow">Story</span><span class="st-title">Who gets paid when you buy chocolate</span><span class="small">From a cocoa farm in West Africa to the checkout counter.</span>
+      </a>
+    </div>
+  </section>
 </Base>
+
+<style>
+  .hero { padding-block: clamp(32px, 7vw, 96px) clamp(40px, 6vw, 80px); overflow: hidden; }
+  .hero-grid { display: grid; gap: 3rem; align-items: center; }
+  @media (min-width: 980px) { .hero-grid { grid-template-columns: 1.25fr 1fr; } }
+  .hero h1 { font-size: clamp(2.6rem, 1.6rem + 4.6vw, 5.6rem); line-height: .98; max-width: 12ch; }
+  .hero h1 em { font-style: italic; color: var(--accent-ink); font-variation-settings: 'opsz' 144, 'SOFT' 100, 'WONK' 1; }
+  .search-wrap { margin-top: 2rem; max-width: 640px; }
+  .chips { display: flex; flex-wrap: wrap; gap: .4rem .9rem; margin-top: 1.2rem; }
+  .chips a { text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .chips a:hover { border-color: var(--accent); }
+
+  .note { margin: 0; justify-self: center; width: min(420px, 100%); }
+  .note-paper { background: var(--card); border: 1px solid var(--ink); padding: 1rem; box-shadow: 10px 10px 0 color-mix(in srgb, var(--ink) 85%, transparent); transform: rotate(-1.5deg); position: relative;
+    background-image: repeating-linear-gradient(0deg, transparent 0 11px, color-mix(in srgb, var(--rule) 30%, transparent) 11px 12px); }
+  .note-top { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--ink); padding-bottom: .5rem; margin-bottom: .6rem; }
+  .note-top .mono:first-child { font-size: 2rem; font-weight: 500; }
+  .strips { display: flex; flex-direction: column; height: 360px; gap: 3px; }
+  .strip { flex: var(--h) 1 0; min-height: 22px; display: flex; justify-content: space-between; align-items: center; padding: 0 .6rem; font-size: .8rem; border: 1px solid var(--ink); }
+  :global(.js) .strip { animation: tear .9s var(--ease) both; animation-delay: calc(300ms + var(--i) * 120ms); }
+  @keyframes tear { from { transform: translateX(-30px) rotate(-2deg); opacity: 0; } to { transform: none; opacity: 1; } }
+  .strip-verified { background: var(--ink); color: var(--paper); }
+  .strip-calculated { box-shadow: inset 0 0 0 2px var(--indigo); }
+  .strip-illustrative { background: repeating-linear-gradient(-45deg, color-mix(in srgb, var(--accent) 22%, var(--card)) 0 3px, var(--card) 3px 7px); }
+  .s-name { font-weight: 600; }
+  .note figcaption { margin-top: 1.4rem; }
+
+  .labels-band { background: var(--ink); color: var(--paper); padding-block: 2rem; }
+  .labels { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .labels-band :global(.lbl) { color: var(--paper); }
+  .labels-band :global(.lbl-illustrative) { color: #ff9b84; }
+  .labels-band :global(.lbl-calculated) { color: #b9c4ff; }
+  .labels-band :global(.lbl-unavailable) { color: #b3aa96; }
+  .lab p { margin: .6rem 0 0; color: color-mix(in srgb, var(--paper) 80%, transparent); }
+
+  .grid { list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+  .tile { display: grid; gap: .35rem; padding: 1.2rem; height: 100%; background: var(--card); border: 1px solid var(--rule); text-decoration: none; transition: transform .35s var(--ease), border-color .2s, box-shadow .35s; }
+  .tile:hover { transform: translateY(-4px); border-color: var(--ink); box-shadow: var(--shadow); color: inherit; }
+  .tile-plate { width: 120px; height: 120px; border-radius: 50%; display: grid; place-items: center; color: var(--hue); background: radial-gradient(circle, color-mix(in srgb, var(--hue) 14%, var(--card)), var(--card) 70%); border: 1px solid var(--rule); margin-bottom: .5rem; transition: transform .6s var(--ease); }
+  .tile:hover .tile-plate { transform: rotate(-6deg) scale(1.04); }
+  @media (prefers-color-scheme: dark) { .tile-plate { color: color-mix(in srgb, var(--hue) 45%, white); } }
+  .tile-name { font: 500 1.35rem/1.1 var(--f-display); }
+  .meter { display: flex; height: 8px; border: 1px solid var(--ink); margin-top: .5rem; }
+  .m-verified { background: var(--ink); }
+  .m-calculated { background: color-mix(in srgb, var(--indigo) 50%, var(--paper)); }
+  .m-illustrative { background: repeating-linear-gradient(-45deg, var(--accent) 0 2px, transparent 2px 4px); }
+  .m-unavailable { background: var(--paper-2); }
+  .m + .m { border-left: 1px solid var(--ink); }
+
+  .markets { background: var(--paper-2); }
+  .movers { list-style: none; padding: 0; display: grid; gap: 0; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); border-top: 2px solid var(--ink); }
+  .movers li { display: grid; gap: .1rem; padding: .9rem .4rem; border-bottom: 1px solid var(--rule); }
+  .mv-name { font-weight: 600; }
+  .mv-pct { font-size: 1.4rem; font-family: var(--f-display); }
+  .up .mv-pct { color: var(--accent-ink); }
+  .down .mv-pct { color: var(--moss); }
+  .fxrow { margin-top: 1.5rem; }
+
+  .layers { list-style: none; padding: 0; display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); counter-reset: l; margin-bottom: 2rem; }
+  .layers li { border-top: 2px solid var(--ink); padding-top: 1rem; position: relative; }
+  .ln { position: absolute; top: -1px; right: 0; background: var(--ink); color: var(--paper); padding: .2rem .5rem; font-size: .8rem; }
+  .layers h3 { font-size: var(--step-1); }
+
+  .stories { background: var(--ink); color: var(--paper); border-top: 0; }
+  .story-grid { display: grid; gap: 1.5rem; }
+  @media (min-width: 800px) { .story-grid { grid-template-columns: 1fr 1fr; } }
+  .story { display: grid; gap: .5rem; padding: 2rem; border: 1px solid color-mix(in srgb, var(--paper) 30%, transparent); text-decoration: none; color: var(--paper); background: linear-gradient(135deg, color-mix(in srgb, var(--hue) 55%, transparent), transparent 70%); transition: transform .4s var(--ease); }
+  .story:hover { transform: translateY(-4px); color: var(--paper); }
+  .story .eyebrow { color: color-mix(in srgb, var(--paper) 70%, transparent); }
+  .st-title { font: 400 var(--step-2)/1.1 var(--f-display); }
+</style>

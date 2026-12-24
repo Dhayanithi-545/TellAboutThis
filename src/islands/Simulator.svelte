@@ -88,10 +88,11 @@
         <p class="eyebrow">Formula</p>
         <p class="mono small">Δretail% ≈ Σ ( cost share × Δinput% × pass-through )</p>
         <p class="mono small">new price = pre-tax price × (1 + Δretail%) × (1 + GST)</p>
+        <p class="mono small">Pass-through is widened by ±25% to show its uncertainty.</p>
         <p class="mono small">GST used: {gst}% <span class="muted">({gstLabel === 'unavailable' ? 'no GST figure on file, 0% assumed' : LABEL_TEXT[gstLabel as keyof typeof LABEL_TEXT]?.short})</span></p>
         <ul class="terms small mono">
           {#each drivers as d, i}
-            <li>{d.name}: {fmtPct(inputs[i].shareLow, inputs[i].shareHigh)} × {sign(st[i].change)}% × {st[i].pt}%</li>
+            <li>{d.name}: {fmtPct(inputs[i].shareLow, inputs[i].shareHigh)} × {sign(st[i].change)}% × {st[i].pt}% (±25%)</li>
           {/each}
         </ul>
       </div>
