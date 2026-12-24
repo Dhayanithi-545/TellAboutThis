@@ -55,7 +55,7 @@ export function resolveQuery(q: string, docs: IndexDoc[], ms?: MiniSearch<IndexD
       if (!nt) continue;
       const hit = nq === nt || ` ${nq} `.includes(` ${nt} `) || (nt.length > 3 && qt.some((w) => w === nt || w === nt + 's' || w + 's' === nt));
       if (!hit) continue;
-      const len = nt.length;
+      const len = nt.replace(/s$/, '').length; // plural-insensitive, so ties go to the curated dossier
       if (!best || len > best.len || (len === best.len && KIND_RANK[d.kind] < KIND_RANK[best.d.kind])) best = { d, len };
     }
   }

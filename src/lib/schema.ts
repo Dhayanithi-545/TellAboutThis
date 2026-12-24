@@ -86,18 +86,27 @@ export const LedgerSchema = z.union([
 
 export type ParsedFigure = z.infer<typeof FigureSchema>;
 
-/** Parse one ledger file's JSON. Throws a readable error listing every problem. */
+/** Parse one ledger file's JSON. Throws a readable error listing every problem, per record. */
 export function parseLedger(json: unknown, file = 'ledger'): ParsedFigure[] {
-  const res = LedgerSchema.safeParse(json);
-  if (!res.success) {
-    const lines = res.error.issues.map((i) => `  - ${i.path.join('.') || '(root)'}: ${i.message}`);
-    throw new Error(`Invalid ledger ${file}:\n${lines.join('\n')}`);
-  }
-  const records = Array.isArray(res.data) ? res.data : res.data.records;
+  const list = Array.isArray(json) ? json : (json && typeof json === 'object' && Array.isArray((json as { records?: unknown }).records) ? (json as { records: unknown[] }).records : null);
+  if (!list) throw new Error(`Invalid ledger ${file}:\n  - (root): expected an array of figure records or { records: [...] }`);
+  const lines: string[] = [];
+  const out: ParsedFigure[] = [];
   const ids = new Set<string>();
-  for (const r of records) {
-    if (ids.has(r.id)) throw new Error(`Invalid ledger ${file}: duplicate id ${r.id}`);
-    ids.add(r.id);
-  }
-  return records as ParsedFigure[];
+  list.forEach((rec, i) => {
+    const res = FigureSchema.safeParse(rec);
+    const id = (rec as { id?: unknown })?.id ?? `#${i}`;
+    if (!res.success) {
+      for (const iss of res.error.issues) {
+        const where = iss.path.join('.');
+        lines.push(`  - ${i}: ${iss.message.startsWith(String(id)) ? '' : `${id}: `}${where ? where + ': ' : ''}${iss.message}`);
+      }
+      return;
+    }
+    if (ids.has(res.data.id)) lines.push(`  - ${i}: duplicate id ${res.data.id}`);
+    ids.add(res.data.id);
+    out.push(res.data as ParsedFigure);
+  });
+  if (lines.length) throw new Error(`Invalid ledger ${file}:\n${lines.join('\n')}`);
+  return out;
 }

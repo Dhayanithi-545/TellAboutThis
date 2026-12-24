@@ -114,7 +114,7 @@
     // AI identification (optional)
     if (gatewayConfigured()) {
       setStep('identify', 'run');
-      ai = await identify(image ? { image, query: q || undefined } : { query: q });
+      ai = await identify(image ? { image, query: q || undefined, barcode: barcode ?? undefined } : barcode ? { barcode } : { query: q });
       setStep('identify', ai ? 'ok' : 'fail');
       if (ai && (!group || res?.via !== 'exact')) {
         const r2 = resolveQuery([ai.category_guess, ...(ai.industry_keywords ?? []), ai.product_name].filter(Boolean).join(' '), data.docs, ms);
@@ -287,7 +287,7 @@
               {#if ai.materials_guess?.length}<li><span class="lbl lbl-illustrative">AI guess · not verified</span> Materials: {ai.materials_guess.map((m) => m.material + (m.share_pct_guess ? ` ~${m.share_pct_guess}%` : '')).join(', ')}</li>{/if}
             {/if}
             {#each gfacts.filter((f) => !f.verified) as f}
-              <li><span class="lbl lbl-illustrative">Not confirmed on page</span> {f.field}: {f.value}{f.unit ? ` ${f.unit}` : ''} · <a href={f.source_url} rel="noopener">{domainOf(f.source_url)}</a></li>
+              <li><span class="lbl lbl-illustrative">AI-extracted, not confirmed</span> {f.field}: {f.value}{f.unit ? ` ${f.unit}` : ''} · <a href={f.source_url} rel="noopener">{domainOf(f.source_url)}</a></li>
             {/each}
           </ul>
         </div>

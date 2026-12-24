@@ -1,0 +1,51 @@
+[
+  {
+    "id": "bad-no-source",
+    "object": "fixture",
+    "stage": "retail",
+    "metric": "share_of_retail_price",
+    "value": 40,
+    "unit": "%",
+    "currency": "none",
+    "label": "verified",
+    "confidence": "high",
+    "source": null,
+    "quote": "",
+    "locator": "",
+    "accessed": "2026-12-24",
+    "checked": "2026-12-24",
+    "notes": ""
+  },
+  {
+    "id": "bad-calculated-no-formula",
+    "object": "fixture",
+    "stage": "taxes",
+    "metric": "share_of_retail_price",
+    "value": 4.76,
+    "unit": "%",
+    "currency": "none",
+    "label": "calculated",
+    "confidence": "medium",
+    "source": { "title": "Somewhere", "publisher": "Someone", "url": "https://example.org/x" },
+    "quote": "",
+    "locator": "table 1",
+    "accessed": "2026-12-24",
+    "checked": "2026-12-24",
+    "notes": ""
+  },
+  {
+    "id": "bad-missing-fields",
+    "object": "fixture",
+    "stage": "brand",
+    "metric": "share_of_retail_price",
+    "value": 10,
+    "unit": "%",
+    "label": "illustrative",
+    "confidence": "low",
+    "source": { "title": "Somewhere", "publisher": "Someone", "url": "not-a-url" },
+    "quote": "q",
+    "locator": "",
+    "accessed": "24/12/2026",
+    "checked": "2026-12-24"
+  }
+]
