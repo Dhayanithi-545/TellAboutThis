@@ -1,0 +1,87 @@
+---
+/** Line-drawn object glyphs in the atlas style (stroke = currentColor). */
+interface Props { name: string; size?: number; class?: string }
+const { name, size = 120, class: cls = '' } = Astro.props;
+---
+<svg class={`glyph ${cls}`} viewBox="0 0 120 120" width={size} height={size} aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  {name === 'bar' && (
+    <g>
+      <path d="M30 22h60v80H30z" />
+      <path d="M30 22l10-8h50l-10 8M90 22l8 -8v80l-8 8" opacity=".6" />
+      <path d="M30 42h60M30 62h60M30 82h60M50 22v80M70 22v80" />
+      <path d="M30 72 L48 58 L64 74 L90 50 V102 H30Z" fill="var(--paper)" />
+      <path d="M30 72 L48 58 L64 74 L90 50" />
+      <path d="M34 80h52M34 88h40M34 96h48" opacity=".45" />
+    </g>
+  )}
+  {name === 'phone' && (
+    <g>
+      <rect x="36" y="12" width="48" height="96" rx="8" />
+      <rect x="41" y="20" width="38" height="76" rx="2" opacity=".55" />
+      <path d="M54 102h12" />
+      <circle cx="60" cy="16" r="1.2" fill="currentColor" />
+      <path d="M45 30h18M45 36h28M45 42h22" opacity=".45" />
+      <path d="M45 82 l8-10 7 6 9-14 6 8" />
+    </g>
+  )}
+  {name === 'shirt' && (
+    <g>
+      <path d="M44 16 L22 28 L12 50 L28 58 L32 48 L32 104 L88 104 L88 48 L92 58 L108 50 L98 28 L76 16 C72 26 48 26 44 16Z" />
+      <path d="M44 16 C48 24 72 24 76 16" />
+      <path d="M32 60h56M32 74h56M32 88h56" opacity=".25" />
+      <path d="M60 30 v74" opacity=".2" stroke-dasharray="2 3" />
+    </g>
+  )}
+  {name === 'shoe' && (
+    <g>
+      <path d="M12 82 C14 66 20 58 30 54 L52 46 C58 52 66 54 74 52 L90 64 C100 68 108 72 108 82 L108 88 L12 88Z" />
+      <path d="M12 88 L108 88 L106 96 L16 96Z" />
+      <path d="M40 52 l6 10M48 49 l6 10M56 50 l5 9M64 52 l4 8" />
+      <path d="M22 78 C40 74 70 76 104 80" opacity=".5" />
+    </g>
+  )}
+  {name === 'car' && (
+    <g>
+      <path d="M10 78 L14 62 C16 58 22 56 28 55 L42 40 C46 36 52 34 58 34 L78 34 C86 34 92 38 96 44 L104 56 C108 58 110 62 110 68 L110 78Z" />
+      <circle cx="32" cy="80" r="10" fill="var(--paper)" /><circle cx="32" cy="80" r="3.5" />
+      <circle cx="88" cy="80" r="10" fill="var(--paper)" /><circle cx="88" cy="80" r="3.5" />
+      <path d="M46 42 L58 40 L58 55 L32 55Z M64 40 L80 40 C86 40 90 46 92 55 L64 55Z" opacity=".55" />
+      <rect x="38" y="62" width="44" height="7" rx="1" stroke-dasharray="3 2" />
+      <path d="M57 63 l-3 4h4l-3 4" />
+    </g>
+  )}
+  {name === 'cup' && (
+    <g>
+      <path d="M26 44 H86 L80 98 C79 104 74 106 68 106 H44 C38 106 33 104 32 98Z" />
+      <path d="M86 54 C100 54 102 74 84 78" />
+      <path d="M20 108 H92" />
+      <path d="M46 34 C40 28 52 22 46 14M60 34 C54 28 66 22 60 14M74 34 C68 28 80 22 74 14" opacity=".6" />
+      <ellipse cx="56" cy="44" rx="30" ry="4" opacity=".5" />
+    </g>
+  )}
+  {name === 'milk' && (
+    <g>
+      <path d="M38 30 L48 14 H72 L82 30 V106 H38Z" />
+      <path d="M38 30 H82" />
+      <path d="M48 14 L56 30" opacity=".5" />
+      <path d="M38 60 C50 54 70 66 82 58 V106 H38Z" fill="var(--paper-2)" />
+      <path d="M50 78 h20 M50 86 h14" opacity=".5" />
+    </g>
+  )}
+  {name === 'oil' && (
+    <g>
+      <path d="M50 10 H70 V20 H50Z" />
+      <path d="M52 20 V28 C40 32 34 40 34 52 V104 C34 108 37 110 40 110 H80 C83 110 86 108 86 104 V52 C86 40 80 32 68 28 V20" />
+      <path d="M34 66 C48 60 72 72 86 64" />
+      <path d="M60 78 C54 86 54 92 60 94 C66 92 66 86 60 78Z" fill="var(--paper-2)" />
+    </g>
+  )}
+  {!['bar', 'phone', 'shirt', 'shoe', 'car', 'cup', 'milk', 'oil'].includes(name) && (
+    <g>
+      <path d="M24 40 L60 22 L96 40 V82 L60 100 L24 82Z" />
+      <path d="M24 40 L60 58 L96 40 M60 58 V100" />
+      <path d="M42 31 L78 49" opacity=".5" />
+    </g>
+  )}
+</svg>
+<style>.glyph { display: block; }</style>

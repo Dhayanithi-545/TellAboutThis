@@ -1,0 +1,170 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Glyph from '../../../components/Glyph.astro';
+import LabelBadge from '../../../components/LabelBadge.astro';
+import FigureTable from '../../../components/FigureTable.astro';
+import KnowVsEstimate from '../../../components/KnowVsEstimate.astro';
+import FactoryCost from '../../../components/FactoryCost.astro';
+import Waterfall from '../../../islands/Waterfall.svelte';
+import LiveBar from '../../../islands/LiveBar.svelte';
+import Journey from '../../../islands/Journey.svelte';
+import Simulator from '../../../islands/Simulator.svelte';
+import { OBJECTS, archetypeByKey } from '../../../content/catalog';
+import { ledgerFor, industries } from '../../../lib/data';
+import { buildBreakdown, gstFromRecords, byStage } from '../../../lib/engine';
+import { buildDrivers, anchorFromRecords } from '../../../lib/objectModel';
+import { url } from '../../../lib/url';
+import { fmtFigure } from '../../../lib/format';
+import type { Stage } from '../../../lib/types';
+
+export function getStaticPaths() {
+  return OBJECTS.map((o) => ({ params: { slug: o.slug } }));
+}
+const { slug } = Astro.params;
+const meta = OBJECTS.find((o) => o.slug === slug)!;
+const records = ledgerFor(slug!);
+const industry = industries().find((p) => records.some((r) => (r as { industry?: string }).industry === p.id)) ?? null;
+const gst = gstFromRecords(records);
+const bd = buildBreakdown({ dossier: records, industry, gst });
+const anchor = anchorFromRecords(records);
+const drivers = buildDrivers(meta, records, bd);
+const groups = byStage(records);
+const arche = archetypeByKey(meta.archetype)!;
+const taxes = groups.get('taxes') ?? [];
+const env = groups.get('environment') ?? [];
+const stageOrder: Stage[] = ['context', 'raw-materials', 'processing', 'manufacturing', 'packaging', 'transport', 'brand', 'wholesale', 'retail', 'taxes', 'driver', 'environment'];
+const stageTitle: Record<Stage, string> = {
+  context: 'Context & typical price', 'raw-materials': 'Raw materials', processing: 'Processing', manufacturing: 'Manufacturing',
+  packaging: 'Packaging', transport: 'Transport', brand: 'Brand', wholesale: 'Wholesale', retail: 'Retail', taxes: 'Taxes & duties',
+  driver: 'Price drivers', environment: 'Environment',
+};
+const journeyShares = Object.fromEntries(bd.rows.map((r) => [r.stage, { low: r.low, high: r.high, label: r.label }]));
+const empty = records.length === 0;
+---
+<Base title={meta.name} description={`${meta.kicker}: where the money goes, stage by stage, with every figure sourced and labelled.`}>
+  <article class="dossier" style={`--hue:${meta.hue}`}>
+    <header class="hero wrap">
+      <div class="hero-text">
+        <p class="eyebrow"><a href={url('objects')}>Objects</a> / {arche.name} / Dossier</p>
+        <h1>{meta.name}</h1>
+        <p class="lede">{meta.intro}</p>
+        <p class="small muted scope"><strong>Scope:</strong> {meta.scopeNote}</p>
+        <div class="hero-actions no-print">
+          {meta.story && <a class="btn" href={url(`objects/${slug}/story`)}>Read the story →</a>}
+          <a class="btn ghost" href={url(`compare?a=${slug}`)}>Compare</a>
+          <a class="btn ghost" href="#figures">All {records.length} figures</a>
+        </div>
+      </div>
+      <div class="plate" aria-hidden="true">
+        <Glyph name={meta.glyph} size={220} />
+        <span class="plate-cap mono">Plate · {meta.unit}</span>
+      </div>
+    </header>
+
+    <div class="wrap live-row no-print"><LiveBar client:idle /></div>
+
+    <section class="wrap section" id="breakdown">
+      {empty ? (
+        <div class="card pad">
+          <p class="eyebrow">Dossier in progress</p>
+          <p>The curated ledger for this object has not been published yet. Every stage is shown as <LabelBadge label="unavailable" compact /> until source-checked figures land. Nothing is filled in by guesswork.</p>
+        </div>
+      ) : null}
+      <p class="layers-line small"><span class="mono">This breakdown:</span> {bd.summary}.</p>
+      <Waterfall client:visible rows={bd.rows} remainder={bd.remainder} anchor={anchor} id="wf-main" />
+      <p class="small muted honest">Stage shares come from published research and estimates in our ledger, not from a live feed. Exchange rates update live when available.</p>
+    </section>
+
+    <section class="wrap section" id="know">
+      <KnowVsEstimate records={records} breakdown={bd} />
+    </section>
+
+    <section class="section journey-sec" id="journey">
+      <div class="wrap section-head">
+        <span class="num-index">02</span>
+        <h2>From {meta.journey[0]?.where.split(',')[0] ?? 'source'} to your hands</h2>
+        <p class="lede">Follow the object stage by stage. Each stop shows the share of the price it adds, when that is known.</p>
+      </div>
+      <Journey client:visible steps={meta.journey} shares={journeyShares} hue={meta.hue} />
+    </section>
+
+    <section class="wrap section" id="drivers">
+      <div class="section-head">
+        <span class="num-index">03</span>
+        <h2>What moves the price</h2>
+        <p class="lede">Move a slider to see how a change in commodity prices, the rupee, fuel or a supply shock could pass through to the shelf price.</p>
+      </div>
+      <Simulator client:visible drivers={drivers} gst={gst?.rate ?? 0} gstLabel={gst ? gst.label : 'unavailable'} objectName={meta.name} />
+    </section>
+
+    <section class="wrap section two-col" id="taxes">
+      <div>
+        <div class="section-head"><span class="num-index">04</span><h2>Taxes &amp; duties</h2></div>
+        <p class="muted">Indian GST is charged on the final sale; imported inputs may also pay basic customs duty. Rates come from government notifications.</p>
+        {taxes.length ? (
+          <ul class="facts">
+            {taxes.map((t) => (
+              <li><span class="num big">{fmtFigure(t)}</span><span>{t.metric.replace(/_/g, ' ')}</span><LabelBadge label={t.label} compact /><a class="small" href={t.source?.url ?? '#figures'} rel="noopener">{t.source?.title ?? 'calculated'}</a></li>
+            ))}
+          </ul>
+        ) : <p><LabelBadge label="unavailable" /> No tax figures recorded yet.</p>}
+      </div>
+      <div id="environment">
+        <div class="section-head"><span class="num-index">05</span><h2>Environmental footprint</h2></div>
+        <p class="muted">Life-cycle studies draw their boundaries differently, so compare like with like. Units are shown with each figure.</p>
+        {env.length ? (
+          <ul class="facts">
+            {env.map((t) => (
+              <li><span class="num big">{fmtFigure(t)}</span><span>{t.metric.replace(/_/g, ' ')}</span><LabelBadge label={t.label} compact /><a class="small" href={t.source?.url ?? '#figures'} rel="noopener">{t.source?.title ?? 'calculated'}</a></li>
+            ))}
+          </ul>
+        ) : <p><LabelBadge label="unavailable" /> No life-cycle figure recorded yet.</p>}
+      </div>
+    </section>
+
+    <section class="wrap section" id="uncertainty">
+      <FactoryCost />
+    </section>
+
+    <section class="wrap section" id="figures">
+      <div class="section-head"><span class="num-index">06</span><h2>Every figure, with its source</h2>
+        <p class="muted">Grouped by stage. Calculated figures show their formula; recompute them yourself. <a href={url('methodology')}>How we label figures</a>.</p>
+      </div>
+      {stageOrder.filter((s) => groups.get(s)?.length).map((s) => (
+        <div class="stage-block">
+          <h3 class="stage-h">{stageTitle[s]} <span class="muted small">({groups.get(s)!.length})</span></h3>
+          <FigureTable records={groups.get(s)!} caption={stageTitle[s]} />
+        </div>
+      ))}
+      <p class="small no-print correct">Spotted an error? <a href={`https://github.com/Dhayanithi-545/TellAboutThis/issues/new?template=correction.yml&title=${encodeURIComponent('Correction: ' + meta.name)}`} rel="noopener">Send a correction with evidence</a>.</p>
+    </section>
+  </article>
+</Base>
+
+<style>
+  .hero { display: grid; gap: 2rem; padding-block: clamp(32px, 6vw, 80px) 2rem; align-items: center; }
+  @media (min-width: 900px) { .hero { grid-template-columns: 1.5fr 1fr; } }
+  .hero h1 { margin-bottom: .2em; }
+  .hero .eyebrow a { text-decoration: none; }
+  .scope { margin-top: .5rem; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1.4rem; }
+  .plate { justify-self: center; position: relative; padding: 2rem; border: 1px solid var(--rule); background: radial-gradient(circle at 50% 45%, color-mix(in srgb, var(--hue) 16%, var(--card)), var(--card) 70%); color: var(--hue); border-radius: 50%; aspect-ratio: 1; display: grid; place-items: center; width: min(320px, 80vw); box-shadow: var(--shadow); }
+  :global([data-theme='dark']) .plate, .plate { }
+  .plate :global(svg) { width: 62%; height: auto; }
+  .plate-cap { position: absolute; bottom: 14%; font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); }
+  @media (prefers-color-scheme: dark) { .plate { color: color-mix(in srgb, var(--hue) 50%, white); } }
+  .live-row { padding-bottom: 1.2rem; }
+  .layers-line { margin-bottom: 1.2rem; padding: .5rem .8rem; border-left: 3px solid var(--accent); background: var(--paper-2); }
+  .honest { margin-top: 1rem; }
+  .pad { padding: 1.2rem 1.4rem; margin-bottom: 1.5rem; }
+  .journey-sec { background: var(--paper-2); }
+  .two-col { display: grid; gap: 3rem; }
+  @media (min-width: 900px) { .two-col { grid-template-columns: 1fr 1fr; } }
+  .facts { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: .2rem; }
+  .facts li { display: grid; grid-template-columns: 1fr; gap: .25rem; padding: .8rem 0; border-top: 1px solid var(--rule); }
+  .facts .big { font-size: 1.25rem; font-weight: 500; }
+  .facts li > span:nth-child(2)::first-letter { text-transform: uppercase; }
+  .stage-block { margin-top: 2.2rem; }
+  .stage-h { font-size: var(--step-1); }
+  .correct { margin-top: 2rem; }
+</style>

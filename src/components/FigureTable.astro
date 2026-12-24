@@ -1,0 +1,56 @@
+---
+import type { FigureRecord } from '../lib/types';
+import LabelBadge from './LabelBadge.astro';
+import { fmtFigure, domainOf } from '../lib/format';
+interface Props { records: FigureRecord[]; caption?: string; showStage?: boolean }
+const { records, caption, showStage = false } = Astro.props;
+---
+<div class="table-wrap">
+  <table class="figs">
+    {caption && <caption class="sr-only">{caption}</caption>}
+    <thead>
+      <tr>
+        <th scope="col">Figure</th>
+        <th scope="col" class="num">Value</th>
+        <th scope="col">Label</th>
+        <th scope="col">Source &amp; evidence</th>
+      </tr>
+    </thead>
+    <tbody>
+      {records.map((r) => (
+        <tr id={`fig-${r.id}`}>
+          <td>
+            <span class="metric">{r.metric.replace(/_/g, ' ')}</span>
+            {showStage && <span class="muted small"> · {r.stage}</span>}
+            {r.notes && <details class="note"><summary>Notes</summary><p class="small">{r.notes}</p></details>}
+          </td>
+          <td class="num"><span class="num">{fmtFigure(r)}</span>{r.currency && r.currency !== 'none' && !String(r.unit).includes(r.currency) && <span class="muted small"> {r.currency}</span>}</td>
+          <td><LabelBadge label={r.label} compact /><br /><span class="conf">{r.confidence} confidence</span></td>
+          <td class="src">
+            {r.source ? (
+              <a href={r.source.url} rel="noopener">{r.source.title}</a>
+            ) : r.formula ? (
+              <span>Calculated: <code>{r.formula}</code></span>
+            ) : (
+              <span class="muted">No public source found</span>
+            )}
+            {r.source && <span class="muted small"> · {r.source.publisher}{r.source.year ? `, ${r.source.year}` : ''} · {domainOf(r.source.url)}</span>}
+            {r.quote && <blockquote class="small">“{r.quote}”</blockquote>}
+            {r.locator && <span class="small muted">{r.locator}</span>}
+            {r.formula && r.source && <div class="small">Formula: <code>{r.formula}</code></div>}
+            <div class="small muted mono">accessed {r.accessed} · checked {r.checked}</div>
+          </td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>
+<style>
+  .figs td { font-size: .86rem; }
+  .figs .metric { font-weight: 600; text-transform: none; }
+  .figs .metric::first-letter { text-transform: uppercase; }
+  .src { min-width: 16rem; max-width: 34rem; overflow-wrap: anywhere; }
+  blockquote { margin: .35rem 0; padding-left: .6rem; border-left: 2px solid var(--rule); font-family: var(--f-display); font-style: italic; color: var(--ink-2); }
+  .note summary { font-size: .72rem; color: var(--ink-3); cursor: pointer; font-family: var(--f-mono); }
+  code { overflow-wrap: anywhere; }
+</style>

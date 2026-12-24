@@ -1,0 +1,33 @@
+---
+import { url } from '../lib/url';
+---
+<div class="fc">
+  <div class="section-head">
+    <span class="num-index">?</span>
+    <h2>Why we can’t tell you the exact factory cost</h2>
+  </div>
+  <div class="grid">
+    <div>
+      <h4>It is a private contract</h4>
+      <p>A factory’s price to a brand is agreed in a purchase order that neither side publishes. Trade statistics give averages across thousands of shipments, never one product.</p>
+    </div>
+    <div>
+      <h4>Companies report totals, not items</h4>
+      <p>Annual reports show margins for a whole company or division. They never say how much one bar, shirt or phone costs to make.</p>
+    </div>
+    <div>
+      <h4>Teardowns are estimates</h4>
+      <p>Analysts price a phone’s parts by taking it apart and guessing component prices. Useful, but it is their estimate. It leaves out assembly, software, research and logistics.</p>
+    </div>
+    <div>
+      <h4>So we show ranges and labels</h4>
+      <p>Where a figure is unknown we say so, mark it <em>Unavailable</em> and give the reason. Where we fill a gap with an industry average or a dated example, we label it and show the range.</p>
+    </div>
+  </div>
+  <p class="small"><a href={url('methodology')}>Read the full methodology →</a></p>
+</div>
+<style>
+  .grid { display: grid; gap: 1.5rem 2.5rem; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); margin-bottom: 1.5rem; }
+  .grid > div { border-top: 2px solid var(--ink); padding-top: .8rem; }
+  .grid p { font-size: .95rem; color: var(--ink-2); }
+</style>

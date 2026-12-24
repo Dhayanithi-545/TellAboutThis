@@ -1,0 +1,52 @@
+---
+import type { FigureRecord, Label } from '../lib/types';
+import type { Breakdown } from '../lib/engine';
+import LabelBadge from './LabelBadge.astro';
+import { LABEL_TEXT } from '../lib/labels';
+import { fmtFigure } from '../lib/format';
+interface Props { records: FigureRecord[]; breakdown: Breakdown }
+const { records, breakdown } = Astro.props;
+const order: Label[] = ['verified', 'calculated', 'illustrative', 'unavailable'];
+const by = Object.fromEntries(order.map((l) => [l, records.filter((r) => r.label === l)])) as Record<Label, FigureRecord[]>;
+const total = records.length || 1;
+---
+<div class="kve">
+  <div class="section-head">
+    <span class="num-index">01</span>
+    <h2>What we know vs what we estimate</h2>
+    <p class="lede">{records.length} figures in this dossier. Here is how many we could verify on a source page, how many we calculated, and what nobody publishes.</p>
+  </div>
+  <div class="meter" role="img" aria-label={order.map((l) => `${by[l].length} ${LABEL_TEXT[l].name}`).join(', ')}>
+    {order.map((l) => by[l].length > 0 && <span class={`seg seg-${l}`} style={`flex:${by[l].length}`}><span class="sr-only">{LABEL_TEXT[l].name}</span></span>)}
+  </div>
+  <div class="cols">
+    {order.map((l) => (
+      <div class="col">
+        <p class="count num">{by[l].length}<span class="muted small"> / {total}</span></p>
+        <LabelBadge label={l} />
+        <p class="small muted def">{LABEL_TEXT[l].definition}</p>
+        <ul class="small">
+          {by[l].slice(0, 4).map((r) => <li><a href={`#fig-${r.id}`}>{r.metric.replace(/_/g, ' ')}</a>{l !== 'unavailable' && <span class="num muted"> · {fmtFigure(r)}</span>}</li>)}
+          {by[l].length > 4 && <li class="muted"><a href="#figures">+{by[l].length - 4} more</a></li>}
+        </ul>
+      </div>
+    ))}
+  </div>
+  <p class="small muted">In the price breakdown above: {breakdown.labelCounts.verified} verified, {breakdown.labelCounts.calculated} calculated, {breakdown.labelCounts.illustrative} illustrative and {breakdown.labelCounts.unavailable} unavailable stages.</p>
+</div>
+<style>
+  .meter { display: flex; height: 14px; border: 1px solid var(--ink); margin: .5rem 0 1.5rem; }
+  .seg { display: block; }
+  .seg + .seg { border-left: 1px solid var(--ink); }
+  .seg-verified { background: var(--ink); }
+  .seg-calculated { background: color-mix(in srgb, var(--indigo) 12%, var(--paper)); box-shadow: inset 0 0 0 2px var(--indigo); }
+  .seg-illustrative { background: repeating-linear-gradient(-45deg, var(--accent) 0 2px, transparent 2px 5px); }
+  .seg-unavailable { background: var(--paper); background-image: radial-gradient(var(--ink-3) .8px, transparent .8px); background-size: 6px 6px; }
+  .cols { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+  .col { border-top: 1px solid var(--rule); padding-top: .8rem; }
+  .count { font-size: var(--step-3); font-family: var(--f-display); line-height: 1; margin: 0 0 .5rem; }
+  .def { margin: .6rem 0; }
+  ul { padding-left: 1.1rem; margin: 0; }
+  li { margin: .2rem 0; }
+  li a::first-letter { text-transform: uppercase; }
+</style>
