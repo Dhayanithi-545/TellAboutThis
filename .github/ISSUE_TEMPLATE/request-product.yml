@@ -1,0 +1,26 @@
+name: Request a product
+description: Ask for a curated dossier for a product we do not cover yet.
+title: "Product request: "
+labels: ["product-request"]
+body:
+  - type: input
+    id: product
+    attributes:
+      label: Product
+      description: As generic as you like, for example "steel water bottle" or "a 1.5 ton split AC".
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where you buy it and roughly what it costs
+      description: Country or city, and price if you know it. Optional.
+  - type: textarea
+    id: why
+    attributes:
+      label: What would you like to understand about its price?
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources you know of (optional)
+      description: Reports, teardowns or government data that could help.

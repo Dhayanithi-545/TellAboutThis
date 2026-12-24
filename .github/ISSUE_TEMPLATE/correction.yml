@@ -1,0 +1,46 @@
+name: Correction
+description: Report a wrong or outdated figure. An evidence link is required.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the figures honest. Please link a page that states the correct figure. We log accepted corrections in the public changelog.
+  - type: input
+    id: page
+    attributes:
+      label: Page or figure
+      description: The page URL on Tell About This, or the figure id shown in the "Every figure" table (for example choc-gst-india).
+    validations:
+      required: true
+  - type: input
+    id: current
+    attributes:
+      label: What the site says now
+    validations:
+      required: true
+  - type: input
+    id: correct
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Evidence URL
+      description: A page that states the correct figure (government notification, report, dataset).
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: Exact quote or table reference from the evidence
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
