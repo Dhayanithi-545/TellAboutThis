@@ -69,11 +69,11 @@
   .nm { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .g-cap { font-size: .72rem; margin-top: .6rem; color: var(--ink-2); }
   .steps { list-style: none; margin: 0; padding: 0 0 30vh; display: grid; gap: 45vh; }
-  .step { padding: 1.4rem; background: var(--card); border: 1px solid var(--rule); box-shadow: var(--shadow); transition: opacity .5s; }
+  .step { min-width: 0; overflow-wrap: anywhere; padding: 1.4rem; background: var(--card); border: 1px solid var(--rule); box-shadow: var(--shadow); transition: opacity .5s; }
   :global(.js) .step:not(.active) { opacity: .45; }
   .step h2 { font-size: var(--step-2); }
   .body { font-size: 1.08rem; }
-  .body :global(.fig) { font-family: var(--f-mono); font-weight: 500; background: color-mix(in srgb, var(--hue) 14%, transparent); padding: 0 .2em; white-space: nowrap; }
+  .body :global(.fig) { font-family: var(--f-mono); font-weight: 500; background: color-mix(in srgb, var(--hue) 14%, transparent); padding: 0 .2em; white-space: normal; overflow-wrap: anywhere; }
   .body :global(.fig small) { font-size: .62rem; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3); margin-left: .2em; }
   :global(html:not(.js)) .graphic { position: static; }
 </style>

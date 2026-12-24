@@ -74,9 +74,10 @@
 </div>
 
 <style>
-  .pickers { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-bottom: 2rem; }
-  .pickers label { display: grid; gap: .3rem; }
-  select { padding: .6rem; border: 2px solid var(--ink); background: var(--card); font-size: 1rem; max-width: 100%; }
+  .pickers { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); margin-bottom: 2rem; }
+  .cmp { min-width: 0; max-width: 100%; }
+  .pickers label { display: grid; gap: .3rem; min-width: 0; }
+  select { padding: .6rem; border: 2px solid var(--ink); background: var(--card); font-size: 1rem; width: 100%; min-width: 0; }
   .bars { display: grid; gap: 1.4rem; margin-bottom: 2rem; }
   .bar-name { margin: 0 0 .4rem; font-family: var(--f-display); font-size: 1.3rem; }
   .hbar { display: flex; height: 54px; border: 1px solid var(--ink); background: repeating-linear-gradient(90deg, var(--paper-2) 0 3px, transparent 3px 6px); }

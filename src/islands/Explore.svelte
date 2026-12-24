@@ -319,7 +319,7 @@
   @keyframes spin { to { transform: rotate(360deg); } }
   .dossier-hit { display: grid; gap: .2rem; padding: 1rem 1.2rem; text-decoration: none; border-left: 4px solid var(--accent); margin-bottom: 1rem; }
   .picker { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: 1rem 0; }
-  .picker select { padding: .5rem; border: 1px solid var(--ink); background: var(--card); max-width: 100%; }
+  .picker select { padding: .5rem; border: 1px solid var(--ink); background: var(--card); width: 100%; max-width: 32rem; min-width: 0; }
   .pad { padding: 1.2rem 1.4rem; }
   .result { margin-top: 2rem; display: grid; gap: 2rem; }
   .r-head h2 { margin-bottom: .2rem; overflow-wrap: anywhere; }

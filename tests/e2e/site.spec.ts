@@ -14,6 +14,7 @@ function trackHosts(page: Page) {
 
 test('search → dossier → labelled waterfall → simulator stays illustrative', async ({ page }) => {
   await page.goto('./');
+  await page.waitForSelector('astro-island:not([ssr])');
   const input = page.getByTestId('search-input');
   await input.fill('tee');
   await expect(page.locator('#site-q-list')).toBeVisible();
@@ -41,6 +42,7 @@ test('search → dossier → labelled waterfall → simulator stays illustrative
 
 test('compare two objects on one scale', async ({ page }) => {
   await page.goto('compare/');
+  await page.waitForSelector('astro-island:not([ssr])');
   await page.getByTestId('compare-a').selectOption('smartphone');
   await page.getByTestId('compare-b').selectOption('cup-of-coffee');
   const table = page.getByTestId('compare-table');
