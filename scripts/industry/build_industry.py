@@ -427,12 +427,12 @@ def main():
                            "india_sut_products": [f"Sl.{s} {IN[0]['sprod'][s][1]}" for s in sls],
                            "bea_industries": bea, "bea_margin_commodities": comms, "bea_margin_basis": usm["basis"]},
                "notes": notes, "generated_by": "scripts/industry/build_industry.py", "records": records}
-        with open(os.path.join(OUT, f"{gid}.json"), "w", encoding="utf-8") as f:
+        with open(os.path.join(OUT, f"{gid}.json"), "w", encoding="utf-8", newline=chr(10)) as f:
             json.dump(doc, f, ensure_ascii=False, indent=1)
             f.write("\n")
         index.append({"id": gid, "name": name, "parent": parent, "hsn": hsn})
         print(f"{gid:30s} " + " ".join(f"{k[:4]}={central[k] * 100:5.1f}" for k in central), file=sys.stderr)
-    with open(os.path.join(HERE, ".cache", "industry_index.json"), "w", encoding="utf-8") as f:
+    with open(os.path.join(HERE, ".cache", "industry_index.json"), "w", encoding="utf-8", newline=chr(10)) as f:
         json.dump({"generated_by": "scripts/industry/build_industry.py", "accessed": TODAY, "count": len(index), "groups": index}, f, indent=1)
         f.write("\n")
     for p in problems:

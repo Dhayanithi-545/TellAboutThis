@@ -309,7 +309,7 @@ def main():
                "notes": " ".join(x for x in [notes, extra.get("bcd_note", "")] if x).strip()}
         out.append(row)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
-    with open(OUT, "w", encoding="utf-8") as f:
+    with open(OUT, "w", encoding="utf-8", newline=chr(10)) as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
         f.write("\n")
     for x in fails:
