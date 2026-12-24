@@ -1,0 +1,4035 @@
+[
+ {
+  "hsn": "1806",
+  "description": "Chocolate and other food preparations containing cocoa",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "chocolate-confectionery"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "119. 1902        Chocolates and other food preparations containing cocoa",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 389; nearest HSN-column line 385: '116. 1806        Cocoa shells, husks, skins and other cocoa ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "1704",
+  "description": "Sugar confectionery (not containing cocoa)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "chocolate-confectionery"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "114. 1804        cocoa, sugar boiled confectionary",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 383; nearest HSN-column line 379: '110. 1704        and fructose, in solid form; sugar syrups n' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "1701",
+  "description": "Cane or beet sugar",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "sugar-jaggery"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Cane or beet sugar and chemically pure sucrose, in solid form",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 366; nearest HSN-column line 341: '107.  1701 or1702   Margarine, linoxyn; Edible mixtures or p' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "1701",
+  "description": "Jaggery of all types (gur)",
+  "gst_rate": 0,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "sugar-jaggery"
+  ],
+  "source": {
+   "title": "Notification No. 10/2025-Central Tax (Rate), G.S.R. 660(E), 17 September 2025 (CGST exemptions, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://taxo.online/wp-content/uploads/2025/09/NN-10-2025_CT_R.pdf",
+   "year": 2025
+  },
+  "quote": "96. 1701 or 1702 (i) Jaggery of all types including Cane Jaggery (gur), Palmyra Jaggery,",
+  "locator": "N/N 10/2025-CT(R) Schedule S.No 96 (gov-texts/cgst-rate-notification-10-2025.txt line 185)",
+  "notification": "10/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Nil (exempt)."
+ },
+ {
+  "hsn": "1905",
+  "description": "Bread (branded or otherwise), pizza bread, roti, chapathi, khakhra",
+  "gst_rate": 0,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "bread-bakery"
+  ],
+  "source": {
+   "title": "Notification No. 10/2025-Central Tax (Rate), G.S.R. 660(E), 17 September 2025 (CGST exemptions, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://taxo.online/wp-content/uploads/2025/09/NN-10-2025_CT_R.pdf",
+   "year": 2025
+  },
+  "quote": "100. 1905 or 2106 Khakhra; Bread (branded or otherwise), Pizza bread, roti, chapathi,",
+  "locator": "N/N 10/2025-CT(R) Schedule S.No 100 (gov-texts/cgst-rate-notification-10-2025.txt line 196)",
+  "notification": "10/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Nil (exempt). Cakes and pastries fall in the 5% entry for 1905."
+ },
+ {
+  "hsn": "1905",
+  "description": "Pastry, cakes, biscuits and other bakers' wares",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "biscuits-cookies",
+   "bread-bakery"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Pastry, cakes, biscuits and other bakers' wares, whether or not",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 420; nearest HSN-column line 398: '124. 1905 40 00  containing cocoa or containing less than 5%' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "1902",
+  "description": "Pasta, noodles, vermicelli",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "noodles-pasta"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Seviyan (vermicelli); Pasta, whether or not cooked or stuffed (with",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 402; nearest HSN-column line 389: '119. 1902        Chocolates and other food preparations cont' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "1904",
+  "description": "Prepared foods by swelling or roasting of cereals (cornflakes etc.)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "breakfast-cereals"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "All goods i.e. Corn flakes, bulgar wheat, prepared foods obtained",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 414; nearest HSN-column line 394: '122. 1904        preparations of flour, groats, meal, starch' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "2106",
+  "description": "Namkeens, bhujia, mixture, chabena and similar edible preparations",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "snacks-namkeen"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Namkeens, bhujia, mixture, chabena and similar edible preparations",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 477; nearest HSN-column line 459: '144.  2106                   preparations with a basis of th' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "2005",
+  "description": "Other vegetables prepared or preserved (incl. potato chips)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "snacks-namkeen"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "130.  2006                   Other vegetables prepared or preserved otherwise than by vinegar or",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 436; nearest HSN-column line 435: '129.  2005                   vinegar or acetic acid' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "0904",
+  "description": "Pepper and capsicum (dried, crushed or ground)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "spices-masala"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "46.  0909                          Pepper of the genus Piper; dried or crushed or ground fruits of the",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 158; nearest HSN-column line 152: '40.  0904                          Coffee roasted, whether o' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "0910",
+  "description": "Ginger (processed), saffron, turmeric (processed), curry and other spices",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "spices-masala"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "54.  1005                          Ginger other than fresh ginger, saffron, turmeric (curcuma) other",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 166; nearest HSN-column line 161: '49.  0910 30 10]                   Cinnamon and cinnamon-tre' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "2501",
+  "description": "Salt (incl. table salt)",
+  "gst_rate": 0,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "salt"
+  ],
+  "source": {
+   "title": "Notification No. 10/2025-Central Tax (Rate), G.S.R. 660(E), 17 September 2025 (CGST exemptions, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://taxo.online/wp-content/uploads/2025/09/NN-10-2025_CT_R.pdf",
+   "year": 2025
+  },
+  "quote": "109. 2501 Salt (including table salt and denatured salt) and pure sodium chloride,",
+  "locator": "N/N 10/2025-CT(R) Schedule S.No 109 (gov-texts/cgst-rate-notification-10-2025.txt line 211)",
+  "notification": "10/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Nil (exempt)."
+ },
+ {
+  "hsn": "2103",
+  "description": "Sauces and preparations; mixed condiments; mayonnaise",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "sauces-pickles-jams"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "150.  2202 99 20             All goods, including sauces and preparations therefor, mixed",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 466; nearest HSN-column line 451: '139.  2103                   Fruit or nut juices (including ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "2001",
+  "description": "Vegetables, fruit, nuts prepared or preserved by vinegar (pickles)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "sauces-pickles-jams"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Vegetables, fruit, nuts and other edible parts of plants, prepared or",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 428; nearest HSN-column line 399: '125. 2001        calculated on a totally defatted basis not ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "2007",
+  "description": "Jams, fruit jellies, marmalades",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "sauces-pickles-jams"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Jams, fruit jellies, marmalades, fruit or nut pur�e and fruit or nut",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 442; nearest HSN-column line 437: '131.  2007                   acetic acid, frozen, other than' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "2004",
+  "description": "Other vegetables prepared or preserved, frozen",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "frozen-ready-meals"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "130.  2006                   Other vegetables prepared or preserved otherwise than by vinegar or",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 436; nearest HSN-column line 434: '128.  2004                   Mushrooms and truffles, prepare' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "2105",
+  "description": "Ice cream and other edible ice",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "ice-cream"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Ice cream and other edible ice, whether or not containing cocoa",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 472; nearest HSN-column line 454: '141.  2105 00 00             Tender coconut water, pre-packa' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "0401",
+  "description": "Fresh milk, pasteurised milk and UHT milk",
+  "gst_rate": 0,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "packaged-milk",
+   "raw-milk"
+  ],
+  "source": {
+   "title": "Notification No. 10/2025-Central Tax (Rate), G.S.R. 660(E), 17 September 2025 (CGST exemptions, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://taxo.online/wp-content/uploads/2025/09/NN-10-2025_CT_R.pdf",
+   "year": 2025
+  },
+  "quote": "15. 0401 Fresh milk and pasteurised milk, including separated milk, milk and",
+  "locator": "N/N 10/2025-CT(R) Schedule S.No 15 (gov-texts/cgst-rate-notification-10-2025.txt line 48)",
+  "notification": "10/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Nil (exempt); entry includes UHT milk."
+ },
+ {
+  "hsn": "0403",
+  "description": "Curd, lassi, buttermilk, pre-packaged and labelled",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": "pre-packaged and labelled",
+  "groups": [
+   "curd-yogurt"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "5.   0403                  Yoghurt; Cream, kephir and other fermented or acidified milk and",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 72; nearest HSN-column line 72: '5.   0403                  Yoghurt; Cream, kephir and other ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Locator line is the 0403 entry; loose curd/lassi/buttermilk is nil (N/N 10/2025 S.No 16). Quote is the S.No/HSN line: on this page the PDF text extraction misaligns the description column, so the words printed beside it belong to a neighbouring entry."
+ },
+ {
+  "hsn": "0405",
+  "description": "Butter, ghee, butter oil",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "butter-ghee-cheese"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "8.   0406                  Butter and other fats and oils derived from milk, including ghee;",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 81; nearest HSN-column line 79: '7.   0405                  constituents, whether or not cont' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "0406",
+  "description": "Cheese",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "butter-ghee-cheese"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "9.   0408                  Cheese, other than chena or paneer",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 83; nearest HSN-column line 81: '8.   0406                  Butter and other fats and oils de' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "0406",
+  "description": "Chena or paneer",
+  "gst_rate": 0,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "butter-ghee-cheese"
+  ],
+  "source": {
+   "title": "Notification No. 10/2025-Central Tax (Rate), G.S.R. 660(E), 17 September 2025 (CGST exemptions, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://taxo.online/wp-content/uploads/2025/09/NN-10-2025_CT_R.pdf",
+   "year": 2025
+  },
+  "quote": "17. 0406 Chena or paneer, whether or not pre-packaged and labelled",
+  "locator": "N/N 10/2025-CT(R) Schedule S.No 17 (gov-texts/cgst-rate-notification-10-2025.txt line 52)",
+  "notification": "10/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Nil (exempt), whether or not pre-packaged."
+ },
+ {
+  "hsn": "0402",
+  "description": "Milk and cream, concentrated or containing added sugar (milk powder, condensed milk)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "milk-powder-malt-drinks"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "0402                           Milk and cream, concentrated or containing added sugar or other",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 68; nearest HSN-column line 68: '0402                           Milk and cream, concentrated ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "1901",
+  "description": "Malt extract; food preparations of flour, malt extract or milk (malt drinks, infant food)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "milk-powder-malt-drinks"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "70% millets by weight, pre-packaged and labelled; Malt extract, food",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 393; nearest HSN-column line 387: '118. 1901        Cocoa butter, fat and oil' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "1507",
+  "description": "Soya-bean oil and its fractions",
+  "gst_rate": 5,
+  "bcd_rate": 5,
+  "conditions": null,
+  "groups": [
+   "edible-oils"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "84.  1507          Soya-bean oil and its fractions, whether or not refined, but not",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 312; nearest HSN-column line 312: '84.  1507          Soya-bean oil and its fractions, whether ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Crude soy (1507 10 00) BCD 5% from 24 Sep 2026 (N/N 31/2026-Customs); refined soy (1507 90 10) 27.5%."
+ },
+ {
+  "hsn": "1511",
+  "description": "Palm oil and its fractions",
+  "gst_rate": 5,
+  "bcd_rate": 5,
+  "conditions": null,
+  "groups": [
+   "edible-oils"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "93.   1516          Palm oil and its fractions, whether or not refined, but not chemically",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 323; nearest HSN-column line 318: '88.   1511          Olive oil and its fractions, whether or ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Crude palm (1511 10 00) BCD 5% from 24 Sep 2026 (N/N 31/2026-Customs); refined palm (1511 90) 27.5%."
+ },
+ {
+  "hsn": "1512",
+  "description": "Sunflower-seed, safflower or cotton-seed oil",
+  "gst_rate": 5,
+  "bcd_rate": 0,
+  "conditions": null,
+  "groups": [
+   "edible-oils"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "1516          Sunflower-seed, safflower or cotton-seed oil and fractions thereof,",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 325; nearest HSN-column line 319: '89.   1512          modified' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Crude sunflower (1512 11 10) BCD nil from 24 Sep 2026 (N/N 31/2026-Customs); refined sunflower (1512 19 10) 22.5%."
+ },
+ {
+  "hsn": "1508",
+  "description": "Ground-nut oil",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "edible-oils"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "86.   1509          Ground-nut oil and its fractions, whether or not refined, but not",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 316; nearest HSN-column line 315: '85.   1508          chemically modified' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "1514",
+  "description": "Rape, colza or mustard oil",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "edible-oils"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "1518          Rape, colza or mustard oil and fractions thereof, whether or not",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 329; nearest HSN-column line 321: '91.   1514          not refined, but not chemically modified' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "1513",
+  "description": "Coconut (copra), palm kernel or babassu oil",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "edible-oils"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "1517          Coconut (copra), palm kernel or babassu oil and fractions thereof,",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 327; nearest HSN-column line 320: '90.   1513          Other oils and their fractions, obtained' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "1516",
+  "description": "Vanaspati, hydrogenated vegetable oils",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "vanaspati-margarine"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "102.  1602          hydrogenated, inter-esterified, re-esterified or elaidinised, whether or",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 335; nearest HSN-column line 344: 'heading 1516' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "1517",
+  "description": "Margarine; edible mixtures of fats",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "vanaspati-margarine"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "107.  1701 or1702   Margarine, linoxyn; Edible mixtures or preparations of animal,",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 341; nearest HSN-column line 327: '1517          Coconut (copra), palm kernel or babassu oil an' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "1006",
+  "description": "Rice, pre-packaged and labelled",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": "pre-packaged and labelled",
+  "groups": [
+   "rice"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Rice, pre-packaged and labelled",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 173; nearest HSN-column line 167: '1006                          than fresh turmeric, thyme, ba' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Loose rice is nil (N/N 10/2025 S.No 67)."
+ },
+ {
+  "hsn": "1101",
+  "description": "Wheat or meslin flour (atta), pre-packaged and labelled",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": "pre-packaged and labelled",
+  "groups": [
+   "atta-flour"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Wheat or meslin flour, pre-packaged and labelled",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 177; nearest HSN-column line 171: '1101                          Oats, pre-packaged and labelle' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Loose atta is nil (N/N 10/2025 S.No 70)."
+ },
+ {
+  "hsn": "0713",
+  "description": "Dried leguminous vegetables (pulses), pre-packaged and labelled",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": "pre-packaged and labelled",
+  "groups": [
+   "pulses-dal"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Dried leguminous vegetables, shelled, whether or not skinned or split",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 114; nearest HSN-column line 105: '20.  0713                  Ambergris, castoreum, civet and m' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Loose pulses are nil (N/N 10/2025 S.No 39)."
+ },
+ {
+  "hsn": "0902",
+  "description": "Tea, whether or not flavoured",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "tea"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "43.  0906                          Tea, whether or not flavoured [other than unprocessed green leaves",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 155; nearest HSN-column line 149: '37.  0902                          Peel of citrus fruit or m' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "0901",
+  "description": "Coffee, roasted",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "coffee"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "40.  0904                          Coffee roasted, whether or not decaffeinated; coffee husks and skins;",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 152; nearest HSN-column line 147: '35.  0901                          Fruit, dried, other than ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "2101",
+  "description": "Extracts, essences and concentrates of coffee (instant coffee)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "coffee"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "142.  2106                   Extracts, essences and concentrates of coffee, and preparations with",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 455; nearest HSN-column line 448: '137.  2101 30                as Ground-nuts, Cashew nut, roa' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "0207",
+  "description": "Meat and edible offal of poultry, other than fresh or chilled, pre-packaged and labelled",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": "frozen/processed, pre-packaged and labelled",
+  "groups": [
+   "chicken-meat",
+   "mutton-meat"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "0202, 0203, 0204, 0205, 0206,  All goods, other than fresh or chilled, pre-packaged and labelled",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 64; nearest HSN-column line 65: '3.     0207, 0208, 0209, 0210' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Fresh or chilled meat is nil (N/N 10/2025)."
+ },
+ {
+  "hsn": "0201",
+  "description": "Meat of bovine animals, fresh or chilled",
+  "gst_rate": 0,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "mutton-meat"
+  ],
+  "source": {
+   "title": "Notification No. 10/2025-Central Tax (Rate), G.S.R. 660(E), 17 September 2025 (CGST exemptions, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://taxo.online/wp-content/uploads/2025/09/NN-10-2025_CT_R.pdf",
+   "year": 2025
+  },
+  "quote": "7. 0201 Meat of bovine animals, fresh or chilled",
+  "locator": "N/N 10/2025-CT(R) Schedule S.No 7 (gov-texts/cgst-rate-notification-10-2025.txt line 29)",
+  "notification": "10/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Nil (exempt)."
+ },
+ {
+  "hsn": "0302",
+  "description": "Fish, fresh or chilled",
+  "gst_rate": 0,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "fish-seafood"
+  ],
+  "source": {
+   "title": "Notification No. 10/2025-Central Tax (Rate), G.S.R. 660(E), 17 September 2025 (CGST exemptions, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://taxo.online/wp-content/uploads/2025/09/NN-10-2025_CT_R.pdf",
+   "year": 2025
+  },
+  "quote": "12. 0302 Fish, fresh or chilled, excluding fish fillets and other fish meat of",
+  "locator": "N/N 10/2025-CT(R) Schedule S.No 12 (gov-texts/cgst-rate-notification-10-2025.txt line 41)",
+  "notification": "10/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Nil (exempt). Frozen, pre-packaged fish is 5% (Sch I)."
+ },
+ {
+  "hsn": "0407",
+  "description": "Birds' eggs, in shell",
+  "gst_rate": 0,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "eggs"
+  ],
+  "source": {
+   "title": "Notification No. 10/2025-Central Tax (Rate), G.S.R. 660(E), 17 September 2025 (CGST exemptions, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://taxo.online/wp-content/uploads/2025/09/NN-10-2025_CT_R.pdf",
+   "year": 2025
+  },
+  "quote": "18. 0407 Birds' eggs, in shell, fresh, preserved or cooked",
+  "locator": "N/N 10/2025-CT(R) Schedule S.No 18 (gov-texts/cgst-rate-notification-10-2025.txt line 53)",
+  "notification": "10/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Nil (exempt)."
+ },
+ {
+  "hsn": "0701",
+  "description": "Potatoes, fresh or chilled",
+  "gst_rate": 0,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "fresh-vegetables"
+  ],
+  "source": {
+   "title": "Notification No. 10/2025-Central Tax (Rate), G.S.R. 660(E), 17 September 2025 (CGST exemptions, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://taxo.online/wp-content/uploads/2025/09/NN-10-2025_CT_R.pdf",
+   "year": 2025
+  },
+  "quote": "27. 0701 Potatoes, fresh or chilled",
+  "locator": "N/N 10/2025-CT(R) Schedule S.No 27 (gov-texts/cgst-rate-notification-10-2025.txt line 69)",
+  "notification": "10/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Nil (exempt); other fresh vegetables 0702-0709 are also nil."
+ },
+ {
+  "hsn": "0803",
+  "description": "Bananas, fresh or dried",
+  "gst_rate": 0,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "fresh-fruits"
+  ],
+  "source": {
+   "title": "Notification No. 10/2025-Central Tax (Rate), G.S.R. 660(E), 17 September 2025 (CGST exemptions, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://taxo.online/wp-content/uploads/2025/09/NN-10-2025_CT_R.pdf",
+   "year": 2025
+  },
+  "quote": "46. 0803 Bananas, including plantains, fresh or dried",
+  "locator": "N/N 10/2025-CT(R) Schedule S.No 46 (gov-texts/cgst-rate-notification-10-2025.txt line 104)",
+  "notification": "10/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Nil (exempt); other fresh fruits 0804-0810 are also nil."
+ },
+ {
+  "hsn": "0802",
+  "description": "Other nuts, dried (almonds, walnuts, pistachios)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "dry-fruits-nuts"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Dried areca nuts, whether or not shelled or peeled; Other nuts, dried,",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 123; nearest HSN-column line 130: '24.  0802, 0813                    Chestnuts (singhada), dri' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "0801",
+  "description": "Cashew nuts, dried",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "dry-fruits-nuts"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Cashew nuts, whether or not shelled or peeled, desiccated coconuts;",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 120; nearest HSN-column line 109: '22.  0801                  Animal products not elsewhere spe' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "0409",
+  "description": "Natural honey, pre-packaged and labelled",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": "pre-packaged and labelled",
+  "groups": [
+   "honey"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Natural honey, pre-packaged and labelled",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 88; nearest HSN-column line 85: '10.  0409                  steaming or by boiling in water, ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Loose honey is nil (N/N 10/2025 S.No 19)."
+ },
+ {
+  "hsn": "2309",
+  "description": "Preparations of a kind used in animal feeding (incl. dog and cat food)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "pet-food"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "161. 2309                      Fish soluble paste",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 545; nearest HSN-column line 545: '161. 2309                      Fish soluble paste' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Cattle/poultry/aquatic feed is nil (N/N 10/2025 S.No 105). Quote is the S.No/HSN line: on this page the PDF text extraction misaligns the description column, so the words printed beside it belong to a neighbouring entry."
+ },
+ {
+  "hsn": "2202",
+  "description": "Aerated waters and beverages containing added sugar or flavoured",
+  "gst_rate": 40,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "soft-drinks"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "All goods (including aerated waters), containing added sugar or other",
+  "locator": "N/N 9/2025-CT(R) Schedule III (20.0% CGST): description line 3347; nearest HSN-column line 3346: '2202 10                                                     ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "40% (Sch III)."
+ },
+ {
+  "hsn": "2202",
+  "description": "Caffeinated beverages",
+  "gst_rate": 40,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "energy-sports-drinks"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "4. 2202                             Caffeinated Beverages",
+  "locator": "N/N 9/2025-CT(R) Schedule III (20.0% CGST): description line 3351; nearest HSN-column line 3351: '4. 2202                             Caffeinated Beverages' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "illustrative",
+  "notes": "40% (Sch III). N/N 01/2026-CT(R) amended 2202 beverages; not reviewed here."
+ },
+ {
+  "hsn": "2201",
+  "description": "Waters incl. mineral waters and aerated waters, not containing sugar",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "packaged-water"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Waters, including natural or artificial mineral waters and aerated",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 483; nearest HSN-column line 463: '147.  2201 90 10             Yeasts (active and inactive); o' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "2009",
+  "description": "Fruit and vegetable juices",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "fruit-juices"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "139.  2103                   Fruit or nut juices (including grape must) and vegetable juices,",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 451; nearest HSN-column line 443: '134.  2009 89 90             pastes, obtained by cooking, wh' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Carbonated fruit drinks are 40% (Sch III S.No 4)."
+ },
+ {
+  "hsn": "2402",
+  "description": "Cigarettes, cigars, cheroots",
+  "gst_rate": 28,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "tobacco-products"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "2402                    Cigars, cheroots, cigarillos and cigarettes, of tobacco or of tobacco substitutes",
+  "locator": "N/N 9/2025-CT(R) Schedule VII (14.0% CGST): description line 3459; nearest HSN-column line 3459: '2402                    Cigars, cheroots, cigarillos and cig' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Sch VII (28%) plus compensation cess (not modelled)."
+ },
+ {
+  "hsn": "61",
+  "description": "Knitted apparel, sale value not exceeding Rs 2,500 per piece",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": "<= Rs 2,500 per piece",
+  "groups": [
+   "t-shirts-knitwear",
+   "innerwear-socks",
+   "kids-babywear",
+   "womens-ethnic-wear"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Article of apparel and clothing accessories, knitted or crocheted, of",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1219; nearest HSN-column line 1195: '388. 61                          Textile wicks, woven, plait' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "62",
+  "description": "Woven apparel, sale value not exceeding Rs 2,500 per piece",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": "<= Rs 2,500 per piece",
+  "groups": [
+   "shirts-trousers-jeans",
+   "womens-ethnic-wear",
+   "kids-babywear"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Articles of apparel and clothing accessories, not knitted or crocheted,",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1221; nearest HSN-column line 1196: '389. 62                          candles or the like; incand' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "61",
+  "description": "Knitted apparel, sale value exceeding Rs 2,500 per piece",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": "> Rs 2,500 per piece",
+  "groups": [
+   "t-shirts-knitwear",
+   "innerwear-socks"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "204. 6403                  value exceeding Rs. 2500 per piece",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2120; nearest HSN-column line 2111: '197. 61                    Calendars of any kind, printed, i' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "62",
+  "description": "Woven apparel, sale value exceeding Rs 2,500 per piece",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": "> Rs 2,500 per piece",
+  "groups": [
+   "shirts-trousers-jeans",
+   "womens-ethnic-wear"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "206. 6405                  sale value exceeding Rs. 2500 per piece",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2122; nearest HSN-column line 2112: '198. 62                    Other printed matter, including p' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "63",
+  "description": "Other made up textile articles (bedsheets, towels, curtains), sale value not exceeding Rs 2,500 per piece",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": "<= Rs 2,500 per piece",
+  "groups": [
+   "home-textiles"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Other made up textile articles, sets, of sale value not exceeding Rs.",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1223; nearest HSN-column line 1197: '390. 63 [other than 6305 32 00,  mantle fabric therefor, whe' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "5208",
+  "description": "Woven fabrics of cotton",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "sarees-fabrics"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "334. 5208 to 5212            Woven fabrics of cotton",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1058; nearest HSN-column line 1058: '334. 5208 to 5212            Woven fabrics of cotton' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "5007",
+  "description": "Woven fabrics of silk",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "sarees-fabrics"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "326. 5007                    Woven fabrics of silk or of silk waste",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1042; nearest HSN-column line 1042: '326. 5007                    Woven fabrics of silk or of sil' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "5701",
+  "description": "Carpets and other textile floor coverings",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "carpets-rugs"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "371.  5808              Carpets and other textile floor coverings, knotted, whether or not",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1135; nearest HSN-column line 1122: '358.  5701              thread, imitation zari thread or yar' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "5205",
+  "description": "Cotton yarn (other than sewing thread)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "yarn-thread"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "333. 5205 to 5207            Cotton yarn [other than khadi yarn]",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1056; nearest HSN-column line 1056: '333. 5205 to 5207            Cotton yarn [other than khadi y' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "64",
+  "description": "Footwear of sale value not exceeding Rs 2,500 per pair",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": "<= Rs 2,500 per pair",
+  "groups": [
+   "leather-footwear",
+   "sports-shoes",
+   "slippers-sandals"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Footwear of sale value not exceeding Rs.2500 per pair",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1226; nearest HSN-column line 1201: '392. 64                          whether or not impregnated,' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "6403",
+  "description": "Footwear with leather uppers (above Rs 2,500 per pair)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": "> Rs 2,500 per pair",
+  "groups": [
+   "leather-footwear"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "204. 6403                  value exceeding Rs. 2500 per piece",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2120; nearest HSN-column line 2120: '204. 6403                  value exceeding Rs. 2500 per piec' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Quote is the S.No/HSN line: on this page the PDF text extraction misaligns the description column, so the words printed beside it belong to a neighbouring entry."
+ },
+ {
+  "hsn": "6404",
+  "description": "Footwear with textile uppers (above Rs 2,500 per pair)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": "> Rs 2,500 per pair",
+  "groups": [
+   "sports-shoes"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "leather and uppers of textile materials",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2136; nearest HSN-column line 2121: '205. 6404                  Articles of apparel and clothing ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "4202",
+  "description": "Trunks, suitcases, handbags, wallets and similar containers",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "bags-luggage"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Trunks, suit-cases, vanity-cases, executive-cases, brief-cases, school",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 1968; nearest HSN-column line 1944: '145. 4202  Conveyor or transmission belts or belting, of vul' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Handbags/shopping bags of jute or cotton are 5% (Sch I)."
+ },
+ {
+  "hsn": "9403",
+  "description": "Other furniture and parts thereof",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "wooden-furniture",
+   "metal-furniture",
+   "plastic-furniture",
+   "modular-kitchen"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "612. 9403              loading firearms, very pistols and other devices designed to project only",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 3201; nearest HSN-column line 3201: '612. 9403              loading firearms, very pistols and ot' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Bamboo, cane and rattan furniture is 5% (Sch I). Quote is the S.No/HSN line: on this page the PDF text extraction misaligns the description column, so the words printed beside it belong to a neighbouring entry."
+ },
+ {
+  "hsn": "9401",
+  "description": "Seats (sofas, chairs), other than of bamboo/cane",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "sofas-upholstered"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Seats (other than those of heading 9402), whether or not convertible into",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 3212; nearest HSN-column line 3198: '9401 10 00]   Military weapons other than revolvers, pistols' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "9404",
+  "description": "Mattress supports; mattresses, quilts, pillows",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "mattresses"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Mattress supports; articles of bedding and similar furnishing (for",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 3222; nearest HSN-column line 3202: '613. 9404              signal flares, pistols and revolvers ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8418",
+  "description": "Refrigerators, freezers and other refrigerating equipment",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "refrigerators"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Refrigerators, freezers and other refrigerating or freezing equipment,",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2587; nearest HSN-column line 2562: '407. 8418                       Hydraulic power engines and ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8450",
+  "description": "Household or laundry-type washing machines",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "washing-machines"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "446. 8460  Household or laundry-type washing machines, including machines",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2684; nearest HSN-column line 2686: '447. 8461  Machinery (other than machines of heading 8450) f' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8415",
+  "description": "Air-conditioning machines",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "air-conditioners"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Air-conditioning machines, comprising a motor-driven fan and elements",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2579; nearest HSN-column line 2589: 'heading 8415' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8414",
+  "description": "Fans, air or vacuum pumps and compressors",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "fans-coolers",
+   "power-tools"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Air or vacuum pumps, air or other gas compressors and fans;",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2571; nearest HSN-column line 2558: '403. 8414 90 12                 Hydraulic turbines, water wh' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8479",
+  "description": "Air coolers (machines having individual functions)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "fans-coolers"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Machines and mechanical appliances having individual functions, not",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2773; nearest HSN-column line 2745: '464. 8479  optical readers, machines for transcribing data o' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8509",
+  "description": "Electro-mechanical domestic appliances (mixer grinders, juicers)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "mixer-grinders"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Electro-mechanical domestic appliances, with self-contained electric",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2824; nearest HSN-column line 2809: '482. 8509      Electric motors and generators (excluding gen' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8516",
+  "description": "Electric water heaters, hair dryers, irons, microwave ovens, cookers",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "water-heaters",
+   "kitchen-electric-appliances"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Electric instantaneous or storage water heaters and immersion heaters;",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2848; nearest HSN-column line 2819: '489. 8516      couplings, clutches and brakes; electro-magne' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8421",
+  "description": "Filtering or purifying machinery for liquids (water purifiers)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "water-purifiers"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Centrifuges, including centrifugal dryers; filtering or purifying",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2600; nearest HSN-column line 2566: '410. 8421                       handling water, namely, cent' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8508",
+  "description": "Vacuum cleaners",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "vacuum-cleaners"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Vacuum cleaners",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2823; nearest HSN-column line 2825: 'motor, other than vacuum cleaners of heading 8508' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "7321",
+  "description": "Stoves, ranges, cookers (LPG stoves), non-electric",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "gas-stoves-chimneys"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Stoves, ranges, grates, cookers (including those with subsidiary boilers",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2366; nearest HSN-column line 2363: '299. 7321       similar articles, for use in the hand, of ir' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Kerosene stoves are 5% (Sch I)."
+ },
+ {
+  "hsn": "8452",
+  "description": "Sewing machines",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "sewing-machines"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "436. 8479                             Sewing machines, other than book-sewing machine of heading 8440;",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1292; nearest HSN-column line 1290: '435. 8452                             mechanical or thermal ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "7323",
+  "description": "Table, kitchen or other household articles of iron and steel; utensils",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "cookware-utensils"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "419.  7615                       Table, kitchen or other household articles of iron & steel; Utensils",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1263; nearest HSN-column line 1260: '416.  7323                       Kerosene burners, kerosene ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "7615",
+  "description": "Table, kitchen or other household articles of aluminium; utensils",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "cookware-utensils"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Table, kitchen or other household articles of aluminium; Utensils",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1266; nearest HSN-column line 1263: '419.  7615                       Table, kitchen or other hou' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8301",
+  "description": "Padlocks and locks, of base metal",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "locks-hardware"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "383. 8309        Padlocks and locks (key, combination or electrically operated), of base",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2499; nearest HSN-column line 2490: '376. 8301        Knives with cutting blades, serrated or not' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8205",
+  "description": "Hand tools (not elsewhere specified)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "hand-tools"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Hand tools (including glaziers' diamonds), not elsewhere specified or",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2472; nearest HSN-column line 2477: 'Tools of two or more of the headings 8202 to 8205, put up in' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Manually operated agricultural implements (8201) are nil."
+ },
+ {
+  "hsn": "3924",
+  "description": "Tableware, kitchenware, other household articles of plastics",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "plastic-houseware"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "128. 4002  Tableware, kitchenware, other household articles and hygienic or toilet",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 1921; nearest HSN-column line 1918: '125. 3924  covers, flushing cisterns and similar sanitary wa' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "3925",
+  "description": "Builders' ware of plastics (incl. tanks over 300 litres)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "water-tanks"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "129. 4003  Builders' ware of plastics, not elsewhere specified or included",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 1923; nearest HSN-column line 1919: '126. 3925  Articles for the conveyance or packing of goods, ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "7013",
+  "description": "Glassware of a kind used for table, kitchen",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "glassware-crockery"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "259. 7020        Glassware of a kind used for table, kitchen, toilet, office, indoor",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2257; nearest HSN-column line 2247: '252. 7013        other materials' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "6911",
+  "description": "Tableware and kitchenware of porcelain or china",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "glassware-crockery"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Tableware, kitchenware, other household articles and toilet articles,",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1246; nearest HSN-column line 1243: '403.  6911                       goods essentially of stone' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8539",
+  "description": "Electric filament or discharge lamps; LED lamps",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "lighting-led"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "511. 8539        clock",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2884; nearest HSN-column line 2884: '511. 8539        clock' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Quote is the S.No/HSN line: on this page the PDF text extraction misaligns the description column, so the words printed beside it belong to a neighbouring entry."
+ },
+ {
+  "hsn": "9405",
+  "description": "Luminaires and lighting fittings",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "lighting-led"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Luminaires and lighting fittings including searchlights and spotlights",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 3229; nearest HSN-column line 3204: '614. 9405              Other arms (for example, spring, air ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8507",
+  "description": "Electric accumulators (incl. lithium-ion and lead-acid batteries)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "batteries"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "490. 8517      Electric accumulators, including separators therefor, whether or not",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2821; nearest HSN-column line 2807: '480. 8507      G.S.R. 338 (E) dated the 23rd March, 2016), w' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8506",
+  "description": "Primary cells and primary batteries",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "batteries"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Primary cells and primary batteries",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2820; nearest HSN-column line 2806: '479. 8506      (Management) Rules, 2016 (published in the Ga' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8504",
+  "description": "Static converters (inverters, UPS, chargers); transformers",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "inverters-ups-stabilizers"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "485. 8512      Electrical transformers, static converters (for example, rectifiers) and",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2813; nearest HSN-column line 2803: '477. 8504' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8544",
+  "description": "Insulated wire and cable",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "wires-cables"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "519. 8547             Insulated (including enamelled or anodised) wire, cable (including co-",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2932; nearest HSN-column line 2927: '516. 8544             devices; Light-Emitting Diodes (LED), ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8536",
+  "description": "Switches, sockets, plugs, fuses (<= 1000 V)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "switches-mcb"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Electrical apparatus for switching or protecting electrical circuits, or for",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2902; nearest HSN-column line 2912: 'two or more apparatus of heading 8535 or 8536, for electric ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8541",
+  "description": "Photovoltaic cells, assembled in modules or panels (solar power devices)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "solar-panels"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "442. 8701                     (h) Photo voltaic cells, whether or not assembled in modules or made",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1307; HSN not found in this schedule's HSN column (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "illustrative",
+  "notes": "Entry covers renewable-energy devices and parts for their manufacture."
+ },
+ {
+  "hsn": "8413",
+  "description": "Pumps for liquids (power-driven water pumps, submersible pumps)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "pumps-motors"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "primarily designed for handling water, namely, centrifugal pumps",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2535; nearest HSN-column line 2553: '400. 8413                       [other than aircraft engines' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Hand pumps are 5% (Sch I); solar water pumps fall in the 5% renewable-device entry."
+ },
+ {
+  "hsn": "8501",
+  "description": "Electric motors and generators",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "electric-motors-generators"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "482. 8509      Electric motors and generators (excluding generating sets)",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2809; nearest HSN-column line 2812: '8501 or 8502' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8502",
+  "description": "Electric generating sets (DG sets)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "electric-motors-generators"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "483. 8510      Electric generating sets and rotary converters",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2810; nearest HSN-column line 2812: '8501 or 8502' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8467",
+  "description": "Tools for working in the hand, with self-contained motor (power tools)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "power-tools"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "456. 8471  Tools for working in the hand, pneumatic, hydraulic or with self-",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2735; nearest HSN-column line 2732: '453. 8467  machines of headings 8456 to 8465 including work ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8517",
+  "description": "Telephone sets incl. smartphones; other apparatus for transmission of voice/data",
+  "gst_rate": 18,
+  "bcd_rate": 15,
+  "conditions": null,
+  "groups": [
+   "smartphones",
+   "networking-settop",
+   "smartwatches-wearables"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "490. 8517      Electric accumulators, including separators therefor, whether or not",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2821; nearest HSN-column line 2821: '490. 8517      Electric accumulators, including separators t' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "BCD on mobile phones (8517 13 00) 15% since Budget 2024-25 (PIB PRID 2035581). Quote is the S.No/HSN line: on this page the PDF text extraction misaligns the description column, so the words printed beside it belong to a neighbouring entry."
+ },
+ {
+  "hsn": "8471",
+  "description": "Automatic data processing machines (laptops, desktops, tablets)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "laptops-computers",
+   "computer-peripherals"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "463. 8478  Automatic data processing machines and units thereof; magnetic or",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2744; nearest HSN-column line 2735: '456. 8471  Tools for working in the hand, pneumatic, hydraul' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8443",
+  "description": "Printers, copying machines",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "computer-peripherals"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Printing machinery used for printing by means of plates, cylinders and",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2658; nearest HSN-column line 2628: '430. 8443  mechanical shovels, excavators, shovel loaders, t' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8528",
+  "description": "Monitors, projectors, television receivers, set-top boxes",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "televisions",
+   "networking-settop",
+   "computer-peripherals"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Television set (including LCD or LED television), Computer Monitors,",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2885; nearest HSN-column line 2891: '8525 to 8528' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8518",
+  "description": "Microphones, loudspeakers, headphones and earphones",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "audio-headphones"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Microphones and stands therefore; loudspeakers, whether or not",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2858; nearest HSN-column line 2857: '491. 8518' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8525",
+  "description": "Television cameras, digital cameras, video recorders (incl. CCTV)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "cameras-cctv"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "507. 8535        cameras, digital cameras and video camera recorders [other than",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2877; nearest HSN-column line 2865: '497. 8525        a video tuner' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "9102",
+  "description": "Wrist-watches, pocket-watches",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "watches-clocks",
+   "smartwatches-wearables"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Wrist-watches, pocket-watches and other watches, including stop-",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 3155; nearest HSN-column line 3138: '584. 9102  instruments and apparatus for medical, surgical, ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "9504",
+  "description": "Video game consoles and machines",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "gaming-consoles"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Video game consoles and machines, articles of funfair, table or parlour",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 3239; nearest HSN-column line 3244: '618. 9505                          card, chess board, carom ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8703",
+  "description": "Petrol/LPG/CNG cars <= 1200 cc and <= 4000 mm; diesel cars <= 1500 cc and <= 4000 mm",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": "engine and length limits of Sch II S.No 533-539",
+  "groups": [
+   "cars",
+   "three-wheelers-erickshaw"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "538. 8703 40, 8703 60  Diesel driven motor vehicles of engine capacity not exceeding 1500 cc",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2988; nearest HSN-column line 2988: '538. 8703 40, 8703 60  Diesel driven motor vehicles of engin' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Larger cars are 40% (next row)."
+ },
+ {
+  "hsn": "8703",
+  "description": "Other motor cars (above the small-car limits)",
+  "gst_rate": 40,
+  "bcd_rate": null,
+  "conditions": "above the small-car limits",
+  "groups": [
+   "cars"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Motor cars and other motor vehicles principally designed for the",
+  "locator": "N/N 9/2025-CT(R) Schedule III (20.0% CGST): description line 3354; nearest HSN-column line 3353: '5. 8703                             juice' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "40% (Sch III)."
+ },
+ {
+  "hsn": "87",
+  "description": "Electrically operated vehicles (incl. two and three wheelers, e-bicycles)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "electric-cars",
+   "electric-two-wheelers",
+   "three-wheelers-erickshaw"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "457. 8713                     Electrically operated vehicles, including two and three wheeled",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1323; nearest HSN-column line 1305: '441. 87                       (f) Solar lantern / solar lamp' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8711",
+  "description": "Motorcycles and scooters (engine capacity <= 350 cc)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": "<= 350 cc",
+  "groups": [
+   "motorcycles",
+   "scooters"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "547. 8714        Motorcycles (including mopeds) and cycles fitted with an auxiliary",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 3056; nearest HSN-column line 3055: '546. 8711        railway station platforms; parts of the for' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Motorcycles above 350 cc are 40% (Sch III S.No 8)."
+ },
+ {
+  "hsn": "8711",
+  "description": "Motorcycles of engine capacity exceeding 350 cc",
+  "gst_rate": 40,
+  "bcd_rate": null,
+  "conditions": "> 350 cc",
+  "groups": [
+   "motorcycles"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Motorcycles of engine capacity exceeding 350 cc",
+  "locator": "N/N 9/2025-CT(R) Schedule III (20.0% CGST): description line 3375; nearest HSN-column line 3368: '8. 8711                   piston engine [diesel-or semi dies' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8712",
+  "description": "Bicycles and other cycles, not motorised",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "bicycles"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Bicycles and other cycles (including delivery tricycles), not",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1351; nearest HSN-column line 1356: 'tricycles), not motorised, of heading 8712' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8704",
+  "description": "Motor vehicles for the transport of goods",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "trucks-buses"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Motor vehicles for the transport of goods, including Refrigerated motor",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 3039; HSN not found in this schedule's HSN column (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "illustrative",
+  "notes": ""
+ },
+ {
+  "hsn": "8701",
+  "description": "Tractors (except road tractors > 1800 cc)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "tractors-farm-machinery"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Tractors (except road tractors for semi-trailers of engine capacity",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1329; nearest HSN-column line 1307: '442. 8701                     (h) Photo voltaic cells, wheth' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8432",
+  "description": "Agricultural machinery for soil preparation or cultivation",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "tractors-farm-machinery"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "432. 8432                             Agricultural, horticultural or forestry machinery for soil preparation",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1284; nearest HSN-column line 1284: '432. 8432                             Agricultural, horticul' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "4011",
+  "description": "New pneumatic tyres, of rubber",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "tyres"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "New pneumatic tyres, of rubber (other than of a kind used on/in",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 1945; nearest HSN-column line 1931: '137. 4011  conjugated diene rubber (EPDM)' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "illustrative",
+  "notes": "N/N 02/2026-CT(R) (27 Oct 2026) amended tyre entries; not reviewed here."
+ },
+ {
+  "hsn": "8708",
+  "description": "Parts and accessories of motor vehicles",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "auto-parts"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Goods which are not specified in Schedule I, III, IV, V, VI or VII",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 3339 (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "illustrative",
+  "notes": "Assumed to fall in the residual Sch II entry; tractor parts are 5% (Sch I)."
+ },
+ {
+  "hsn": "8714",
+  "description": "Parts and accessories of bicycles",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "bicycles"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Parts and accessories of bicycles and other cycles (including delivery",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1355; nearest HSN-column line 1325: '459. 8714 20                  Explanation.- For the purposes' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "6506",
+  "description": "Safety headgear (helmets)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "helmets"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "212. 6506                  stitching, riveting, nailing, screwing, plugging or similar processes",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2131; nearest HSN-column line 2131: '212. 6506                  stitching, riveting, nailing, scr' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Quote is the S.No/HSN line: on this page the PDF text extraction misaligns the description column, so the words printed beside it belong to a neighbouring entry."
+ },
+ {
+  "hsn": "2710",
+  "description": "Lubricating oils and greases (petroleum)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "lubricants"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "33. 2714                Petroleum oils and oils obtained from bituminous minerals, other than",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 1614; nearest HSN-column line 1607: '29. 2710                whether or not dehydrated or partial' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Petrol, diesel and ATF remain outside GST."
+ },
+ {
+  "hsn": "2711",
+  "description": "LPG supplied for domestic use",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": "domestic household supply",
+  "groups": [
+   "lpg"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Liquefied Butane and Liquefied Petroleum Gases (LPG) for supply",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 675; nearest HSN-column line 681: '209. 2711 12 00 2711 13 00, 2711 Liquefied Propane and Butan' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Non-domestic LPG is 18% (Sch II)."
+ },
+ {
+  "hsn": "2523",
+  "description": "Portland cement, aluminous cement, slag cement",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "cement",
+   "ready-mix-concrete"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "10. 2601                       Portland cement, aluminous cement, slag cement, super sulphate cement",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 1580; nearest HSN-column line 1578: '9. 2523                        Marble and travertine, other ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "6810",
+  "description": "Paving blocks, bricks and articles of cement or concrete",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "bricks-blocks"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Paving blocks, slabs, bricks, squares, tiles and other articles of pressed",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2265; HSN not found in this schedule's HSN column (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "illustrative",
+  "notes": "Clay bricks may be under a special composition rate notified separately; not reviewed."
+ },
+ {
+  "hsn": "3824",
+  "description": "Ready-mix concrete; prepared binders",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "ready-mix-concrete"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Prepared binders for foundry moulds or cores; chemical products and",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 1878; nearest HSN-column line 1863: '110. 3824          than products of heading 3801 [other than' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "6907",
+  "description": "Ceramic flags and paving, hearth or wall tiles",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "tiles-sanitaryware"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Ceramic flags and paving, hearth or wall tiles; ceramic mosaic cubes and",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2224; nearest HSN-column line 2190: '238. 6907  straw or of shavings, chips, particles, sawdust o' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "6910",
+  "description": "Ceramic sinks, wash basins, water closet pans",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "tiles-sanitaryware"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "242. 7002        Ceramic sinks, wash basins, wash basin pedestals, baths, bidets, water",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2232; nearest HSN-column line 2230: '240. 6910        ceramic pots, jars and similar articles of ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "8481",
+  "description": "Taps, cocks, valves",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "taps-bath-fittings"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Taps, cocks, valves and similar appliances for pipes, boiler shells, tanks,",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2779; nearest HSN-column line 2747: '466. 8481  included' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "3917",
+  "description": "Tubes, pipes and hoses of plastics",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "pvc-pipes"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Tubes, pipes and hoses, and fittings therefor, of plastics",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 1905; nearest HSN-column line 1873: '118. 3917          Prepared culture media for development or' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "7214",
+  "description": "Bars and rods of iron or non-alloy steel (incl. TMT)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "steel-tmt-bars"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "269. 7216          All bars and rods, of iron or non-alloy steel",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2296; HSN not found in this schedule's HSN column (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "illustrative",
+  "notes": ""
+ },
+ {
+  "hsn": "7208",
+  "description": "Flat-rolled products of iron or non-alloy steel",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "steel-sheets-sections"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "268. 7213 to 7215  All flat-rolled products of iron or non-alloy steel",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2295; nearest HSN-column line 2294: '267. 7208 to 7212  Semi-finished products of iron or non-all' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "7306",
+  "description": "Other tubes, pipes and hollow profiles of iron or steel",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "steel-pipes-tubes"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "290. 7312          Other tubes, pipes and hollow profiles (for example, open seam or",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2323; nearest HSN-column line 2314: '284. 7306          point rods and other crossing pieces, sle' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "7604",
+  "description": "Aluminium bars, rods and profiles",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "aluminium-products"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Aluminium bars, rods and profiles",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2415; nearest HSN-column line 2404: '333. 7604       Unwrought nickel' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "7407",
+  "description": "Copper bars, rods and profiles",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "copper-brass-products"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "320. 7418       Copper bars, rods and profiles",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2388; nearest HSN-column line 2379: '312. 7407       Sanitary ware and parts thereof, of iron and' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "4412",
+  "description": "Plywood, veneered panels and similar laminated wood",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "plywood-boards"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "170. 4805               Plywood, veneered panels and similar laminated wood",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2011; nearest HSN-column line 1996: '159. 4412               wood), for plywood or for similar la' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "4418",
+  "description": "Builders' joinery and carpentry of wood (doors, windows)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "doors-windows-wood"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Builders' joinery and carpentry of wood, including cellular wood panels,",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2014; nearest HSN-column line 1999: '162. 4418               splints]' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "4407",
+  "description": "Wood sawn or chipped lengthwise",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "timber"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Wood sawn or chipped",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 1994; nearest HSN-column line 1988: '154. 4407               Tanned or dressed furskins (includin' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "7005",
+  "description": "Float glass and surface ground or polished glass, in sheets",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "glass-sheets"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "249. 7009        Float glass and surface ground or polished glass, in sheets, whether or",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2242; nearest HSN-column line 2245: '251. 7011        Glass of heading 7003, 7004 or 7005, bent, ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "6802",
+  "description": "Worked monumental or building stone (granite, marble slabs)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "stone-granite-marble"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Worked monumental or building stone (except slate) and articles",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2162; nearest HSN-column line 2138: '218. 6802                  Parts of footwear (including uppe' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "2505",
+  "description": "Natural sands of all kinds",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "sand-aggregates"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "166. 2505                      Natural sands of all kinds, whether or not coloured, other than metal",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 557; nearest HSN-column line 557: '166. 2505                      Natural sands of all kinds, w' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "2517",
+  "description": "Pebbles, gravel, broken or crushed stone",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "sand-aggregates"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "183.  2518                          Pebbles, gravel, broken or crushed stone, of a kind commonly used",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 622; nearest HSN-column line 620: '182.  2517                          Granite crude or roughly' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "2520",
+  "description": "Gypsum; anhydrite; plasters",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "gypsum-pop"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "192.  2529                          Gypsum; anhydrite; plasters (consisting of calcined gypsum or",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 636; nearest HSN-column line 626: '185.  2520                          the materials cited in t' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "6811",
+  "description": "Articles of asbestos-cement, of cellulose fibre-cement",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "fibre-cement-sheets"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Articles of asbestos-cement, of cellulose fibre-cement or the like",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2196; nearest HSN-column line 2201: 'heading 6811 or 6813' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "3209",
+  "description": "Paints and varnishes (water-based)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "paints"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Paints and varnishes (including enamels and lacquers) based on",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 1687; nearest HSN-column line 1671: '51. 3209        matter of vegetable or animal origin' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "3506",
+  "description": "Prepared glues and adhesives",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "adhesives"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Prepared glues and other prepared adhesives, not elsewhere specified or",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 1783; nearest HSN-column line 1746: '75. 3506        in the form of cakes, moulded pieces or shap' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "3401",
+  "description": "Toilet soap (bars, cakes, moulded pieces)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "soaps"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Toilet Soap (other than industrial soap) in the form of bars, cakes,",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 844; nearest HSN-column line 824: '251.  3401        Mineral or chemical fertilisers, nitrogeno' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "3402",
+  "description": "Washing and cleaning preparations, detergents",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "detergents-cleaners"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Organic surface-active agents (other than soap); surface-active",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 1752; nearest HSN-column line 1734: '67. 3402        oil, shampoo]' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "3305",
+  "description": "Preparations for use on the hair (shampoo, hair oil)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "shampoo-haircare"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Hair oil, shampoo",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 838; nearest HSN-column line 818: '245.  3305        dental adhesion barriers, whether or not a' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "3306",
+  "description": "Preparations for oral or dental hygiene (toothpaste)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "oral-care"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Toothpaste",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 839; nearest HSN-column line 821: '248.  3306 20 00  irrigator kit, sleeves, belt, micro-pore t' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "9603",
+  "description": "Toothbrushes",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "oral-care"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "504. 9603 21 00                   Tooth brushes including dental-plate brushes",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1468; nearest HSN-column line 1468: '504. 9603 21 00                   Tooth brushes including de' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "3304",
+  "description": "Beauty or make-up preparations, skin-care preparations",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "skin-care-cosmetics"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "64. 3307        Beauty or make-up preparations and preparations for the care of the skin",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 1729; nearest HSN-column line 1726: '61. 3304        (DTMO), De-mentholised oil (DMO), Spearmint ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Talcum and face powder are 5% (Sch I)."
+ },
+ {
+  "hsn": "3303",
+  "description": "Perfumes and toilet waters",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "perfumes-deodorants"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "63. 3306        Perfumes and toilet waters",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 1728; nearest HSN-column line 1725: '60. 3303' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "3307",
+  "description": "Agarbatti, lobhan, dhoop batti, dhoop, sambhrani",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "incense-pooja"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Agarbatti, lobhan, dhoop batti, dhoop, sambraani",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 843; nearest HSN-column line 823: '250.  3307 41 00  packaged and labelled' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "9619",
+  "description": "Diapers, napkin liners (sanitary pads are nil)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "diapers-sanitary"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "507.  9619 00 30, 9619 00 40, or  All goods",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1478; nearest HSN-column line 1478: '507.  9619 00 30, 9619 00 40, or  All goods' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Entry printed as '9619 00 30, 9619 00 40, or 9619 00 90'. Sanitary towels/napkins/tampons are nil (N/N 10/2025 S.No 165)."
+ },
+ {
+  "hsn": "3004",
+  "description": "Medicaments (mixed or unmixed) put up in measured doses",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "medicines",
+   "ayurvedic-herbal"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "233. 3003                  Medicaments (excluding goods of heading 3002, 3005 or 3006)",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 792; nearest HSN-column line 803: '234.  3004        Medicaments (excluding goods of heading 30' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Some life-saving drugs are nil (N/N 10/2025)."
+ },
+ {
+  "hsn": "3002",
+  "description": "Vaccines, antisera, blood fractions",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "vaccines-biologics"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "232. 3002, 3006            Animal or Human Blood Vaccines",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 790; nearest HSN-column line 790: '232. 3002, 3006            Animal or Human Blood Vaccines' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "9018",
+  "description": "Instruments and appliances used in medical, surgical, dental or veterinary sciences",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "medical-devices"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "492.  9404                     Instruments and appliances used in medical, surgical, dental or",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1400; nearest HSN-column line 1387: '483.  9018                     Artificial kidney' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "9004",
+  "description": "Spectacles, corrective",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "spectacles-optical"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "491.  9404                     Spectacles, corrective (including goggles for correcting vision)",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1399; nearest HSN-column line 1386: '482.  9004                     catheters' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Sunglasses (9004 10) are 18% (Sch II)."
+ },
+ {
+  "hsn": "3102",
+  "description": "Mineral or chemical fertilisers, nitrogenous",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "fertilizers"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "251.  3401        Mineral or chemical fertilisers, nitrogenous, other than those which",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 824; nearest HSN-column line 810: '238.  3102        dressings, adhesive plasters, poultices), ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "illustrative",
+  "notes": "N/N 02/2026-CT(R) (27 Oct 2026) amended fertiliser entries; not reviewed here."
+ },
+ {
+  "hsn": "3808",
+  "description": "Insecticides, mosquito repellents, disinfectants",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "pesticides-repellents",
+   "detergents-cleaners"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Insecticides, rodenticides, fungicides, herbicides, anti-sprouting products",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 1834; nearest HSN-column line 1811: '95. 3808        incorporating sound track or consisting only' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Specified bio-pesticides are 5% (Sch I)."
+ },
+ {
+  "hsn": "4820",
+  "description": "Exercise books, graph books, notebooks",
+  "gst_rate": 0,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "notebooks-paper"
+  ],
+  "source": {
+   "title": "Notification No. 10/2025-Central Tax (Rate), G.S.R. 660(E), 17 September 2025 (CGST exemptions, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://taxo.online/wp-content/uploads/2025/09/NN-10-2025_CT_R.pdf",
+   "year": 2025
+  },
+  "quote": "130. 4820 Exercise book, graph book, laboratory note book and notebooks",
+  "locator": "N/N 10/2025-CT(R) Schedule S.No 130 (gov-texts/cgst-rate-notification-10-2025.txt line 242)",
+  "notification": "10/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Nil (exempt)."
+ },
+ {
+  "hsn": "4802",
+  "description": "Uncoated paper for writing or printing (copier paper)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "notebooks-paper"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Uncoated paper and paperboard, of a kind used for writing, printing or",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 2024; nearest HSN-column line 2036: 'of heading 4802 or 4803' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "9608",
+  "description": "Ball point pens, felt tipped pens, markers",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "pens-stationery"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "633. 9618                          Ball point pens; felt tipped and other porous-tipped pens and markers;",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 3269; nearest HSN-column line 3258: '626. 9608                          Buttons, of plastics not ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Pencils and crayons are nil (N/N 10/2025 S.No 163)."
+ },
+ {
+  "hsn": "4901",
+  "description": "Printed books",
+  "gst_rate": 0,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "books"
+  ],
+  "source": {
+   "title": "Notification No. 10/2025-Central Tax (Rate), G.S.R. 660(E), 17 September 2025 (CGST exemptions, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://taxo.online/wp-content/uploads/2025/09/NN-10-2025_CT_R.pdf",
+   "year": 2025
+  },
+  "quote": "132. 4901 Printed books, including Braille books",
+  "locator": "N/N 10/2025-CT(R) Schedule S.No 132 (gov-texts/cgst-rate-notification-10-2025.txt line 245)",
+  "notification": "10/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Nil (exempt)."
+ },
+ {
+  "hsn": "4819",
+  "description": "Cartons, boxes and cases of corrugated paper or paperboard",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "paper-packaging"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "322. 4819 10, 4819 20        Cartons, boxes and cases of, -",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1028; nearest HSN-column line 1028: '322. 4819 10, 4819 20        Cartons, boxes and cases of, -' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "3923",
+  "description": "Articles for the conveyance or packing of goods, of plastics",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "plastic-packaging"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "126. 3925  Articles for the conveyance or packing of goods, of plastics; stoppers,",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 1919; nearest HSN-column line 1917: '124. 3923  Baths, shower-baths, sinks, wash-basins, bidets, ' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "9503",
+  "description": "Tricycles, scooters, dolls, toys, puzzles",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "toys"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "497. 9503                         Toys like tricycles, scooters, pedal cars etc. (including parts and",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1438; nearest HSN-column line 1438: '497. 9503                         Toys like tricycles, scoot' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Electronic toys may be in the 18% entry."
+ },
+ {
+  "hsn": "9506",
+  "description": "Sports goods (other than general exercise equipment)",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "sports-fitness"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "499. 9506                         Sports goods other than articles and equipment for general physical",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1446; nearest HSN-column line 1446: '499. 9506                         Sports goods other than ar' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "Gym and general physical exercise equipment is 18% (Sch II)."
+ },
+ {
+  "hsn": "9202",
+  "description": "String musical instruments (guitars, violins)",
+  "gst_rate": 18,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "musical-instruments"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "599. 9205              Other string musical instruments (for example, guitars, violins, harps)",
+  "locator": "N/N 9/2025-CT(R) Schedule II (9.0% CGST): description line 3183; nearest HSN-column line 3182: '598. 9202              stringed instruments' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "6601",
+  "description": "Umbrellas and sun umbrellas",
+  "gst_rate": 5,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "umbrellas-misc"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Umbrellas and sun umbrellas (including walking-stick umbrellas,",
+  "locator": "N/N 9/2025-CT(R) Schedule I (2.5% CGST): description line 1229; nearest HSN-column line 1233: 'Parts, trimmings and accessories of articles of heading 6601' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": ""
+ },
+ {
+  "hsn": "7113",
+  "description": "Articles of jewellery of precious metal",
+  "gst_rate": 3,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "gold-jewellery",
+   "silver-jewellery"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "7114        Articles of jewellery and parts thereof, of precious metal or of metal clad with",
+  "locator": "N/N 9/2025-CT(R) Schedule IV (1.5% CGST): description line 3415; nearest HSN-column line 3413: '7113        waste and scrap containing precious metal or pre' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "3% (Sch IV, 1.5% CGST). Making charges billed as a job-work service are taxed separately."
+ },
+ {
+  "hsn": "7117",
+  "description": "Imitation jewellery",
+  "gst_rate": 3,
+  "bcd_rate": null,
+  "conditions": null,
+  "groups": [
+   "imitation-jewellery"
+  ],
+  "source": {
+   "title": "Notification No. 9/2025-Central Tax (Rate), G.S.R. 641(E), 17 September 2025 (CGST rate schedules, in force 22 Sep 2025)",
+   "publisher": "Ministry of Finance (Department of Revenue), Government of India - Gazette of India, Extraordinary",
+   "url": "https://cdn.taxo.online/wp-content/uploads/2025/09/09_2025-CTR.pdf",
+   "year": 2025
+  },
+  "quote": "Imitation jewellery [other than bangles of lac/shellac]",
+  "locator": "N/N 9/2025-CT(R) Schedule IV (1.5% CGST): description line 3422; nearest HSN-column line 3420: '7117        Articles of natural or cultured pearls, precious' (gov-texts/cgst-rate-notification-9-2025.txt)",
+  "notification": "9/2025-CT(R)",
+  "accessed": "2026-12-24",
+  "checked": "2026-12-24",
+  "label": "verified",
+  "notes": "3% (Sch IV)."
+ }
+]
