@@ -1,0 +1,11790 @@
+{
+ "generated_by": "scripts/industry/build_categories.py",
+ "accessed": "2026-12-24",
+ "matching": "Lower-case the query, then try the longest keyword that occurs as a whole phrase in it (so 'dairy milk silk' hits 'dairy milk' -> chocolate-confectionery before 'milk' -> packaged-milk). When a keyword maps to several groups, prefer the one whose other keywords also occur in the query, else the first listed.",
+ "groups": [
+  {
+   "id": "chocolate-confectionery",
+   "name": "Chocolate & confectionery",
+   "parent": "packaged-food",
+   "hsn": [
+    "1806",
+    "1704"
+   ]
+  },
+  {
+   "id": "sugar-jaggery",
+   "name": "Sugar & jaggery",
+   "parent": "packaged-food",
+   "hsn": [
+    "1701",
+    "1702"
+   ]
+  },
+  {
+   "id": "bread-bakery",
+   "name": "Bread, cakes & bakery",
+   "parent": "packaged-food",
+   "hsn": [
+    "1905"
+   ]
+  },
+  {
+   "id": "biscuits-cookies",
+   "name": "Biscuits & cookies",
+   "parent": "packaged-food",
+   "hsn": [
+    "1905"
+   ]
+  },
+  {
+   "id": "snacks-namkeen",
+   "name": "Chips, namkeen & snacks",
+   "parent": "packaged-food",
+   "hsn": [
+    "2005",
+    "2008",
+    "1904",
+    "2106"
+   ]
+  },
+  {
+   "id": "noodles-pasta",
+   "name": "Instant noodles & pasta",
+   "parent": "packaged-food",
+   "hsn": [
+    "1902"
+   ]
+  },
+  {
+   "id": "breakfast-cereals",
+   "name": "Breakfast cereals & oats",
+   "parent": "packaged-food",
+   "hsn": [
+    "1904"
+   ]
+  },
+  {
+   "id": "spices-masala",
+   "name": "Spices & masala powders",
+   "parent": "packaged-food",
+   "hsn": [
+    "0904",
+    "0909",
+    "0910"
+   ]
+  },
+  {
+   "id": "salt",
+   "name": "Salt",
+   "parent": "packaged-food",
+   "hsn": [
+    "2501"
+   ]
+  },
+  {
+   "id": "sauces-pickles-jams",
+   "name": "Ketchup, sauces, pickles & jams",
+   "parent": "packaged-food",
+   "hsn": [
+    "2103",
+    "2001",
+    "2007"
+   ]
+  },
+  {
+   "id": "frozen-ready-meals",
+   "name": "Frozen & ready-to-eat foods",
+   "parent": "packaged-food",
+   "hsn": [
+    "2004",
+    "2106",
+    "0710"
+   ]
+  },
+  {
+   "id": "ice-cream",
+   "name": "Ice cream & frozen desserts",
+   "parent": "packaged-food",
+   "hsn": [
+    "2105"
+   ]
+  },
+  {
+   "id": "packaged-milk",
+   "name": "Packaged milk",
+   "parent": "packaged-food",
+   "hsn": [
+    "0401"
+   ]
+  },
+  {
+   "id": "curd-yogurt",
+   "name": "Curd, yogurt & buttermilk",
+   "parent": "packaged-food",
+   "hsn": [
+    "0403"
+   ]
+  },
+  {
+   "id": "butter-ghee-cheese",
+   "name": "Butter, ghee, paneer & cheese",
+   "parent": "packaged-food",
+   "hsn": [
+    "0405",
+    "0406"
+   ]
+  },
+  {
+   "id": "milk-powder-malt-drinks",
+   "name": "Milk powder, baby food & malt drinks",
+   "parent": "packaged-food",
+   "hsn": [
+    "0402",
+    "1901"
+   ]
+  },
+  {
+   "id": "raw-milk",
+   "name": "Loose / farm milk",
+   "parent": "beverage-commodity",
+   "hsn": [
+    "0401"
+   ]
+  },
+  {
+   "id": "edible-oils",
+   "name": "Edible oils",
+   "parent": "packaged-food",
+   "hsn": [
+    "1507",
+    "1508",
+    "1511",
+    "1512",
+    "1513",
+    "1514",
+    "1515"
+   ]
+  },
+  {
+   "id": "vanaspati-margarine",
+   "name": "Vanaspati & margarine",
+   "parent": "packaged-food",
+   "hsn": [
+    "1516",
+    "1517"
+   ]
+  },
+  {
+   "id": "rice",
+   "name": "Rice",
+   "parent": "packaged-food",
+   "hsn": [
+    "1006"
+   ]
+  },
+  {
+   "id": "atta-flour",
+   "name": "Atta, maida, besan & sooji",
+   "parent": "packaged-food",
+   "hsn": [
+    "1101",
+    "1102",
+    "1103",
+    "1106"
+   ]
+  },
+  {
+   "id": "pulses-dal",
+   "name": "Pulses & dal",
+   "parent": "packaged-food",
+   "hsn": [
+    "0713"
+   ]
+  },
+  {
+   "id": "tea",
+   "name": "Tea",
+   "parent": "beverage-commodity",
+   "hsn": [
+    "0902"
+   ]
+  },
+  {
+   "id": "coffee",
+   "name": "Coffee",
+   "parent": "beverage-commodity",
+   "hsn": [
+    "0901",
+    "2101"
+   ]
+  },
+  {
+   "id": "chicken-meat",
+   "name": "Chicken & processed meat",
+   "parent": "packaged-food",
+   "hsn": [
+    "0207",
+    "1601",
+    "1602"
+   ]
+  },
+  {
+   "id": "mutton-meat",
+   "name": "Mutton, buffalo meat & pork",
+   "parent": "packaged-food",
+   "hsn": [
+    "0201",
+    "0202",
+    "0203",
+    "0204"
+   ]
+  },
+  {
+   "id": "fish-seafood",
+   "name": "Fish & seafood",
+   "parent": "packaged-food",
+   "hsn": [
+    "0302",
+    "0303",
+    "0304",
+    "0306"
+   ]
+  },
+  {
+   "id": "eggs",
+   "name": "Eggs",
+   "parent": "beverage-commodity",
+   "hsn": [
+    "0407"
+   ]
+  },
+  {
+   "id": "fresh-vegetables",
+   "name": "Fresh vegetables",
+   "parent": "beverage-commodity",
+   "hsn": [
+    "0701",
+    "0702",
+    "0703",
+    "0704",
+    "0709"
+   ]
+  },
+  {
+   "id": "fresh-fruits",
+   "name": "Fresh fruits",
+   "parent": "beverage-commodity",
+   "hsn": [
+    "0803",
+    "0804",
+    "0805",
+    "0806",
+    "0808"
+   ]
+  },
+  {
+   "id": "dry-fruits-nuts",
+   "name": "Dry fruits & nuts",
+   "parent": "beverage-commodity",
+   "hsn": [
+    "0801",
+    "0802",
+    "0806 20",
+    "0813"
+   ]
+  },
+  {
+   "id": "honey",
+   "name": "Honey",
+   "parent": "packaged-food",
+   "hsn": [
+    "0409"
+   ]
+  },
+  {
+   "id": "pet-food",
+   "name": "Pet food & animal feed",
+   "parent": "packaged-food",
+   "hsn": [
+    "2309"
+   ]
+  },
+  {
+   "id": "soft-drinks",
+   "name": "Soft drinks",
+   "parent": "beverage-commodity",
+   "hsn": [
+    "2202"
+   ]
+  },
+  {
+   "id": "packaged-water",
+   "name": "Packaged drinking water",
+   "parent": "beverage-commodity",
+   "hsn": [
+    "2201"
+   ]
+  },
+  {
+   "id": "fruit-juices",
+   "name": "Fruit juices & drinks",
+   "parent": "beverage-commodity",
+   "hsn": [
+    "2009",
+    "2202"
+   ]
+  },
+  {
+   "id": "energy-sports-drinks",
+   "name": "Energy & sports drinks",
+   "parent": "beverage-commodity",
+   "hsn": [
+    "2202"
+   ]
+  },
+  {
+   "id": "beer",
+   "name": "Beer",
+   "parent": "beverage-commodity",
+   "hsn": [
+    "2203"
+   ]
+  },
+  {
+   "id": "wine",
+   "name": "Wine",
+   "parent": "beverage-commodity",
+   "hsn": [
+    "2204"
+   ]
+  },
+  {
+   "id": "spirits-liquor",
+   "name": "Whisky, rum & spirits",
+   "parent": "beverage-commodity",
+   "hsn": [
+    "2208"
+   ]
+  },
+  {
+   "id": "tobacco-products",
+   "name": "Cigarettes & tobacco",
+   "parent": "other",
+   "hsn": [
+    "2401",
+    "2402",
+    "2403"
+   ]
+  },
+  {
+   "id": "t-shirts-knitwear",
+   "name": "T-shirts, sweatshirts & knitwear",
+   "parent": "apparel-footwear",
+   "hsn": [
+    "6109",
+    "6110",
+    "6105"
+   ]
+  },
+  {
+   "id": "shirts-trousers-jeans",
+   "name": "Shirts, trousers & jeans",
+   "parent": "apparel-footwear",
+   "hsn": [
+    "6203",
+    "6205",
+    "6201"
+   ]
+  },
+  {
+   "id": "womens-ethnic-wear",
+   "name": "Kurtas, dresses & women's wear",
+   "parent": "apparel-footwear",
+   "hsn": [
+    "6204",
+    "6206",
+    "6211",
+    "6104"
+   ]
+  },
+  {
+   "id": "innerwear-socks",
+   "name": "Innerwear & socks",
+   "parent": "apparel-footwear",
+   "hsn": [
+    "6107",
+    "6108",
+    "6115",
+    "6212"
+   ]
+  },
+  {
+   "id": "kids-babywear",
+   "name": "Kids & baby clothing",
+   "parent": "apparel-footwear",
+   "hsn": [
+    "6111",
+    "6209"
+   ]
+  },
+  {
+   "id": "sarees-fabrics",
+   "name": "Sarees & fabrics",
+   "parent": "apparel-footwear",
+   "hsn": [
+    "5007",
+    "5208",
+    "5209",
+    "5407",
+    "5512",
+    "5513"
+   ]
+  },
+  {
+   "id": "home-textiles",
+   "name": "Bedsheets, towels & home textiles",
+   "parent": "household-durable",
+   "hsn": [
+    "6301",
+    "6302",
+    "6303",
+    "6304"
+   ]
+  },
+  {
+   "id": "carpets-rugs",
+   "name": "Carpets & rugs",
+   "parent": "household-durable",
+   "hsn": [
+    "5701",
+    "5702",
+    "5703",
+    "5705"
+   ]
+  },
+  {
+   "id": "yarn-thread",
+   "name": "Yarn, thread & wool",
+   "parent": "other",
+   "hsn": [
+    "5204",
+    "5205",
+    "5401",
+    "5509",
+    "5107"
+   ]
+  },
+  {
+   "id": "leather-footwear",
+   "name": "Leather shoes & sandals",
+   "parent": "apparel-footwear",
+   "hsn": [
+    "6403"
+   ]
+  },
+  {
+   "id": "sports-shoes",
+   "name": "Sports shoes & sneakers",
+   "parent": "apparel-footwear",
+   "hsn": [
+    "6404",
+    "6402"
+   ]
+  },
+  {
+   "id": "slippers-sandals",
+   "name": "Slippers, flip-flops & chappals",
+   "parent": "apparel-footwear",
+   "hsn": [
+    "6401",
+    "6402"
+   ]
+  },
+  {
+   "id": "bags-luggage",
+   "name": "Bags, wallets & luggage",
+   "parent": "apparel-footwear",
+   "hsn": [
+    "4202",
+    "4203"
+   ]
+  },
+  {
+   "id": "wooden-furniture",
+   "name": "Wooden furniture",
+   "parent": "household-durable",
+   "hsn": [
+    "9403"
+   ]
+  },
+  {
+   "id": "sofas-upholstered",
+   "name": "Sofas & upholstered furniture",
+   "parent": "household-durable",
+   "hsn": [
+    "9401"
+   ]
+  },
+  {
+   "id": "mattresses",
+   "name": "Mattresses & pillows",
+   "parent": "household-durable",
+   "hsn": [
+    "9404"
+   ]
+  },
+  {
+   "id": "metal-furniture",
+   "name": "Steel almirahs & office furniture",
+   "parent": "household-durable",
+   "hsn": [
+    "9403",
+    "9401"
+   ]
+  },
+  {
+   "id": "plastic-furniture",
+   "name": "Plastic chairs & furniture",
+   "parent": "household-durable",
+   "hsn": [
+    "9401",
+    "9403"
+   ]
+  },
+  {
+   "id": "modular-kitchen",
+   "name": "Modular kitchens & cabinets",
+   "parent": "household-durable",
+   "hsn": [
+    "9403"
+   ]
+  },
+  {
+   "id": "refrigerators",
+   "name": "Refrigerators",
+   "parent": "household-durable",
+   "hsn": [
+    "8418"
+   ]
+  },
+  {
+   "id": "washing-machines",
+   "name": "Washing machines",
+   "parent": "household-durable",
+   "hsn": [
+    "8450"
+   ]
+  },
+  {
+   "id": "air-conditioners",
+   "name": "Air conditioners",
+   "parent": "household-durable",
+   "hsn": [
+    "8415"
+   ]
+  },
+  {
+   "id": "fans-coolers",
+   "name": "Fans & air coolers",
+   "parent": "household-durable",
+   "hsn": [
+    "8414",
+    "8479"
+   ]
+  },
+  {
+   "id": "mixer-grinders",
+   "name": "Mixer grinders & food processors",
+   "parent": "household-durable",
+   "hsn": [
+    "8509"
+   ]
+  },
+  {
+   "id": "water-heaters",
+   "name": "Geysers & water heaters",
+   "parent": "household-durable",
+   "hsn": [
+    "8516"
+   ]
+  },
+  {
+   "id": "kitchen-electric-appliances",
+   "name": "Irons, kettles, microwaves & cooking appliances",
+   "parent": "household-durable",
+   "hsn": [
+    "8516"
+   ]
+  },
+  {
+   "id": "water-purifiers",
+   "name": "Water purifiers (RO/UV)",
+   "parent": "household-durable",
+   "hsn": [
+    "8421"
+   ]
+  },
+  {
+   "id": "vacuum-cleaners",
+   "name": "Vacuum cleaners",
+   "parent": "household-durable",
+   "hsn": [
+    "8508"
+   ]
+  },
+  {
+   "id": "gas-stoves-chimneys",
+   "name": "Gas stoves, hobs & chimneys",
+   "parent": "household-durable",
+   "hsn": [
+    "7321",
+    "8414"
+   ]
+  },
+  {
+   "id": "sewing-machines",
+   "name": "Sewing machines",
+   "parent": "household-durable",
+   "hsn": [
+    "8452"
+   ]
+  },
+  {
+   "id": "cookware-utensils",
+   "name": "Pressure cookers, cookware & utensils",
+   "parent": "household-durable",
+   "hsn": [
+    "7323",
+    "7615",
+    "8215"
+   ]
+  },
+  {
+   "id": "locks-hardware",
+   "name": "Locks, hinges & door hardware",
+   "parent": "other",
+   "hsn": [
+    "8301",
+    "8302"
+   ]
+  },
+  {
+   "id": "hand-tools",
+   "name": "Hand tools",
+   "parent": "other",
+   "hsn": [
+    "8201",
+    "8203",
+    "8204",
+    "8205"
+   ]
+  },
+  {
+   "id": "plastic-houseware",
+   "name": "Buckets, containers & plastic houseware",
+   "parent": "household-durable",
+   "hsn": [
+    "3924"
+   ]
+  },
+  {
+   "id": "water-tanks",
+   "name": "Plastic water tanks",
+   "parent": "household-durable",
+   "hsn": [
+    "3925"
+   ]
+  },
+  {
+   "id": "glassware-crockery",
+   "name": "Glassware, crockery & ceramics",
+   "parent": "household-durable",
+   "hsn": [
+    "7013",
+    "6911",
+    "6912"
+   ]
+  },
+  {
+   "id": "lighting-led",
+   "name": "LED bulbs, tubelights & lighting",
+   "parent": "household-durable",
+   "hsn": [
+    "8539",
+    "9405",
+    "8513"
+   ]
+  },
+  {
+   "id": "batteries",
+   "name": "Batteries",
+   "parent": "other",
+   "hsn": [
+    "8506",
+    "8507"
+   ]
+  },
+  {
+   "id": "inverters-ups-stabilizers",
+   "name": "Inverters, UPS & stabilizers",
+   "parent": "household-durable",
+   "hsn": [
+    "8504"
+   ]
+  },
+  {
+   "id": "wires-cables",
+   "name": "Electrical wires & cables",
+   "parent": "other",
+   "hsn": [
+    "8544"
+   ]
+  },
+  {
+   "id": "switches-mcb",
+   "name": "Switches, sockets & MCBs",
+   "parent": "other",
+   "hsn": [
+    "8536",
+    "8535"
+   ]
+  },
+  {
+   "id": "solar-panels",
+   "name": "Solar panels & solar equipment",
+   "parent": "other",
+   "hsn": [
+    "8541"
+   ]
+  },
+  {
+   "id": "pumps-motors",
+   "name": "Water pumps & borewell motors",
+   "parent": "other",
+   "hsn": [
+    "8413"
+   ]
+  },
+  {
+   "id": "electric-motors-generators",
+   "name": "Electric motors & generators",
+   "parent": "other",
+   "hsn": [
+    "8501",
+    "8502"
+   ]
+  },
+  {
+   "id": "power-tools",
+   "name": "Power tools & compressors",
+   "parent": "other",
+   "hsn": [
+    "8467",
+    "8414"
+   ]
+  },
+  {
+   "id": "smartphones",
+   "name": "Smartphones & mobile phones",
+   "parent": "consumer-electronics",
+   "hsn": [
+    "8517"
+   ]
+  },
+  {
+   "id": "networking-settop",
+   "name": "Routers, set-top boxes & telecom gear",
+   "parent": "consumer-electronics",
+   "hsn": [
+    "8517",
+    "8528"
+   ]
+  },
+  {
+   "id": "smartwatches-wearables",
+   "name": "Smartwatches & fitness bands",
+   "parent": "consumer-electronics",
+   "hsn": [
+    "8517"
+   ]
+  },
+  {
+   "id": "laptops-computers",
+   "name": "Laptops, computers & tablets",
+   "parent": "consumer-electronics",
+   "hsn": [
+    "8471"
+   ]
+  },
+  {
+   "id": "computer-peripherals",
+   "name": "Printers, monitors & peripherals",
+   "parent": "consumer-electronics",
+   "hsn": [
+    "8443",
+    "8471",
+    "8528",
+    "8523"
+   ]
+  },
+  {
+   "id": "televisions",
+   "name": "Televisions",
+   "parent": "consumer-electronics",
+   "hsn": [
+    "8528"
+   ]
+  },
+  {
+   "id": "audio-headphones",
+   "name": "Headphones, speakers & audio",
+   "parent": "consumer-electronics",
+   "hsn": [
+    "8518",
+    "8519",
+    "8527"
+   ]
+  },
+  {
+   "id": "cameras-cctv",
+   "name": "Cameras & CCTV",
+   "parent": "consumer-electronics",
+   "hsn": [
+    "8525"
+   ]
+  },
+  {
+   "id": "watches-clocks",
+   "name": "Watches & clocks",
+   "parent": "other",
+   "hsn": [
+    "9101",
+    "9102",
+    "9105"
+   ]
+  },
+  {
+   "id": "gaming-consoles",
+   "name": "Gaming consoles & video games",
+   "parent": "consumer-electronics",
+   "hsn": [
+    "9504"
+   ]
+  },
+  {
+   "id": "cars",
+   "name": "Cars & SUVs (petrol/diesel/CNG)",
+   "parent": "vehicle",
+   "hsn": [
+    "8703"
+   ]
+  },
+  {
+   "id": "electric-cars",
+   "name": "Electric cars",
+   "parent": "vehicle",
+   "hsn": [
+    "8703"
+   ]
+  },
+  {
+   "id": "motorcycles",
+   "name": "Motorcycles",
+   "parent": "vehicle",
+   "hsn": [
+    "8711"
+   ]
+  },
+  {
+   "id": "scooters",
+   "name": "Scooters",
+   "parent": "vehicle",
+   "hsn": [
+    "8711"
+   ]
+  },
+  {
+   "id": "electric-two-wheelers",
+   "name": "Electric scooters & bikes",
+   "parent": "vehicle",
+   "hsn": [
+    "8711"
+   ]
+  },
+  {
+   "id": "bicycles",
+   "name": "Bicycles",
+   "parent": "vehicle",
+   "hsn": [
+    "8712"
+   ]
+  },
+  {
+   "id": "three-wheelers-erickshaw",
+   "name": "Auto-rickshaws & e-rickshaws",
+   "parent": "vehicle",
+   "hsn": [
+    "8703",
+    "8704"
+   ]
+  },
+  {
+   "id": "trucks-buses",
+   "name": "Trucks, pickups & buses",
+   "parent": "vehicle",
+   "hsn": [
+    "8704",
+    "8702"
+   ]
+  },
+  {
+   "id": "tractors-farm-machinery",
+   "name": "Tractors & farm machinery",
+   "parent": "vehicle",
+   "hsn": [
+    "8701",
+    "8432",
+    "8433",
+    "8424"
+   ]
+  },
+  {
+   "id": "tyres",
+   "name": "Tyres & tubes",
+   "parent": "vehicle",
+   "hsn": [
+    "4011",
+    "4013"
+   ]
+  },
+  {
+   "id": "auto-parts",
+   "name": "Auto parts & accessories",
+   "parent": "vehicle",
+   "hsn": [
+    "8708",
+    "8714",
+    "8512"
+   ]
+  },
+  {
+   "id": "helmets",
+   "name": "Helmets",
+   "parent": "vehicle",
+   "hsn": [
+    "6506"
+   ]
+  },
+  {
+   "id": "lubricants",
+   "name": "Engine oil & lubricants",
+   "parent": "vehicle",
+   "hsn": [
+    "2710"
+   ]
+  },
+  {
+   "id": "petrol-diesel",
+   "name": "Petrol, diesel & CNG",
+   "parent": "vehicle",
+   "hsn": [
+    "2710",
+    "2711"
+   ]
+  },
+  {
+   "id": "lpg",
+   "name": "LPG cooking gas",
+   "parent": "household-durable",
+   "hsn": [
+    "2711"
+   ]
+  },
+  {
+   "id": "cement",
+   "name": "Cement",
+   "parent": "other",
+   "hsn": [
+    "2523"
+   ]
+  },
+  {
+   "id": "bricks-blocks",
+   "name": "Bricks & blocks",
+   "parent": "other",
+   "hsn": [
+    "6901",
+    "6904",
+    "6810"
+   ]
+  },
+  {
+   "id": "ready-mix-concrete",
+   "name": "Ready-mix concrete",
+   "parent": "other",
+   "hsn": [
+    "3824"
+   ]
+  },
+  {
+   "id": "tiles-sanitaryware",
+   "name": "Tiles & sanitaryware",
+   "parent": "other",
+   "hsn": [
+    "6907",
+    "6910"
+   ]
+  },
+  {
+   "id": "taps-bath-fittings",
+   "name": "Taps, valves & bath fittings",
+   "parent": "other",
+   "hsn": [
+    "8481"
+   ]
+  },
+  {
+   "id": "pvc-pipes",
+   "name": "PVC, CPVC & HDPE pipes",
+   "parent": "other",
+   "hsn": [
+    "3917"
+   ]
+  },
+  {
+   "id": "steel-tmt-bars",
+   "name": "TMT bars & steel rods",
+   "parent": "other",
+   "hsn": [
+    "7213",
+    "7214"
+   ]
+  },
+  {
+   "id": "steel-sheets-sections",
+   "name": "Steel sheets, roofing & sections",
+   "parent": "other",
+   "hsn": [
+    "7208",
+    "7210",
+    "7216"
+   ]
+  },
+  {
+   "id": "steel-pipes-tubes",
+   "name": "Steel & GI pipes",
+   "parent": "other",
+   "hsn": [
+    "7306",
+    "7304"
+   ]
+  },
+  {
+   "id": "aluminium-products",
+   "name": "Aluminium sections, foil & products",
+   "parent": "other",
+   "hsn": [
+    "7604",
+    "7607",
+    "7610"
+   ]
+  },
+  {
+   "id": "copper-brass-products",
+   "name": "Copper & brass products",
+   "parent": "other",
+   "hsn": [
+    "7407",
+    "7411",
+    "7419"
+   ]
+  },
+  {
+   "id": "plywood-boards",
+   "name": "Plywood, MDF & laminates",
+   "parent": "other",
+   "hsn": [
+    "4412",
+    "4410",
+    "4411"
+   ]
+  },
+  {
+   "id": "doors-windows-wood",
+   "name": "Wooden doors & windows",
+   "parent": "other",
+   "hsn": [
+    "4418"
+   ]
+  },
+  {
+   "id": "timber",
+   "name": "Timber & sawn wood",
+   "parent": "other",
+   "hsn": [
+    "4403",
+    "4407"
+   ]
+  },
+  {
+   "id": "glass-sheets",
+   "name": "Window glass & mirrors",
+   "parent": "other",
+   "hsn": [
+    "7005",
+    "7007",
+    "7009"
+   ]
+  },
+  {
+   "id": "stone-granite-marble",
+   "name": "Granite, marble & stone",
+   "parent": "other",
+   "hsn": [
+    "6802",
+    "2515",
+    "2516"
+   ]
+  },
+  {
+   "id": "sand-aggregates",
+   "name": "Sand, gravel & aggregates",
+   "parent": "other",
+   "hsn": [
+    "2505",
+    "2517"
+   ]
+  },
+  {
+   "id": "gypsum-pop",
+   "name": "Gypsum, POP & false ceiling",
+   "parent": "other",
+   "hsn": [
+    "2520",
+    "6809"
+   ]
+  },
+  {
+   "id": "fibre-cement-sheets",
+   "name": "Cement roofing sheets",
+   "parent": "other",
+   "hsn": [
+    "6811"
+   ]
+  },
+  {
+   "id": "paints",
+   "name": "Paints & coatings",
+   "parent": "other",
+   "hsn": [
+    "3208",
+    "3209",
+    "3210",
+    "3214"
+   ]
+  },
+  {
+   "id": "adhesives",
+   "name": "Adhesives & sealants",
+   "parent": "other",
+   "hsn": [
+    "3506",
+    "3214"
+   ]
+  },
+  {
+   "id": "soaps",
+   "name": "Bathing soaps & body wash",
+   "parent": "other",
+   "hsn": [
+    "3401"
+   ]
+  },
+  {
+   "id": "detergents-cleaners",
+   "name": "Detergents & household cleaners",
+   "parent": "other",
+   "hsn": [
+    "3402",
+    "3401",
+    "3808"
+   ]
+  },
+  {
+   "id": "shampoo-haircare",
+   "name": "Shampoo, hair oil & hair care",
+   "parent": "other",
+   "hsn": [
+    "3305"
+   ]
+  },
+  {
+   "id": "oral-care",
+   "name": "Toothpaste & oral care",
+   "parent": "other",
+   "hsn": [
+    "3306",
+    "9603"
+   ]
+  },
+  {
+   "id": "skin-care-cosmetics",
+   "name": "Skin care & cosmetics",
+   "parent": "other",
+   "hsn": [
+    "3304"
+   ]
+  },
+  {
+   "id": "perfumes-deodorants",
+   "name": "Perfumes & deodorants",
+   "parent": "other",
+   "hsn": [
+    "3303",
+    "3307"
+   ]
+  },
+  {
+   "id": "incense-pooja",
+   "name": "Agarbatti, dhoop & pooja items",
+   "parent": "other",
+   "hsn": [
+    "3307"
+   ]
+  },
+  {
+   "id": "diapers-sanitary",
+   "name": "Diapers, sanitary pads & tissues",
+   "parent": "other",
+   "hsn": [
+    "9619",
+    "4818"
+   ]
+  },
+  {
+   "id": "medicines",
+   "name": "Medicines & pharmaceuticals",
+   "parent": "other",
+   "hsn": [
+    "3004",
+    "3003"
+   ]
+  },
+  {
+   "id": "ayurvedic-herbal",
+   "name": "Ayurvedic & herbal products",
+   "parent": "other",
+   "hsn": [
+    "3004",
+    "3003"
+   ]
+  },
+  {
+   "id": "vaccines-biologics",
+   "name": "Vaccines & biologics",
+   "parent": "other",
+   "hsn": [
+    "3002"
+   ]
+  },
+  {
+   "id": "medical-devices",
+   "name": "Medical devices & diagnostics",
+   "parent": "other",
+   "hsn": [
+    "9018",
+    "9019",
+    "9025"
+   ]
+  },
+  {
+   "id": "spectacles-optical",
+   "name": "Spectacles, sunglasses & lenses",
+   "parent": "other",
+   "hsn": [
+    "9001",
+    "9003",
+    "9004"
+   ]
+  },
+  {
+   "id": "fertilizers",
+   "name": "Fertilisers",
+   "parent": "other",
+   "hsn": [
+    "3102",
+    "3105"
+   ]
+  },
+  {
+   "id": "pesticides-repellents",
+   "name": "Pesticides & mosquito repellents",
+   "parent": "other",
+   "hsn": [
+    "3808"
+   ]
+  },
+  {
+   "id": "notebooks-paper",
+   "name": "Notebooks, copier paper & paper goods",
+   "parent": "other",
+   "hsn": [
+    "4820",
+    "4802"
+   ]
+  },
+  {
+   "id": "pens-stationery",
+   "name": "Pens, pencils & stationery",
+   "parent": "other",
+   "hsn": [
+    "9608",
+    "9609"
+   ]
+  },
+  {
+   "id": "books",
+   "name": "Books",
+   "parent": "other",
+   "hsn": [
+    "4901"
+   ]
+  },
+  {
+   "id": "paper-packaging",
+   "name": "Cartons & paper packaging",
+   "parent": "other",
+   "hsn": [
+    "4819",
+    "4808"
+   ]
+  },
+  {
+   "id": "plastic-packaging",
+   "name": "Plastic bags, bottles & packaging",
+   "parent": "other",
+   "hsn": [
+    "3923",
+    "3920"
+   ]
+  },
+  {
+   "id": "toys",
+   "name": "Toys & games",
+   "parent": "other",
+   "hsn": [
+    "9503",
+    "9505"
+   ]
+  },
+  {
+   "id": "sports-fitness",
+   "name": "Sports & fitness equipment",
+   "parent": "other",
+   "hsn": [
+    "9506",
+    "9504"
+   ]
+  },
+  {
+   "id": "musical-instruments",
+   "name": "Musical instruments",
+   "parent": "other",
+   "hsn": [
+    "9202",
+    "9207",
+    "9206"
+   ]
+  },
+  {
+   "id": "umbrellas-misc",
+   "name": "Umbrellas & misc. goods",
+   "parent": "other",
+   "hsn": [
+    "6601",
+    "9603",
+    "9617"
+   ]
+  },
+  {
+   "id": "gold-jewellery",
+   "name": "Gold & diamond jewellery",
+   "parent": "other",
+   "hsn": [
+    "7113",
+    "7108",
+    "7102"
+   ]
+  },
+  {
+   "id": "silver-jewellery",
+   "name": "Silver jewellery & articles",
+   "parent": "other",
+   "hsn": [
+    "7113",
+    "7114",
+    "7106"
+   ]
+  },
+  {
+   "id": "imitation-jewellery",
+   "name": "Imitation & fashion jewellery",
+   "parent": "other",
+   "hsn": [
+    "7117"
+   ]
+  }
+ ],
+ "keywords": {
+  "1.5 ton ac": [
+   "air-conditioners"
+  ],
+  "1000 litre tank": [
+   "water-tanks"
+  ],
+  "20 litre water can": [
+   "packaged-water"
+  ],
+  "22 carat": [
+   "gold-jewellery"
+  ],
+  "2t oil": [
+   "lubricants"
+  ],
+  "4g dongle": [
+   "networking-settop"
+  ],
+  "4k tv": [
+   "televisions"
+  ],
+  "5 kg cylinder": [
+   "lpg"
+  ],
+  "5 star": [
+   "chocolate-confectionery"
+  ],
+  "50-50": [
+   "biscuits-cookies"
+  ],
+  "5g phone": [
+   "smartphones"
+  ],
+  "7up": [
+   "soft-drinks"
+  ],
+  "8pm": [
+   "spirits-liquor"
+  ],
+  "a/c": [
+   "air-conditioners"
+  ],
+  "a2 milk": [
+   "raw-milk"
+  ],
+  "a4 paper": [
+   "notebooks-paper"
+  ],
+  "a4 sheet": [
+   "notebooks-paper"
+  ],
+  "aa battery": [
+   "batteries"
+  ],
+  "aaa battery": [
+   "batteries"
+  ],
+  "aac block": [
+   "bricks-blocks"
+  ],
+  "aachi": [
+   "spices-masala"
+  ],
+  "aam": [
+   "fresh-fruits"
+  ],
+  "aashirvaad": [
+   "atta-flour"
+  ],
+  "aashirvaad atta": [
+   "atta-flour"
+  ],
+  "aashirvaad salt": [
+   "salt"
+  ],
+  "aavin": [
+   "packaged-milk"
+  ],
+  "ac": [
+   "air-conditioners"
+  ],
+  "ac sheet": [
+   "fibre-cement-sheets"
+  ],
+  "acc cement": [
+   "cement"
+  ],
+  "access": [
+   "scooters"
+  ],
+  "accu-chek": [
+   "medical-devices"
+  ],
+  "acer": [
+   "laptops-computers"
+  ],
+  "achaar": [
+   "sauces-pickles-jams"
+  ],
+  "achar": [
+   "sauces-pickles-jams"
+  ],
+  "action camera": [
+   "cameras-cctv"
+  ],
+  "action figure": [
+   "toys"
+  ],
+  "action shoes": [
+   "sports-shoes"
+  ],
+  "activa": [
+   "scooters"
+  ],
+  "adani solar": [
+   "solar-panels"
+  ],
+  "adapter": [
+   "inverters-ups-stabilizers"
+  ],
+  "adhesive": [
+   "adhesives"
+  ],
+  "adhesives & sealants": [
+   "adhesives"
+  ],
+  "adidas": [
+   "sports-shoes"
+  ],
+  "adult diaper": [
+   "diapers-sanitary"
+  ],
+  "agarbatti": [
+   "incense-pooja"
+  ],
+  "agarbatti, dhoop & pooja items": [
+   "incense-pooja"
+  ],
+  "aggregate": [
+   "sand-aggregates"
+  ],
+  "air compressor": [
+   "power-tools"
+  ],
+  "air conditioner": [
+   "air-conditioners"
+  ],
+  "air conditioners": [
+   "air-conditioners"
+  ],
+  "air cooler": [
+   "fans-coolers"
+  ],
+  "air filter": [
+   "auto-parts"
+  ],
+  "air freshener": [
+   "perfumes-deodorants"
+  ],
+  "air fryer": [
+   "kitchen-electric-appliances"
+  ],
+  "airpods": [
+   "audio-headphones"
+  ],
+  "airtel dth": [
+   "networking-settop"
+  ],
+  "ajanta clock": [
+   "watches-clocks"
+  ],
+  "akhrot": [
+   "dry-fruits-nuts"
+  ],
+  "alarm clock": [
+   "watches-clocks"
+  ],
+  "all in one pc": [
+   "laptops-computers"
+  ],
+  "all out": [
+   "pesticides-repellents"
+  ],
+  "allegra": [
+   "medicines"
+  ],
+  "allen solly": [
+   "shirts-trousers-jeans"
+  ],
+  "allout": [
+   "pesticides-repellents"
+  ],
+  "almirah": [
+   "wooden-furniture"
+  ],
+  "almond": [
+   "dry-fruits-nuts"
+  ],
+  "aloo": [
+   "fresh-vegetables"
+  ],
+  "aloo bhujia": [
+   "snacks-namkeen"
+  ],
+  "alpenliebe": [
+   "chocolate-confectionery"
+  ],
+  "alphonso": [
+   "fresh-fruits"
+  ],
+  "alternator": [
+   "electric-motors-generators"
+  ],
+  "alto": [
+   "cars"
+  ],
+  "aluminium": [
+   "aluminium-products"
+  ],
+  "aluminium door": [
+   "aluminium-products"
+  ],
+  "aluminium foil": [
+   "aluminium-products"
+  ],
+  "aluminium ladder": [
+   "aluminium-products"
+  ],
+  "aluminium section": [
+   "aluminium-products"
+  ],
+  "aluminium sections, foil & products": [
+   "aluminium-products"
+  ],
+  "aluminium sheet": [
+   "aluminium-products"
+  ],
+  "aluminium window": [
+   "aluminium-products"
+  ],
+  "aluminum": [
+   "aluminium-products"
+  ],
+  "amaron": [
+   "batteries"
+  ],
+  "amazfit": [
+   "smartwatches-wearables"
+  ],
+  "ambuja": [
+   "cement"
+  ],
+  "american diamond": [
+   "imitation-jewellery"
+  ],
+  "american tourister": [
+   "bags-luggage"
+  ],
+  "amoxicillin": [
+   "medicines"
+  ],
+  "ampere": [
+   "electric-two-wheelers"
+  ],
+  "amul butter": [
+   "butter-ghee-cheese"
+  ],
+  "amul cheese": [
+   "butter-ghee-cheese"
+  ],
+  "amul dark chocolate": [
+   "chocolate-confectionery"
+  ],
+  "amul gold": [
+   "packaged-milk"
+  ],
+  "amul ice cream": [
+   "ice-cream"
+  ],
+  "amul macho": [
+   "innerwear-socks"
+  ],
+  "amul spray": [
+   "milk-powder-malt-drinks"
+  ],
+  "amul taaza": [
+   "packaged-milk"
+  ],
+  "analog watch": [
+   "watches-clocks"
+  ],
+  "anar": [
+   "fresh-fruits"
+  ],
+  "anarkali": [
+   "womens-ethnic-wear"
+  ],
+  "anchor": [
+   "switches-mcb"
+  ],
+  "anchor roma": [
+   "switches-mcb"
+  ],
+  "anchor wire": [
+   "wires-cables"
+  ],
+  "anda": [
+   "eggs"
+  ],
+  "ande": [
+   "eggs"
+  ],
+  "android phone": [
+   "smartphones"
+  ],
+  "android tv": [
+   "televisions"
+  ],
+  "angle": [
+   "steel-sheets-sections"
+  ],
+  "angle grinder": [
+   "power-tools"
+  ],
+  "angle valve": [
+   "taps-bath-fittings"
+  ],
+  "angoor": [
+   "fresh-fruits"
+  ],
+  "anjeer": [
+   "dry-fruits-nuts"
+  ],
+  "anklet": [
+   "silver-jewellery"
+  ],
+  "anti venom": [
+   "vaccines-biologics"
+  ],
+  "antibiotic": [
+   "medicines"
+  ],
+  "antiserum": [
+   "vaccines-biologics"
+  ],
+  "ao smith": [
+   "water-heaters"
+  ],
+  "apache": [
+   "motorcycles"
+  ],
+  "apex": [
+   "paints"
+  ],
+  "apl apollo": [
+   "steel-pipes-tubes"
+  ],
+  "apollo tyres": [
+   "tyres"
+  ],
+  "apple": [
+   "fresh-fruits"
+  ],
+  "apple iphone": [
+   "smartphones"
+  ],
+  "apple watch": [
+   "smartwatches-wearables"
+  ],
+  "appy fizz": [
+   "fruit-juices"
+  ],
+  "apsara": [
+   "pens-stationery"
+  ],
+  "aqua fresh": [
+   "water-purifiers"
+  ],
+  "aquafina": [
+   "packaged-water"
+  ],
+  "aquaguard": [
+   "water-purifiers"
+  ],
+  "araldite": [
+   "adhesives"
+  ],
+  "arhar dal": [
+   "pulses-dal"
+  ],
+  "ariel": [
+   "detergents-cleaners"
+  ],
+  "arihant": [
+   "books"
+  ],
+  "aristocrat": [
+   "bags-luggage"
+  ],
+  "artificial flowers": [
+   "umbrellas-misc"
+  ],
+  "artificial jewellery": [
+   "imitation-jewellery"
+  ],
+  "asbestos sheet": [
+   "fibre-cement-sheets"
+  ],
+  "ashirvad pipes": [
+   "pvc-pipes"
+  ],
+  "ashok leyland": [
+   "trucks-buses"
+  ],
+  "ashwagandha": [
+   "ayurvedic-herbal"
+  ],
+  "asian paints": [
+   "paints"
+  ],
+  "asian shoes": [
+   "sports-shoes"
+  ],
+  "assam tea": [
+   "tea"
+  ],
+  "astral": [
+   "pvc-pipes"
+  ],
+  "astral pipes": [
+   "pvc-pipes"
+  ],
+  "asus": [
+   "laptops-computers"
+  ],
+  "atf": [
+   "petrol-diesel"
+  ],
+  "ather": [
+   "electric-two-wheelers"
+  ],
+  "ather 450": [
+   "electric-two-wheelers"
+  ],
+  "atlas cycle": [
+   "bicycles"
+  ],
+  "atomberg": [
+   "fans-coolers"
+  ],
+  "atta": [
+   "atta-flour"
+  ],
+  "atta kneader": [
+   "mixer-grinders"
+  ],
+  "atta, maida, besan & sooji": [
+   "atta-flour"
+  ],
+  "attar": [
+   "perfumes-deodorants"
+  ],
+  "atto 3": [
+   "electric-cars"
+  ],
+  "audi": [
+   "cars"
+  ],
+  "aurelia": [
+   "womens-ethnic-wear"
+  ],
+  "auto": [
+   "three-wheelers-erickshaw"
+  ],
+  "auto parts & accessories": [
+   "auto-parts"
+  ],
+  "auto rickshaw": [
+   "three-wheelers-erickshaw"
+  ],
+  "auto-rickshaws & e-rickshaws": [
+   "three-wheelers-erickshaw"
+  ],
+  "automobile": [
+   "cars"
+  ],
+  "avon cycle": [
+   "bicycles"
+  ],
+  "axe": [
+   "perfumes-deodorants"
+  ],
+  "aynaa": [
+   "glass-sheets"
+  ],
+  "ayurvedic": [
+   "ayurvedic-herbal"
+  ],
+  "ayurvedic & herbal products": [
+   "ayurvedic-herbal"
+  ],
+  "ayurvedic medicine": [
+   "ayurvedic-herbal"
+  ],
+  "azithromycin": [
+   "medicines"
+  ],
+  "b natural": [
+   "fruit-juices"
+  ],
+  "baby clothes": [
+   "kids-babywear"
+  ],
+  "baby dress": [
+   "kids-babywear"
+  ],
+  "baby food": [
+   "milk-powder-malt-drinks"
+  ],
+  "backpack": [
+   "bags-luggage"
+  ],
+  "badam": [
+   "dry-fruits-nuts"
+  ],
+  "badminton racket": [
+   "sports-fitness"
+  ],
+  "bag": [
+   "bags-luggage"
+  ],
+  "baggit": [
+   "bags-luggage"
+  ],
+  "bags, wallets & luggage": [
+   "bags-luggage"
+  ],
+  "baidyanath": [
+   "ayurvedic-herbal"
+  ],
+  "bailley": [
+   "packaged-water"
+  ],
+  "baingan": [
+   "fresh-vegetables"
+  ],
+  "bajaj almond drops": [
+   "shampoo-haircare"
+  ],
+  "bajaj chetak": [
+   "electric-two-wheelers"
+  ],
+  "bajaj fan": [
+   "fans-coolers"
+  ],
+  "bajaj geyser": [
+   "water-heaters"
+  ],
+  "bajaj mixer": [
+   "mixer-grinders"
+  ],
+  "bajaj pulsar": [
+   "motorcycles"
+  ],
+  "bajaj re": [
+   "three-wheelers-erickshaw"
+  ],
+  "bajri": [
+   "sand-aggregates"
+  ],
+  "balaji wafers": [
+   "snacks-namkeen"
+  ],
+  "baleno": [
+   "cars"
+  ],
+  "ball pen": [
+   "pens-stationery"
+  ],
+  "ball valve": [
+   "taps-bath-fittings"
+  ],
+  "balti": [
+   "plastic-houseware"
+  ],
+  "balu": [
+   "sand-aggregates"
+  ],
+  "banana": [
+   "fresh-fruits"
+  ],
+  "banana chips": [
+   "snacks-namkeen"
+  ],
+  "banarasi": [
+   "sarees-fabrics"
+  ],
+  "bangles": [
+   "gold-jewellery"
+  ],
+  "bangles (glass)": [
+   "imitation-jewellery"
+  ],
+  "baniyan": [
+   "innerwear-socks"
+  ],
+  "bansuri": [
+   "musical-instruments"
+  ],
+  "barbie": [
+   "toys"
+  ],
+  "bartan": [
+   "cookware-utensils"
+  ],
+  "basketball": [
+   "sports-fitness"
+  ],
+  "baskin robbins": [
+   "ice-cream"
+  ],
+  "basmati": [
+   "rice"
+  ],
+  "basmati rice": [
+   "rice"
+  ],
+  "bata": [
+   "leather-footwear"
+  ],
+  "bata slippers": [
+   "slippers-sandals"
+  ],
+  "bath fittings": [
+   "taps-bath-fittings"
+  ],
+  "bath towel": [
+   "home-textiles"
+  ],
+  "bathing soap": [
+   "soaps"
+  ],
+  "bathing soaps & body wash": [
+   "soaps"
+  ],
+  "batten": [
+   "lighting-led"
+  ],
+  "batteries": [
+   "batteries"
+  ],
+  "battery": [
+   "batteries"
+  ],
+  "be 6": [
+   "electric-cars"
+  ],
+  "beam": [
+   "steel-sheets-sections"
+  ],
+  "bean bag": [
+   "sofas-upholstered"
+  ],
+  "becosules": [
+   "medicines"
+  ],
+  "bed": [
+   "wooden-furniture"
+  ],
+  "bed sheet": [
+   "home-textiles"
+  ],
+  "bedsheet": [
+   "home-textiles"
+  ],
+  "bedsheets, towels & home textiles": [
+   "home-textiles"
+  ],
+  "beedi": [
+   "tobacco-products"
+  ],
+  "beef": [
+   "mutton-meat"
+  ],
+  "beer": [
+   "beer"
+  ],
+  "bella vita": [
+   "perfumes-deodorants"
+  ],
+  "belt": [
+   "bags-luggage"
+  ],
+  "berger": [
+   "paints"
+  ],
+  "besan": [
+   "atta-flour"
+  ],
+  "bhadohi carpet": [
+   "carpets-rugs"
+  ],
+  "bharat gas": [
+   "lpg"
+  ],
+  "bharatbenz": [
+   "trucks-buses"
+  ],
+  "bharathi cement": [
+   "cement"
+  ],
+  "bhindi": [
+   "fresh-vegetables"
+  ],
+  "bhujia": [
+   "snacks-namkeen"
+  ],
+  "biba": [
+   "womens-ethnic-wear"
+  ],
+  "bichhiya": [
+   "silver-jewellery"
+  ],
+  "bicycle": [
+   "bicycles"
+  ],
+  "bicycles": [
+   "bicycles"
+  ],
+  "bidi": [
+   "tobacco-products"
+  ],
+  "bike": [
+   "motorcycles"
+  ],
+  "bike battery": [
+   "batteries"
+  ],
+  "bike helmet": [
+   "helmets"
+  ],
+  "bike parts": [
+   "auto-parts"
+  ],
+  "bike tyre": [
+   "tyres"
+  ],
+  "bindi": [
+   "imitation-jewellery"
+  ],
+  "binding wire": [
+   "steel-tmt-bars"
+  ],
+  "bingo": [
+   "snacks-namkeen"
+  ],
+  "bira": [
+   "beer"
+  ],
+  "birla cement": [
+   "cement"
+  ],
+  "birla putty": [
+   "paints"
+  ],
+  "birla white": [
+   "cement"
+  ],
+  "biryani masala": [
+   "spices-masala"
+  ],
+  "biscuit": [
+   "biscuits-cookies"
+  ],
+  "biscuits": [
+   "biscuits-cookies"
+  ],
+  "biscuits & cookies": [
+   "biscuits-cookies"
+  ],
+  "bisleri": [
+   "packaged-water"
+  ],
+  "black salt": [
+   "salt"
+  ],
+  "blanket": [
+   "home-textiles"
+  ],
+  "blazer": [
+   "shirts-trousers-jeans"
+  ],
+  "bldc fan": [
+   "fans-coolers"
+  ],
+  "blender": [
+   "mixer-grinders"
+  ],
+  "blenders pride": [
+   "spirits-liquor"
+  ],
+  "block board": [
+   "plywood-boards"
+  ],
+  "blower": [
+   "power-tools"
+  ],
+  "blue star": [
+   "air-conditioners"
+  ],
+  "blue tokai": [
+   "coffee"
+  ],
+  "bluetooth speaker": [
+   "audio-headphones"
+  ],
+  "bmw": [
+   "cars"
+  ],
+  "board game": [
+   "toys"
+  ],
+  "boat": [
+   "audio-headphones"
+  ],
+  "boat earbuds": [
+   "audio-headphones"
+  ],
+  "boat smartwatch": [
+   "smartwatches-wearables"
+  ],
+  "body lotion": [
+   "skin-care-cosmetics"
+  ],
+  "body spray": [
+   "perfumes-deodorants"
+  ],
+  "body wash": [
+   "soaps"
+  ],
+  "bolero pickup": [
+   "trucks-buses"
+  ],
+  "bombay dyeing": [
+   "home-textiles"
+  ],
+  "bone china": [
+   "glassware-crockery"
+  ],
+  "book": [
+   "books"
+  ],
+  "books": [
+   "books"
+  ],
+  "bookshelf": [
+   "wooden-furniture"
+  ],
+  "boost": [
+   "milk-powder-malt-drinks"
+  ],
+  "booster pump": [
+   "pumps-motors"
+  ],
+  "boots": [
+   "leather-footwear"
+  ],
+  "bore motor": [
+   "pumps-motors"
+  ],
+  "borewell casing pipe": [
+   "steel-pipes-tubes"
+  ],
+  "borewell motor": [
+   "pumps-motors"
+  ],
+  "borewell pump": [
+   "pumps-motors"
+  ],
+  "boroplus": [
+   "skin-care-cosmetics"
+  ],
+  "borosil": [
+   "glassware-crockery"
+  ],
+  "bosch drill": [
+   "power-tools"
+  ],
+  "bosch fridge": [
+   "refrigerators"
+  ],
+  "bosch spare": [
+   "auto-parts"
+  ],
+  "bose": [
+   "audio-headphones"
+  ],
+  "bottled water": [
+   "packaged-water"
+  ],
+  "bourbon": [
+   "biscuits-cookies"
+  ],
+  "bournville": [
+   "chocolate-confectionery"
+  ],
+  "bournvita": [
+   "milk-powder-malt-drinks"
+  ],
+  "bowls": [
+   "glassware-crockery"
+  ],
+  "boxers": [
+   "innerwear-socks"
+  ],
+  "bp machine": [
+   "medical-devices"
+  ],
+  "bp monitor": [
+   "medical-devices"
+  ],
+  "bra": [
+   "innerwear-socks"
+  ],
+  "brake oil": [
+   "lubricants"
+  ],
+  "brake pads": [
+   "auto-parts"
+  ],
+  "brandy": [
+   "spirits-liquor"
+  ],
+  "brass": [
+   "copper-brass-products"
+  ],
+  "brass fittings": [
+   "copper-brass-products"
+  ],
+  "brass items": [
+   "copper-brass-products"
+  ],
+  "bread": [
+   "bread-bakery"
+  ],
+  "bread, cakes & bakery": [
+   "bread-bakery"
+  ],
+  "breakfast cereal": [
+   "breakfast-cereals"
+  ],
+  "breakfast cereals & oats": [
+   "breakfast-cereals"
+  ],
+  "brezza": [
+   "cars"
+  ],
+  "brick": [
+   "bricks-blocks"
+  ],
+  "bricks": [
+   "bricks-blocks"
+  ],
+  "bricks & blocks": [
+   "bricks-blocks"
+  ],
+  "bridgestone": [
+   "tyres"
+  ],
+  "briefs": [
+   "innerwear-socks"
+  ],
+  "brinjal": [
+   "fresh-vegetables"
+  ],
+  "britannia bread": [
+   "bread-bakery"
+  ],
+  "broiler": [
+   "chicken-meat"
+  ],
+  "bronze": [
+   "copper-brass-products"
+  ],
+  "brooke bond": [
+   "tea"
+  ],
+  "broom": [
+   "umbrellas-misc"
+  ],
+  "brother sewing machine": [
+   "sewing-machines"
+  ],
+  "brown bread": [
+   "bread-bakery"
+  ],
+  "brown eggs": [
+   "eggs"
+  ],
+  "brown rice": [
+   "rice"
+  ],
+  "brown sugar": [
+   "sugar-jaggery"
+  ],
+  "bru": [
+   "coffee"
+  ],
+  "btwin": [
+   "bicycles"
+  ],
+  "bubble wrap": [
+   "plastic-packaging"
+  ],
+  "bucket": [
+   "plastic-houseware"
+  ],
+  "buckets, containers & plastic houseware": [
+   "plastic-houseware"
+  ],
+  "budweiser": [
+   "beer"
+  ],
+  "buffalo meat": [
+   "mutton-meat"
+  ],
+  "buffalo milk": [
+   "raw-milk"
+  ],
+  "bulb": [
+   "lighting-led"
+  ],
+  "bullet": [
+   "motorcycles"
+  ],
+  "bumper": [
+   "auto-parts"
+  ],
+  "bun": [
+   "bread-bakery"
+  ],
+  "burner": [
+   "gas-stoves-chimneys"
+  ],
+  "bus": [
+   "trucks-buses"
+  ],
+  "butter": [
+   "butter-ghee-cheese"
+  ],
+  "butter, ghee, paneer & cheese": [
+   "butter-ghee-cheese"
+  ],
+  "butterfly gas stove": [
+   "gas-stoves-chimneys"
+  ],
+  "butterfly mixer": [
+   "mixer-grinders"
+  ],
+  "buttermilk": [
+   "curd-yogurt"
+  ],
+  "bwp plywood": [
+   "plywood-boards"
+  ],
+  "byd": [
+   "electric-cars"
+  ],
+  "cabbage": [
+   "fresh-vegetables"
+  ],
+  "cable": [
+   "wires-cables"
+  ],
+  "cadbury": [
+   "chocolate-confectionery"
+  ],
+  "cake": [
+   "bread-bakery"
+  ],
+  "calpol": [
+   "medicines"
+  ],
+  "camera": [
+   "cameras-cctv"
+  ],
+  "cameras & cctv": [
+   "cameras-cctv"
+  ],
+  "camlin": [
+   "pens-stationery"
+  ],
+  "campa cola": [
+   "soft-drinks"
+  ],
+  "camphor": [
+   "incense-pooja"
+  ],
+  "campus shoes": [
+   "sports-shoes"
+  ],
+  "candles": [
+   "umbrellas-misc"
+  ],
+  "candy": [
+   "chocolate-confectionery"
+  ],
+  "canned tuna": [
+   "fish-seafood"
+  ],
+  "canon camera": [
+   "cameras-cctv"
+  ],
+  "canon printer": [
+   "computer-peripherals"
+  ],
+  "canvas shoes": [
+   "sports-shoes"
+  ],
+  "caprese": [
+   "bags-luggage"
+  ],
+  "capsicum": [
+   "fresh-vegetables"
+  ],
+  "capsule": [
+   "medicines"
+  ],
+  "car": [
+   "cars"
+  ],
+  "car accessories": [
+   "auto-parts"
+  ],
+  "car battery": [
+   "batteries"
+  ],
+  "car parts": [
+   "auto-parts"
+  ],
+  "car tyre": [
+   "tyres"
+  ],
+  "car vacuum": [
+   "vacuum-cleaners"
+  ],
+  "carabeef": [
+   "mutton-meat"
+  ],
+  "caratlane": [
+   "gold-jewellery"
+  ],
+  "carbonated drink": [
+   "soft-drinks"
+  ],
+  "cardamom": [
+   "spices-masala"
+  ],
+  "cardboard box": [
+   "paper-packaging"
+  ],
+  "cardigan": [
+   "t-shirts-knitwear"
+  ],
+  "carlsberg": [
+   "beer"
+  ],
+  "carpet": [
+   "carpets-rugs"
+  ],
+  "carpets & rugs": [
+   "carpets-rugs"
+  ],
+  "carrier ac": [
+   "air-conditioners"
+  ],
+  "carrom": [
+   "sports-fitness"
+  ],
+  "carrom board": [
+   "toys"
+  ],
+  "carrot": [
+   "fresh-vegetables"
+  ],
+  "carry bag": [
+   "plastic-packaging"
+  ],
+  "cars": [
+   "cars"
+  ],
+  "cars & suvs (petrol/diesel/cng)": [
+   "cars"
+  ],
+  "carton": [
+   "paper-packaging"
+  ],
+  "cartons & paper packaging": [
+   "paper-packaging"
+  ],
+  "cartridge": [
+   "computer-peripherals"
+  ],
+  "carvaan": [
+   "audio-headphones"
+  ],
+  "cashew": [
+   "dry-fruits-nuts"
+  ],
+  "casio": [
+   "watches-clocks"
+  ],
+  "casio keyboard": [
+   "musical-instruments"
+  ],
+  "casserole": [
+   "plastic-houseware"
+  ],
+  "castrol": [
+   "lubricants"
+  ],
+  "casual shirt": [
+   "shirts-trousers-jeans"
+  ],
+  "cat food": [
+   "pet-food"
+  ],
+  "catch": [
+   "spices-masala"
+  ],
+  "cattle feed": [
+   "pet-food"
+  ],
+  "cauliflower": [
+   "fresh-vegetables"
+  ],
+  "cctv": [
+   "cameras-cctv"
+  ],
+  "cctv camera": [
+   "cameras-cctv"
+  ],
+  "ceat": [
+   "tyres"
+  ],
+  "ceiling fan": [
+   "fans-coolers"
+  ],
+  "ceiling fan motor": [
+   "electric-motors-generators"
+  ],
+  "ceiling light": [
+   "lighting-led"
+  ],
+  "cell": [
+   "batteries"
+  ],
+  "cell phone": [
+   "smartphones"
+  ],
+  "cello": [
+   "plastic-houseware"
+  ],
+  "cello chair": [
+   "plastic-furniture"
+  ],
+  "cello opalware": [
+   "glassware-crockery"
+  ],
+  "cello pen": [
+   "pens-stationery"
+  ],
+  "cement": [
+   "cement"
+  ],
+  "cement bag": [
+   "cement"
+  ],
+  "cement roofing sheets": [
+   "fibre-cement-sheets"
+  ],
+  "cement sheet": [
+   "fibre-cement-sheets"
+  ],
+  "center fresh": [
+   "chocolate-confectionery"
+  ],
+  "centuary mattress": [
+   "mattresses"
+  ],
+  "century ply": [
+   "plywood-boards"
+  ],
+  "centuryply": [
+   "plywood-boards"
+  ],
+  "cera": [
+   "tiles-sanitaryware"
+  ],
+  "cera taps": [
+   "taps-bath-fittings"
+  ],
+  "ceramic mug": [
+   "glassware-crockery"
+  ],
+  "ceramic tiles": [
+   "tiles-sanitaryware"
+  ],
+  "cerelac": [
+   "milk-powder-malt-drinks"
+  ],
+  "cetirizine": [
+   "medicines"
+  ],
+  "cfl": [
+   "lighting-led"
+  ],
+  "chaas": [
+   "curd-yogurt"
+  ],
+  "chai": [
+   "tea"
+  ],
+  "chai patti": [
+   "tea"
+  ],
+  "chain": [
+   "gold-jewellery"
+  ],
+  "chain sprocket": [
+   "auto-parts"
+  ],
+  "chair": [
+   "wooden-furniture"
+  ],
+  "chakki atta": [
+   "atta-flour"
+  ],
+  "chakli": [
+   "snacks-namkeen"
+  ],
+  "chambal fertilisers": [
+   "fertilizers"
+  ],
+  "champagne": [
+   "wine"
+  ],
+  "chana dal": [
+   "pulses-dal"
+  ],
+  "chandelier": [
+   "lighting-led"
+  ],
+  "chandi": [
+   "silver-jewellery"
+  ],
+  "channel": [
+   "steel-sheets-sections"
+  ],
+  "chappal": [
+   "slippers-sandals"
+  ],
+  "chappals": [
+   "slippers-sandals"
+  ],
+  "charger": [
+   "inverters-ups-stabilizers"
+  ],
+  "chart paper": [
+   "notebooks-paper"
+  ],
+  "chashma": [
+   "spectacles-optical"
+  ],
+  "chaukhat": [
+   "doors-windows-wood"
+  ],
+  "chawal": [
+   "rice"
+  ],
+  "cheeni": [
+   "sugar-jaggery"
+  ],
+  "cheese": [
+   "butter-ghee-cheese"
+  ],
+  "cheese slices": [
+   "butter-ghee-cheese"
+  ],
+  "chequered plate": [
+   "steel-sheets-sections"
+  ],
+  "chess": [
+   "toys"
+  ],
+  "chetak electric": [
+   "electric-two-wheelers"
+  ],
+  "chettinad cement": [
+   "cement"
+  ],
+  "chewing gum": [
+   "chocolate-confectionery"
+  ],
+  "chewing tobacco": [
+   "tobacco-products"
+  ],
+  "chhach": [
+   "curd-yogurt"
+  ],
+  "chhata": [
+   "umbrellas-misc"
+  ],
+  "chhota hathi": [
+   "trucks-buses"
+  ],
+  "chicken": [
+   "chicken-meat"
+  ],
+  "chicken & processed meat": [
+   "chicken-meat"
+  ],
+  "chicken breast": [
+   "chicken-meat"
+  ],
+  "chicken nuggets": [
+   "chicken-meat"
+  ],
+  "chiffon": [
+   "sarees-fabrics"
+  ],
+  "chik": [
+   "shampoo-haircare"
+  ],
+  "chilli powder": [
+   "spices-masala"
+  ],
+  "chimney": [
+   "gas-stoves-chimneys"
+  ],
+  "ching's": [
+   "noodles-pasta"
+  ],
+  "chini": [
+   "sugar-jaggery"
+  ],
+  "chinos": [
+   "shirts-trousers-jeans"
+  ],
+  "chips": [
+   "snacks-namkeen"
+  ],
+  "chips, namkeen & snacks": [
+   "snacks-namkeen"
+  ],
+  "chisel": [
+   "hand-tools"
+  ],
+  "choco bar": [
+   "ice-cream"
+  ],
+  "chocolate": [
+   "chocolate-confectionery"
+  ],
+  "chocolate & confectionery": [
+   "chocolate-confectionery"
+  ],
+  "chocolates": [
+   "chocolate-confectionery"
+  ],
+  "chocos": [
+   "breakfast-cereals"
+  ],
+  "chopper": [
+   "mixer-grinders"
+  ],
+  "chromebook": [
+   "laptops-computers"
+  ],
+  "chulha": [
+   "gas-stoves-chimneys"
+  ],
+  "chuna": [
+   "gypsum-pop"
+  ],
+  "churi": [
+   "imitation-jewellery"
+  ],
+  "churidar": [
+   "womens-ethnic-wear"
+  ],
+  "chutney": [
+   "sauces-pickles-jams"
+  ],
+  "chyawanprash": [
+   "ayurvedic-herbal"
+  ],
+  "cigar": [
+   "tobacco-products"
+  ],
+  "cigarette": [
+   "tobacco-products"
+  ],
+  "cigarettes": [
+   "tobacco-products"
+  ],
+  "cigarettes & tobacco": [
+   "tobacco-products"
+  ],
+  "cinthol": [
+   "soaps"
+  ],
+  "clarks": [
+   "leather-footwear"
+  ],
+  "classic": [
+   "tobacco-products"
+  ],
+  "classic 350": [
+   "motorcycles"
+  ],
+  "classmate": [
+   "notebooks-paper"
+  ],
+  "clay brick": [
+   "bricks-blocks"
+  ],
+  "cling film": [
+   "plastic-packaging"
+  ],
+  "clinic plus": [
+   "shampoo-haircare"
+  ],
+  "close up": [
+   "oral-care"
+  ],
+  "closeup": [
+   "oral-care"
+  ],
+  "cloth": [
+   "sarees-fabrics"
+  ],
+  "clutch plate": [
+   "auto-parts"
+  ],
+  "cng": [
+   "petrol-diesel"
+  ],
+  "cng car": [
+   "cars"
+  ],
+  "coca-cola": [
+   "soft-drinks"
+  ],
+  "cockroach spray": [
+   "pesticides-repellents"
+  ],
+  "coconut oil": [
+   "edible-oils"
+  ],
+  "coconut water": [
+   "fruit-juices"
+  ],
+  "coffee": [
+   "coffee"
+  ],
+  "coffee beans": [
+   "coffee"
+  ],
+  "coffee maker": [
+   "kitchen-electric-appliances"
+  ],
+  "coffee mug": [
+   "glassware-crockery"
+  ],
+  "coffee powder": [
+   "coffee"
+  ],
+  "coffee table": [
+   "wooden-furniture"
+  ],
+  "coir mattress": [
+   "mattresses"
+  ],
+  "coke": [
+   "soft-drinks"
+  ],
+  "cola": [
+   "soft-drinks"
+  ],
+  "cold coffee": [
+   "coffee"
+  ],
+  "cold drink": [
+   "soft-drinks"
+  ],
+  "colgate": [
+   "oral-care"
+  ],
+  "colin": [
+   "detergents-cleaners"
+  ],
+  "colour coated sheet": [
+   "steel-sheets-sections"
+  ],
+  "column pipe": [
+   "pvc-pipes"
+  ],
+  "comb": [
+   "umbrellas-misc"
+  ],
+  "combiflam": [
+   "medicines"
+  ],
+  "combine harvester": [
+   "tractors-farm-machinery"
+  ],
+  "comfort": [
+   "detergents-cleaners"
+  ],
+  "comforter": [
+   "home-textiles"
+  ],
+  "comic": [
+   "books"
+  ],
+  "commercial cylinder": [
+   "lpg"
+  ],
+  "commode": [
+   "tiles-sanitaryware"
+  ],
+  "complan": [
+   "milk-powder-malt-drinks"
+  ],
+  "compressor": [
+   "power-tools"
+  ],
+  "computer": [
+   "laptops-computers"
+  ],
+  "concrete": [
+   "ready-mix-concrete"
+  ],
+  "concrete block": [
+   "bricks-blocks"
+  ],
+  "condensed milk": [
+   "milk-powder-malt-drinks"
+  ],
+  "conditioner": [
+   "shampoo-haircare"
+  ],
+  "conduit pipe": [
+   "pvc-pipes"
+  ],
+  "cone": [
+   "ice-cream"
+  ],
+  "confectionery": [
+   "chocolate-confectionery"
+  ],
+  "contact lenses": [
+   "spectacles-optical"
+  ],
+  "continental coffee": [
+   "coffee"
+  ],
+  "cooker": [
+   "cookware-utensils"
+  ],
+  "cookies": [
+   "biscuits-cookies"
+  ],
+  "cooking gas": [
+   "lpg"
+  ],
+  "cooking oil": [
+   "edible-oils"
+  ],
+  "cooktop": [
+   "gas-stoves-chimneys"
+  ],
+  "coolant": [
+   "lubricants"
+  ],
+  "cooler": [
+   "fans-coolers"
+  ],
+  "copper": [
+   "copper-brass-products"
+  ],
+  "copper & brass products": [
+   "copper-brass-products"
+  ],
+  "copper bottle": [
+   "cookware-utensils"
+  ],
+  "copper pipe": [
+   "copper-brass-products"
+  ],
+  "copper sheet": [
+   "copper-brass-products"
+  ],
+  "copper vessel": [
+   "copper-brass-products"
+  ],
+  "copper wire": [
+   "wires-cables"
+  ],
+  "copy": [
+   "notebooks-paper"
+  ],
+  "cordless phone": [
+   "networking-settop"
+  ],
+  "coriander powder": [
+   "spices-masala"
+  ],
+  "corn flakes": [
+   "breakfast-cereals"
+  ],
+  "corn flour": [
+   "atta-flour"
+  ],
+  "cornetto": [
+   "ice-cream"
+  ],
+  "cornflakes": [
+   "breakfast-cereals"
+  ],
+  "coromandel": [
+   "fertilizers"
+  ],
+  "corona": [
+   "beer"
+  ],
+  "corrugated box": [
+   "paper-packaging"
+  ],
+  "cosco": [
+   "sports-fitness"
+  ],
+  "cot": [
+   "wooden-furniture"
+  ],
+  "cotton saree": [
+   "sarees-fabrics"
+  ],
+  "cotton yarn": [
+   "yarn-thread"
+  ],
+  "couch": [
+   "sofas-upholstered"
+  ],
+  "cough syrup": [
+   "medicines"
+  ],
+  "countertop": [
+   "modular-kitchen"
+  ],
+  "country liquor": [
+   "spirits-liquor"
+  ],
+  "covaxin": [
+   "vaccines-biologics"
+  ],
+  "covishield": [
+   "vaccines-biologics"
+  ],
+  "cow milk": [
+   "raw-milk"
+  ],
+  "cp plus": [
+   "cameras-cctv"
+  ],
+  "cpu": [
+   "laptops-computers"
+  ],
+  "cpvc pipe": [
+   "pvc-pipes"
+  ],
+  "crab": [
+   "fish-seafood"
+  ],
+  "crackers": [
+   "biscuits-cookies"
+  ],
+  "craft beer": [
+   "beer"
+  ],
+  "crayons": [
+   "pens-stationery"
+  ],
+  "cream": [
+   "butter-ghee-cheese",
+   "skin-care-cosmetics"
+  ],
+  "creta": [
+   "cars"
+  ],
+  "creta electric": [
+   "electric-cars"
+  ],
+  "cri pump": [
+   "pumps-motors"
+  ],
+  "cricket ball": [
+   "sports-fitness"
+  ],
+  "cricket bat": [
+   "sports-fitness"
+  ],
+  "crocin": [
+   "medicines"
+  ],
+  "crockery": [
+   "glassware-crockery"
+  ],
+  "crocs": [
+   "slippers-sandals"
+  ],
+  "croissant": [
+   "bread-bakery"
+  ],
+  "crompton fan": [
+   "fans-coolers"
+  ],
+  "crompton geyser": [
+   "water-heaters"
+  ],
+  "crompton pump": [
+   "pumps-motors"
+  ],
+  "crushed stone": [
+   "sand-aggregates"
+  ],
+  "cultivator": [
+   "tractors-farm-machinery"
+  ],
+  "cumin": [
+   "spices-masala"
+  ],
+  "cup noodles": [
+   "noodles-pasta"
+  ],
+  "cups": [
+   "glassware-crockery"
+  ],
+  "curd": [
+   "curd-yogurt"
+  ],
+  "curd, yogurt & buttermilk": [
+   "curd-yogurt"
+  ],
+  "curtains": [
+   "home-textiles"
+  ],
+  "cutlery": [
+   "cookware-utensils"
+  ],
+  "cutter machine": [
+   "power-tools"
+  ],
+  "cycle": [
+   "bicycles"
+  ],
+  "cycle agarbatti": [
+   "incense-pooja"
+  ],
+  "cylinder": [
+   "lpg"
+  ],
+  "d'decor": [
+   "home-textiles"
+  ],
+  "d-link": [
+   "networking-settop"
+  ],
+  "daal": [
+   "pulses-dal"
+  ],
+  "daawat": [
+   "rice"
+  ],
+  "dabba": [
+   "cookware-utensils"
+  ],
+  "dabur": [
+   "ayurvedic-herbal"
+  ],
+  "dabur amla": [
+   "shampoo-haircare"
+  ],
+  "dabur honey": [
+   "honey"
+  ],
+  "dabur red": [
+   "oral-care"
+  ],
+  "dahi": [
+   "curd-yogurt"
+  ],
+  "daikin": [
+   "air-conditioners"
+  ],
+  "dairy farm milk": [
+   "raw-milk"
+  ],
+  "dairy milk": [
+   "chocolate-confectionery"
+  ],
+  "dairy whitener": [
+   "milk-powder-malt-drinks"
+  ],
+  "dal": [
+   "pulses-dal"
+  ],
+  "dalda": [
+   "vanaspati-margarine"
+  ],
+  "dalda ghee": [
+   "vanaspati-margarine"
+  ],
+  "dalmia cement": [
+   "cement"
+  ],
+  "dant kanti": [
+   "oral-care"
+  ],
+  "dap": [
+   "fertilizers"
+  ],
+  "dari": [
+   "carpets-rugs"
+  ],
+  "darjeeling tea": [
+   "tea"
+  ],
+  "dark fantasy": [
+   "biscuits-cookies"
+  ],
+  "daru": [
+   "spirits-liquor"
+  ],
+  "dashcam": [
+   "cameras-cctv"
+  ],
+  "data cable": [
+   "wires-cables"
+  ],
+  "dates": [
+   "dry-fruits-nuts"
+  ],
+  "davidoff": [
+   "coffee"
+  ],
+  "dawa": [
+   "medicines"
+  ],
+  "dawai": [
+   "medicines"
+  ],
+  "decathlon": [
+   "sports-fitness"
+  ],
+  "decorative lights": [
+   "lighting-led"
+  ],
+  "deep freezer": [
+   "refrigerators"
+  ],
+  "dell": [
+   "laptops-computers"
+  ],
+  "denim": [
+   "shirts-trousers-jeans"
+  ],
+  "deo": [
+   "perfumes-deodorants"
+  ],
+  "deodorant": [
+   "perfumes-deodorants"
+  ],
+  "desert cooler": [
+   "fans-coolers"
+  ],
+  "desi daru": [
+   "spirits-liquor"
+  ],
+  "desi eggs": [
+   "eggs"
+  ],
+  "desi ghee": [
+   "butter-ghee-cheese"
+  ],
+  "desktop": [
+   "laptops-computers"
+  ],
+  "detergent": [
+   "detergents-cleaners"
+  ],
+  "detergents & household cleaners": [
+   "detergents-cleaners"
+  ],
+  "dettol soap": [
+   "soaps"
+  ],
+  "dewalt": [
+   "power-tools"
+  ],
+  "dg set": [
+   "electric-motors-generators"
+  ],
+  "dhania": [
+   "spices-masala"
+  ],
+  "dhara": [
+   "edible-oils"
+  ],
+  "dholak": [
+   "musical-instruments"
+  ],
+  "dhoop": [
+   "incense-pooja"
+  ],
+  "diamond": [
+   "gold-jewellery"
+  ],
+  "diamond ring": [
+   "gold-jewellery"
+  ],
+  "diaper": [
+   "diapers-sanitary"
+  ],
+  "diapers": [
+   "diapers-sanitary"
+  ],
+  "diapers, sanitary pads & tissues": [
+   "diapers-sanitary"
+  ],
+  "diary": [
+   "notebooks-paper"
+  ],
+  "dictionary": [
+   "books"
+  ],
+  "diesel": [
+   "petrol-diesel"
+  ],
+  "diesel generator": [
+   "electric-motors-generators"
+  ],
+  "digene": [
+   "medicines"
+  ],
+  "digestive": [
+   "biscuits-cookies"
+  ],
+  "digital lock": [
+   "locks-hardware"
+  ],
+  "dining table": [
+   "wooden-furniture"
+  ],
+  "dinner set": [
+   "glassware-crockery"
+  ],
+  "dio": [
+   "scooters"
+  ],
+  "dish tv": [
+   "networking-settop"
+  ],
+  "dishwash": [
+   "detergents-cleaners"
+  ],
+  "dishwash bar": [
+   "detergents-cleaners"
+  ],
+  "distemper": [
+   "paints"
+  ],
+  "distribution board": [
+   "switches-mcb"
+  ],
+  "diwan": [
+   "wooden-furniture"
+  ],
+  "diya": [
+   "incense-pooja"
+  ],
+  "dog food": [
+   "pet-food"
+  ],
+  "dohar": [
+   "home-textiles"
+  ],
+  "doll": [
+   "toys"
+  ],
+  "dollar bigboss": [
+   "innerwear-socks"
+  ],
+  "dolo": [
+   "medicines"
+  ],
+  "dolo 650": [
+   "medicines"
+  ],
+  "domex": [
+   "detergents-cleaners"
+  ],
+  "doms": [
+   "pens-stationery"
+  ],
+  "doodh": [
+   "raw-milk"
+  ],
+  "doodh packet": [
+   "packaged-milk"
+  ],
+  "door": [
+   "doors-windows-wood"
+  ],
+  "door fittings": [
+   "locks-hardware"
+  ],
+  "door frame": [
+   "doors-windows-wood"
+  ],
+  "door handle": [
+   "locks-hardware"
+  ],
+  "door lock": [
+   "locks-hardware"
+  ],
+  "doormat": [
+   "carpets-rugs"
+  ],
+  "doormat (textile)": [
+   "home-textiles"
+  ],
+  "doritos": [
+   "snacks-namkeen"
+  ],
+  "dorset": [
+   "locks-hardware"
+  ],
+  "double bed": [
+   "wooden-furniture"
+  ],
+  "double door fridge": [
+   "refrigerators"
+  ],
+  "double toned": [
+   "packaged-milk"
+  ],
+  "dove": [
+   "soaps"
+  ],
+  "dove shampoo": [
+   "shampoo-haircare"
+  ],
+  "dr fixit": [
+   "paints"
+  ],
+  "dr trust": [
+   "medical-devices"
+  ],
+  "drain pipe": [
+   "pvc-pipes"
+  ],
+  "drawer channel": [
+   "locks-hardware"
+  ],
+  "drawing book": [
+   "notebooks-paper"
+  ],
+  "dress": [
+   "womens-ethnic-wear"
+  ],
+  "dress material": [
+   "sarees-fabrics"
+  ],
+  "dressing table": [
+   "wooden-furniture"
+  ],
+  "drill": [
+   "power-tools"
+  ],
+  "drill bit": [
+   "hand-tools"
+  ],
+  "drill machine": [
+   "power-tools"
+  ],
+  "drools": [
+   "pet-food"
+  ],
+  "drum": [
+   "musical-instruments"
+  ],
+  "dry fruit": [
+   "dry-fruits-nuts"
+  ],
+  "dry fruits": [
+   "dry-fruits-nuts"
+  ],
+  "dry fruits & nuts": [
+   "dry-fruits-nuts"
+  ],
+  "dryer": [
+   "washing-machines"
+  ],
+  "dslr": [
+   "cameras-cctv"
+  ],
+  "dth box": [
+   "networking-settop"
+  ],
+  "duffel bag": [
+   "bags-luggage"
+  ],
+  "duke": [
+   "motorcycles"
+  ],
+  "dulux": [
+   "paints"
+  ],
+  "dumbbells": [
+   "sports-fitness"
+  ],
+  "dupatta": [
+   "womens-ethnic-wear"
+  ],
+  "duracell": [
+   "batteries"
+  ],
+  "durian": [
+   "metal-furniture"
+  ],
+  "duroflex": [
+   "mattresses"
+  ],
+  "durrie": [
+   "carpets-rugs"
+  ],
+  "dustbin": [
+   "plastic-houseware"
+  ],
+  "dynamo": [
+   "electric-motors-generators"
+  ],
+  "dyson": [
+   "vacuum-cleaners"
+  ],
+  "dzire": [
+   "cars"
+  ],
+  "e rickshaw": [
+   "three-wheelers-erickshaw"
+  ],
+  "e scooter": [
+   "electric-two-wheelers"
+  ],
+  "e-bike": [
+   "electric-two-wheelers"
+  ],
+  "e-rickshaw": [
+   "three-wheelers-erickshaw"
+  ],
+  "earbuds": [
+   "audio-headphones"
+  ],
+  "earphones": [
+   "audio-headphones"
+  ],
+  "earrings": [
+   "gold-jewellery"
+  ],
+  "eastern masala": [
+   "spices-masala"
+  ],
+  "eclairs": [
+   "chocolate-confectionery"
+  ],
+  "edible oil": [
+   "edible-oils"
+  ],
+  "edible oils": [
+   "edible-oils"
+  ],
+  "eent": [
+   "bricks-blocks"
+  ],
+  "egg": [
+   "eggs"
+  ],
+  "egg tray": [
+   "eggs"
+  ],
+  "eggs": [
+   "eggs"
+  ],
+  "eicher": [
+   "trucks-buses"
+  ],
+  "eicher tractor": [
+   "tractors-farm-machinery"
+  ],
+  "elaichi": [
+   "spices-masala"
+  ],
+  "elcb": [
+   "switches-mcb"
+  ],
+  "electral": [
+   "energy-sports-drinks"
+  ],
+  "electric bike": [
+   "electric-two-wheelers"
+  ],
+  "electric car": [
+   "electric-cars"
+  ],
+  "electric cars": [
+   "electric-cars"
+  ],
+  "electric cooker": [
+   "kitchen-electric-appliances"
+  ],
+  "electric cycle": [
+   "bicycles"
+  ],
+  "electric kettle": [
+   "kitchen-electric-appliances"
+  ],
+  "electric motor": [
+   "electric-motors-generators"
+  ],
+  "electric motors & generators": [
+   "electric-motors-generators"
+  ],
+  "electric scooter": [
+   "electric-two-wheelers"
+  ],
+  "electric scooters & bikes": [
+   "electric-two-wheelers"
+  ],
+  "electric suv": [
+   "electric-cars"
+  ],
+  "electric vehicle": [
+   "electric-cars"
+  ],
+  "electrical wire": [
+   "wires-cables"
+  ],
+  "electrical wires & cables": [
+   "wires-cables"
+  ],
+  "elica": [
+   "gas-stoves-chimneys"
+  ],
+  "emami healthy and tasty": [
+   "edible-oils"
+  ],
+  "embroidery thread": [
+   "yarn-thread"
+  ],
+  "emergency light": [
+   "lighting-led"
+  ],
+  "emulsion": [
+   "paints"
+  ],
+  "enamel": [
+   "paints"
+  ],
+  "energy & sports drinks": [
+   "energy-sports-drinks"
+  ],
+  "energy drink": [
+   "energy-sports-drinks"
+  ],
+  "enerzal": [
+   "energy-sports-drinks"
+  ],
+  "engage": [
+   "perfumes-deodorants"
+  ],
+  "engine oil": [
+   "lubricants"
+  ],
+  "engine oil & lubricants": [
+   "lubricants"
+  ],
+  "eno": [
+   "medicines"
+  ],
+  "envelope": [
+   "notebooks-paper"
+  ],
+  "epigamia": [
+   "curd-yogurt"
+  ],
+  "epson": [
+   "computer-peripherals"
+  ],
+  "eraser": [
+   "pens-stationery"
+  ],
+  "ertiga": [
+   "cars"
+  ],
+  "essess": [
+   "taps-bath-fittings"
+  ],
+  "ethnic wear": [
+   "womens-ethnic-wear"
+  ],
+  "eureka forbes": [
+   "water-purifiers"
+  ],
+  "eureka forbes vacuum": [
+   "vacuum-cleaners"
+  ],
+  "europa lock": [
+   "locks-hardware"
+  ],
+  "ev": [
+   "electric-cars"
+  ],
+  "eveready": [
+   "batteries"
+  ],
+  "everest": [
+   "spices-masala"
+  ],
+  "everest sheet": [
+   "fibre-cement-sheets"
+  ],
+  "everyday": [
+   "milk-powder-malt-drinks"
+  ],
+  "exam guide": [
+   "books"
+  ],
+  "exam pad": [
+   "notebooks-paper"
+  ],
+  "exercise cycle": [
+   "sports-fitness"
+  ],
+  "exhaust fan": [
+   "fans-coolers"
+  ],
+  "exide": [
+   "batteries"
+  ],
+  "exo": [
+   "detergents-cleaners"
+  ],
+  "extension board": [
+   "switches-mcb"
+  ],
+  "extension cord": [
+   "wires-cables"
+  ],
+  "external hard drive": [
+   "computer-peripherals"
+  ],
+  "eyeglasses": [
+   "spectacles-optical"
+  ],
+  "faber": [
+   "gas-stoves-chimneys"
+  ],
+  "faber castell": [
+   "pens-stationery"
+  ],
+  "fabindia": [
+   "womens-ethnic-wear"
+  ],
+  "fabric": [
+   "sarees-fabrics"
+  ],
+  "fabric conditioner": [
+   "detergents-cleaners"
+  ],
+  "face cream": [
+   "skin-care-cosmetics"
+  ],
+  "face mask": [
+   "medical-devices"
+  ],
+  "face wash": [
+   "skin-care-cosmetics"
+  ],
+  "fair and lovely": [
+   "skin-care-cosmetics"
+  ],
+  "false ceiling": [
+   "gypsum-pop"
+  ],
+  "fan": [
+   "fans-coolers"
+  ],
+  "fans & air coolers": [
+   "fans-coolers"
+  ],
+  "fanta": [
+   "soft-drinks"
+  ],
+  "farsan": [
+   "snacks-namkeen"
+  ],
+  "fascino": [
+   "scooters"
+  ],
+  "fashion jewellery": [
+   "imitation-jewellery"
+  ],
+  "fastrack": [
+   "watches-clocks"
+  ],
+  "faucet": [
+   "taps-bath-fittings"
+  ],
+  "fe 500": [
+   "steel-tmt-bars"
+  ],
+  "fe 550": [
+   "steel-tmt-bars"
+  ],
+  "featherlite": [
+   "metal-furniture"
+  ],
+  "feature phone": [
+   "smartphones"
+  ],
+  "ferrero rocher": [
+   "chocolate-confectionery"
+  ],
+  "fertiliser": [
+   "fertilizers"
+  ],
+  "fertilisers": [
+   "fertilizers"
+  ],
+  "fertilizer": [
+   "fertilizers"
+  ],
+  "fevicol": [
+   "adhesives"
+  ],
+  "fevikwik": [
+   "adhesives"
+  ],
+  "feviquick": [
+   "adhesives"
+  ],
+  "fevistik": [
+   "adhesives"
+  ],
+  "fibre cement sheet": [
+   "fibre-cement-sheets"
+  ],
+  "figs": [
+   "dry-fruits-nuts"
+  ],
+  "filter coffee": [
+   "coffee"
+  ],
+  "finolex pipes": [
+   "pvc-pipes"
+  ],
+  "finolex wire": [
+   "wires-cables"
+  ],
+  "fire tv": [
+   "televisions"
+  ],
+  "fire-boltt": [
+   "smartwatches-wearables"
+  ],
+  "firefox": [
+   "bicycles"
+  ],
+  "firstcry": [
+   "kids-babywear"
+  ],
+  "fish": [
+   "fish-seafood"
+  ],
+  "fish & seafood": [
+   "fish-seafood"
+  ],
+  "fish feed": [
+   "pet-food"
+  ],
+  "fish fillet": [
+   "fish-seafood"
+  ],
+  "fitbit": [
+   "smartwatches-wearables"
+  ],
+  "fitness band": [
+   "smartwatches-wearables"
+  ],
+  "fitness tracker": [
+   "smartwatches-wearables"
+  ],
+  "five star": [
+   "chocolate-confectionery"
+  ],
+  "flask": [
+   "umbrellas-misc"
+  ],
+  "flavoured milk": [
+   "packaged-milk"
+  ],
+  "flip flops": [
+   "slippers-sandals"
+  ],
+  "flite": [
+   "slippers-sandals"
+  ],
+  "float glass": [
+   "glass-sheets"
+  ],
+  "floaters": [
+   "slippers-sandals"
+  ],
+  "floor cleaner": [
+   "detergents-cleaners"
+  ],
+  "floor mat": [
+   "carpets-rugs"
+  ],
+  "floor tiles": [
+   "tiles-sanitaryware"
+  ],
+  "flour": [
+   "atta-flour"
+  ],
+  "flu vaccine": [
+   "vaccines-biologics"
+  ],
+  "flush door": [
+   "doors-windows-wood"
+  ],
+  "flute": [
+   "musical-instruments"
+  ],
+  "fly ash brick": [
+   "bricks-blocks"
+  ],
+  "fm radio": [
+   "audio-headphones"
+  ],
+  "foam mattress": [
+   "mattresses"
+  ],
+  "fogg": [
+   "perfumes-deodorants"
+  ],
+  "food processor": [
+   "mixer-grinders"
+  ],
+  "football": [
+   "sports-fitness"
+  ],
+  "formal shirt": [
+   "shirts-trousers-jeans"
+  ],
+  "formal shoes": [
+   "leather-footwear"
+  ],
+  "fortune atta": [
+   "atta-flour"
+  ],
+  "fortune oil": [
+   "edible-oils"
+  ],
+  "fortune rice": [
+   "rice"
+  ],
+  "fortuner": [
+   "cars"
+  ],
+  "fossil": [
+   "watches-clocks"
+  ],
+  "foundation": [
+   "skin-care-cosmetics"
+  ],
+  "fountain pen": [
+   "pens-stationery"
+  ],
+  "four square": [
+   "tobacco-products"
+  ],
+  "frames": [
+   "spectacles-optical"
+  ],
+  "fratelli": [
+   "wine"
+  ],
+  "freedom oil": [
+   "edible-oils"
+  ],
+  "freezer": [
+   "refrigerators"
+  ],
+  "french fries": [
+   "frozen-ready-meals"
+  ],
+  "fresh cream": [
+   "butter-ghee-cheese"
+  ],
+  "fresh fruits": [
+   "fresh-fruits"
+  ],
+  "fresh milk": [
+   "raw-milk"
+  ],
+  "fresh to home": [
+   "chicken-meat"
+  ],
+  "fresh vegetables": [
+   "fresh-vegetables"
+  ],
+  "fridge": [
+   "refrigerators"
+  ],
+  "frock": [
+   "kids-babywear"
+  ],
+  "front load": [
+   "washing-machines"
+  ],
+  "frooti": [
+   "fruit-juices"
+  ],
+  "frosted glass": [
+   "glass-sheets"
+  ],
+  "frozen & ready-to-eat foods": [
+   "frozen-ready-meals"
+  ],
+  "frozen chicken": [
+   "chicken-meat"
+  ],
+  "frozen dessert": [
+   "ice-cream"
+  ],
+  "frozen fish": [
+   "fish-seafood"
+  ],
+  "frozen food": [
+   "frozen-ready-meals"
+  ],
+  "frozen paratha": [
+   "frozen-ready-meals"
+  ],
+  "frozen peas": [
+   "frozen-ready-meals"
+  ],
+  "frozen snacks": [
+   "frozen-ready-meals"
+  ],
+  "fruit juice": [
+   "fruit-juices"
+  ],
+  "fruit juices & drinks": [
+   "fruit-juices"
+  ],
+  "fruits": [
+   "fresh-fruits"
+  ],
+  "frying pan": [
+   "cookware-utensils"
+  ],
+  "fuel": [
+   "petrol-diesel"
+  ],
+  "full cream milk": [
+   "packaged-milk"
+  ],
+  "full face helmet": [
+   "helmets"
+  ],
+  "fully automatic washing machine": [
+   "washing-machines"
+  ],
+  "funfoods": [
+   "sauces-pickles-jams"
+  ],
+  "fungicide": [
+   "pesticides-repellents"
+  ],
+  "funskool": [
+   "toys"
+  ],
+  "furniture": [
+   "wooden-furniture"
+  ],
+  "fuse": [
+   "switches-mcb"
+  ],
+  "fz": [
+   "motorcycles"
+  ],
+  "gaadi": [
+   "cars"
+  ],
+  "gadda": [
+   "mattresses"
+  ],
+  "gajar": [
+   "fresh-vegetables"
+  ],
+  "galaxy": [
+   "chocolate-confectionery",
+   "smartphones"
+  ],
+  "galaxy tab": [
+   "laptops-computers"
+  ],
+  "galaxy watch": [
+   "smartwatches-wearables"
+  ],
+  "galvalume": [
+   "steel-sheets-sections"
+  ],
+  "game controller": [
+   "gaming-consoles"
+  ],
+  "gaming console": [
+   "gaming-consoles"
+  ],
+  "gaming consoles & video games": [
+   "gaming-consoles"
+  ],
+  "gaming laptop": [
+   "laptops-computers"
+  ],
+  "garam masala": [
+   "spices-masala"
+  ],
+  "garbage bag": [
+   "plastic-packaging"
+  ],
+  "garden pipe": [
+   "pvc-pipes"
+  ],
+  "gas chulha": [
+   "gas-stoves-chimneys"
+  ],
+  "gas cylinder": [
+   "lpg"
+  ],
+  "gas geyser": [
+   "water-heaters"
+  ],
+  "gas stove": [
+   "gas-stoves-chimneys"
+  ],
+  "gas stoves, hobs & chimneys": [
+   "gas-stoves-chimneys"
+  ],
+  "gasoline": [
+   "petrol-diesel"
+  ],
+  "gatorade": [
+   "energy-sports-drinks"
+  ],
+  "gear cycle": [
+   "bicycles"
+  ],
+  "gear oil": [
+   "lubricants"
+  ],
+  "gel pen": [
+   "pens-stationery"
+  ],
+  "gemini oil": [
+   "edible-oils"
+  ],
+  "gems": [
+   "chocolate-confectionery"
+  ],
+  "generator": [
+   "electric-motors-generators"
+  ],
+  "generic medicine": [
+   "medicines"
+  ],
+  "genset": [
+   "electric-motors-generators"
+  ],
+  "geometry box": [
+   "pens-stationery"
+  ],
+  "georgette": [
+   "sarees-fabrics"
+  ],
+  "geyser": [
+   "water-heaters"
+  ],
+  "geysers & water heaters": [
+   "water-heaters"
+  ],
+  "ghadi": [
+   "detergents-cleaners"
+  ],
+  "ghee": [
+   "butter-ghee-cheese"
+  ],
+  "gi pipe": [
+   "steel-pipes-tubes"
+  ],
+  "gi sheet": [
+   "steel-sheets-sections"
+  ],
+  "gift box": [
+   "paper-packaging"
+  ],
+  "giloy": [
+   "ayurvedic-herbal"
+  ],
+  "gin": [
+   "spirits-liquor"
+  ],
+  "gingelly oil": [
+   "edible-oils"
+  ],
+  "gir cow milk": [
+   "raw-milk"
+  ],
+  "girnar": [
+   "tea"
+  ],
+  "gitti": [
+   "sand-aggregates"
+  ],
+  "giva": [
+   "silver-jewellery"
+  ],
+  "glass": [
+   "glassware-crockery"
+  ],
+  "glass sheet": [
+   "glass-sheets"
+  ],
+  "glasses": [
+   "spectacles-optical"
+  ],
+  "glasses (drinking)": [
+   "glassware-crockery"
+  ],
+  "glassware, crockery & ceramics": [
+   "glassware-crockery"
+  ],
+  "glen": [
+   "gas-stoves-chimneys"
+  ],
+  "glow and lovely": [
+   "skin-care-cosmetics"
+  ],
+  "glucometer": [
+   "medical-devices"
+  ],
+  "glucon-d": [
+   "energy-sports-drinks"
+  ],
+  "glue": [
+   "adhesives"
+  ],
+  "gm modular": [
+   "switches-mcb"
+  ],
+  "goat meat": [
+   "mutton-meat"
+  ],
+  "gobhi": [
+   "fresh-vegetables"
+  ],
+  "godrej aer": [
+   "perfumes-deodorants"
+  ],
+  "godrej almirah": [
+   "metal-furniture"
+  ],
+  "godrej expert": [
+   "shampoo-haircare"
+  ],
+  "godrej fridge": [
+   "refrigerators"
+  ],
+  "godrej interio": [
+   "wooden-furniture"
+  ],
+  "godrej lock": [
+   "locks-hardware"
+  ],
+  "godrej no 1": [
+   "soaps"
+  ],
+  "godrej real good": [
+   "chicken-meat"
+  ],
+  "goggles": [
+   "spectacles-optical"
+  ],
+  "gold": [
+   "gold-jewellery"
+  ],
+  "gold & diamond jewellery": [
+   "gold-jewellery"
+  ],
+  "gold chain": [
+   "gold-jewellery"
+  ],
+  "gold coin": [
+   "gold-jewellery"
+  ],
+  "gold flake": [
+   "tobacco-products"
+  ],
+  "gold ring": [
+   "gold-jewellery"
+  ],
+  "good day": [
+   "biscuits-cookies"
+  ],
+  "good knight": [
+   "pesticides-repellents"
+  ],
+  "goodyear": [
+   "tyres"
+  ],
+  "google pixel": [
+   "smartphones"
+  ],
+  "gopro": [
+   "cameras-cctv"
+  ],
+  "gosht": [
+   "mutton-meat"
+  ],
+  "gowardhan ghee": [
+   "butter-ghee-cheese"
+  ],
+  "gown": [
+   "womens-ethnic-wear"
+  ],
+  "granite": [
+   "stone-granite-marble"
+  ],
+  "granite, marble & stone": [
+   "stone-granite-marble"
+  ],
+  "granola": [
+   "breakfast-cereals"
+  ],
+  "grapes": [
+   "fresh-fruits"
+  ],
+  "gravel": [
+   "sand-aggregates"
+  ],
+  "grease": [
+   "lubricants"
+  ],
+  "greek yogurt": [
+   "curd-yogurt"
+  ],
+  "green chilli": [
+   "fresh-vegetables"
+  ],
+  "green tea": [
+   "tea"
+  ],
+  "greenlam": [
+   "plywood-boards"
+  ],
+  "greenply": [
+   "plywood-boards"
+  ],
+  "grinder machine": [
+   "power-tools"
+  ],
+  "groundnut oil": [
+   "edible-oils"
+  ],
+  "grover": [
+   "wine"
+  ],
+  "guava": [
+   "fresh-fruits"
+  ],
+  "guide book": [
+   "books"
+  ],
+  "guitar": [
+   "musical-instruments"
+  ],
+  "gulf oil": [
+   "lubricants"
+  ],
+  "gum": [
+   "adhesives"
+  ],
+  "gur": [
+   "sugar-jaggery"
+  ],
+  "gutkha": [
+   "tobacco-products"
+  ],
+  "gym equipment": [
+   "sports-fitness"
+  ],
+  "gyproc": [
+   "gypsum-pop"
+  ],
+  "gypsum": [
+   "gypsum-pop"
+  ],
+  "gypsum board": [
+   "gypsum-pop"
+  ],
+  "gypsum plaster": [
+   "gypsum-pop"
+  ],
+  "gypsum, pop & false ceiling": [
+   "gypsum-pop"
+  ],
+  "h&m t-shirt": [
+   "t-shirts-knitwear"
+  ],
+  "hacksaw": [
+   "hand-tools"
+  ],
+  "hafele": [
+   "modular-kitchen"
+  ],
+  "haier fridge": [
+   "refrigerators"
+  ],
+  "hair clips": [
+   "imitation-jewellery"
+  ],
+  "hair colour": [
+   "shampoo-haircare"
+  ],
+  "hair dryer": [
+   "kitchen-electric-appliances"
+  ],
+  "hair dye": [
+   "shampoo-haircare"
+  ],
+  "hair gel": [
+   "shampoo-haircare"
+  ],
+  "hair oil": [
+   "shampoo-haircare"
+  ],
+  "hair straightener": [
+   "kitchen-electric-appliances"
+  ],
+  "haldi": [
+   "spices-masala"
+  ],
+  "haldiram": [
+   "snacks-namkeen"
+  ],
+  "haldiram ready to eat": [
+   "frozen-ready-meals"
+  ],
+  "haldirams": [
+   "snacks-namkeen"
+  ],
+  "hallmark gold": [
+   "gold-jewellery"
+  ],
+  "halonix": [
+   "lighting-led"
+  ],
+  "hamam": [
+   "soaps"
+  ],
+  "hamdard": [
+   "ayurvedic-herbal"
+  ],
+  "hammer": [
+   "hand-tools"
+  ],
+  "hand blender": [
+   "mixer-grinders"
+  ],
+  "hand tools": [
+   "hand-tools"
+  ],
+  "hand wash": [
+   "soaps"
+  ],
+  "handbag": [
+   "bags-luggage"
+  ],
+  "handloom": [
+   "sarees-fabrics"
+  ],
+  "handwash": [
+   "soaps"
+  ],
+  "happilo": [
+   "dry-fruits-nuts"
+  ],
+  "hard disk": [
+   "computer-peripherals"
+  ],
+  "harmonium": [
+   "musical-instruments"
+  ],
+  "harpic": [
+   "detergents-cleaners"
+  ],
+  "harrison lock": [
+   "locks-hardware"
+  ],
+  "harvest gold": [
+   "bread-bakery"
+  ],
+  "harvester": [
+   "tractors-farm-machinery"
+  ],
+  "hatchback": [
+   "cars"
+  ],
+  "havan samagri": [
+   "incense-pooja"
+  ],
+  "havells fan": [
+   "fans-coolers"
+  ],
+  "havells geyser": [
+   "water-heaters"
+  ],
+  "havells light": [
+   "lighting-led"
+  ],
+  "havells wire": [
+   "wires-cables"
+  ],
+  "havmor": [
+   "ice-cream"
+  ],
+  "hawai chappal": [
+   "slippers-sandals"
+  ],
+  "hawkins": [
+   "cookware-utensils"
+  ],
+  "haywards 5000": [
+   "beer"
+  ],
+  "hdf": [
+   "plywood-boards"
+  ],
+  "hdmi cable": [
+   "wires-cables"
+  ],
+  "hdpe pipe": [
+   "pvc-pipes"
+  ],
+  "head and shoulders": [
+   "shampoo-haircare"
+  ],
+  "headlight": [
+   "auto-parts"
+  ],
+  "headphones": [
+   "audio-headphones"
+  ],
+  "headphones, speakers & audio": [
+   "audio-headphones"
+  ],
+  "health drink": [
+   "milk-powder-malt-drinks"
+  ],
+  "health faucet": [
+   "taps-bath-fittings"
+  ],
+  "hearing aid": [
+   "medical-devices"
+  ],
+  "heineken": [
+   "beer"
+  ],
+  "hell energy": [
+   "energy-sports-drinks"
+  ],
+  "helmet": [
+   "helmets"
+  ],
+  "helmets": [
+   "helmets"
+  ],
+  "henko": [
+   "detergents-cleaners"
+  ],
+  "henna": [
+   "shampoo-haircare"
+  ],
+  "herbicide": [
+   "pesticides-repellents"
+  ],
+  "hercules": [
+   "bicycles"
+  ],
+  "heritage milk": [
+   "packaged-milk"
+  ],
+  "hero": [
+   "motorcycles"
+  ],
+  "hero cycles": [
+   "bicycles"
+  ],
+  "hero splendor": [
+   "motorcycles"
+  ],
+  "hero vida": [
+   "electric-two-wheelers"
+  ],
+  "hershey": [
+   "chocolate-confectionery"
+  ],
+  "hettich": [
+   "modular-kitchen"
+  ],
+  "hf deluxe": [
+   "motorcycles"
+  ],
+  "hide and seek": [
+   "biscuits-cookies"
+  ],
+  "hidesign": [
+   "bags-luggage"
+  ],
+  "highlighter": [
+   "pens-stationery"
+  ],
+  "hikvision": [
+   "cameras-cctv"
+  ],
+  "hil charminar": [
+   "fibre-cement-sheets"
+  ],
+  "hilsa": [
+   "fish-seafood"
+  ],
+  "himalaya": [
+   "ayurvedic-herbal"
+  ],
+  "himalaya face wash": [
+   "skin-care-cosmetics"
+  ],
+  "himalayan water": [
+   "packaged-water"
+  ],
+  "hindalco": [
+   "aluminium-products"
+  ],
+  "hindware": [
+   "tiles-sanitaryware"
+  ],
+  "hinges": [
+   "locks-hardware"
+  ],
+  "hit": [
+   "pesticides-repellents"
+  ],
+  "hitachi ac": [
+   "air-conditioners"
+  ],
+  "hob": [
+   "gas-stoves-chimneys"
+  ],
+  "hollow block": [
+   "bricks-blocks"
+  ],
+  "hollow section": [
+   "steel-pipes-tubes"
+  ],
+  "home inverter": [
+   "inverters-ups-stabilizers"
+  ],
+  "home theatre": [
+   "audio-headphones"
+  ],
+  "homeopathy": [
+   "ayurvedic-herbal"
+  ],
+  "honda activa": [
+   "scooters"
+  ],
+  "honda city": [
+   "cars"
+  ],
+  "honda generator": [
+   "electric-motors-generators"
+  ],
+  "honda shine": [
+   "motorcycles"
+  ],
+  "honey": [
+   "honey"
+  ],
+  "hoodie": [
+   "t-shirts-knitwear"
+  ],
+  "hookah": [
+   "tobacco-products"
+  ],
+  "horlicks": [
+   "milk-powder-malt-drinks"
+  ],
+  "horn": [
+   "auto-parts"
+  ],
+  "hose pipe": [
+   "pvc-pipes"
+  ],
+  "hot wheels": [
+   "toys"
+  ],
+  "house wire": [
+   "wires-cables"
+  ],
+  "hp gas": [
+   "lpg"
+  ],
+  "hp laptop": [
+   "laptops-computers"
+  ],
+  "hp printer": [
+   "computer-peripherals"
+  ],
+  "hpv vaccine": [
+   "vaccines-biologics"
+  ],
+  "huggies": [
+   "diapers-sanitary"
+  ],
+  "hunter 350": [
+   "motorcycles"
+  ],
+  "hush puppies": [
+   "leather-footwear"
+  ],
+  "hydrogenated oil": [
+   "vanaspati-margarine"
+  ],
+  "hyundai": [
+   "cars"
+  ],
+  "i beam": [
+   "steel-sheets-sections"
+  ],
+  "i20": [
+   "cars"
+  ],
+  "ice cream": [
+   "ice-cream"
+  ],
+  "ice cream & frozen desserts": [
+   "ice-cream"
+  ],
+  "icecream": [
+   "ice-cream"
+  ],
+  "idli rice": [
+   "rice"
+  ],
+  "ifb": [
+   "washing-machines"
+  ],
+  "iffco": [
+   "fertilizers"
+  ],
+  "ikea": [
+   "wooden-furniture"
+  ],
+  "imitation & fashion jewellery": [
+   "imitation-jewellery"
+  ],
+  "imitation jewellery": [
+   "imitation-jewellery"
+  ],
+  "immersion rod": [
+   "water-heaters"
+  ],
+  "impact driver": [
+   "power-tools"
+  ],
+  "imperial blue": [
+   "spirits-liquor"
+  ],
+  "incense": [
+   "incense-pooja"
+  ],
+  "incense sticks": [
+   "incense-pooja"
+  ],
+  "indane": [
+   "lpg"
+  ],
+  "india gate": [
+   "rice"
+  ],
+  "indian toilet": [
+   "tiles-sanitaryware"
+  ],
+  "indigo paints": [
+   "paints"
+  ],
+  "induction": [
+   "kitchen-electric-appliances"
+  ],
+  "induction cooktop": [
+   "kitchen-electric-appliances"
+  ],
+  "induction motor": [
+   "electric-motors-generators"
+  ],
+  "induction stove": [
+   "kitchen-electric-appliances"
+  ],
+  "indulekha": [
+   "shampoo-haircare"
+  ],
+  "infant formula": [
+   "milk-powder-malt-drinks"
+  ],
+  "ink": [
+   "computer-peripherals"
+  ],
+  "innerwear": [
+   "innerwear-socks"
+  ],
+  "innerwear & socks": [
+   "innerwear-socks"
+  ],
+  "innova": [
+   "cars"
+  ],
+  "insecticide": [
+   "pesticides-repellents"
+  ],
+  "instant coffee": [
+   "coffee"
+  ],
+  "instant geyser": [
+   "water-heaters"
+  ],
+  "instant noodles": [
+   "noodles-pasta"
+  ],
+  "instant noodles & pasta": [
+   "noodles-pasta"
+  ],
+  "insulin": [
+   "medicines"
+  ],
+  "insulin (biologic)": [
+   "vaccines-biologics"
+  ],
+  "int": [
+   "bricks-blocks"
+  ],
+  "intercom": [
+   "networking-settop"
+  ],
+  "inverter": [
+   "inverters-ups-stabilizers"
+  ],
+  "inverter ac": [
+   "air-conditioners"
+  ],
+  "inverter battery": [
+   "batteries"
+  ],
+  "inverters, ups & stabilizers": [
+   "inverters-ups-stabilizers"
+  ],
+  "iodised salt": [
+   "salt"
+  ],
+  "ioniq": [
+   "electric-cars"
+  ],
+  "ipad": [
+   "laptops-computers"
+  ],
+  "iphone": [
+   "smartphones"
+  ],
+  "iqoo": [
+   "smartphones"
+  ],
+  "iron": [
+   "kitchen-electric-appliances"
+  ],
+  "iron box": [
+   "kitchen-electric-appliances"
+  ],
+  "iron pipe": [
+   "steel-pipes-tubes"
+  ],
+  "iron rod": [
+   "steel-tmt-bars"
+  ],
+  "irons, kettles, microwaves & cooking appliances": [
+   "kitchen-electric-appliances"
+  ],
+  "isabgol": [
+   "ayurvedic-herbal"
+  ],
+  "isi helmet": [
+   "helmets"
+  ],
+  "italian marble": [
+   "stone-granite-marble"
+  ],
+  "itc kitchens of india": [
+   "frozen-ready-meals"
+  ],
+  "itel": [
+   "smartphones"
+  ],
+  "itra": [
+   "perfumes-deodorants"
+  ],
+  "jack sewing machine": [
+   "sewing-machines"
+  ],
+  "jacket": [
+   "shirts-trousers-jeans"
+  ],
+  "jaggery": [
+   "sugar-jaggery"
+  ],
+  "jam": [
+   "sauces-pickles-jams"
+  ],
+  "jan aushadhi": [
+   "medicines"
+  ],
+  "jaquar": [
+   "taps-bath-fittings"
+  ],
+  "jars glass": [
+   "glassware-crockery"
+  ],
+  "jbl": [
+   "audio-headphones"
+  ],
+  "jeans": [
+   "shirts-trousers-jeans"
+  ],
+  "jeera": [
+   "spices-masala"
+  ],
+  "jelly": [
+   "sand-aggregates"
+  ],
+  "jersey": [
+   "t-shirts-knitwear"
+  ],
+  "jewellery": [
+   "gold-jewellery"
+  ],
+  "jewelry": [
+   "gold-jewellery"
+  ],
+  "jhadu": [
+   "umbrellas-misc"
+  ],
+  "jhalar": [
+   "lighting-led"
+  ],
+  "jhumka": [
+   "gold-jewellery"
+  ],
+  "jigsaw": [
+   "power-tools"
+  ],
+  "jim jam": [
+   "biscuits-cookies"
+  ],
+  "jindal aluminium": [
+   "aluminium-products"
+  ],
+  "jindal pipes": [
+   "steel-pipes-tubes"
+  ],
+  "jio phone": [
+   "smartphones"
+  ],
+  "jiofiber router": [
+   "networking-settop"
+  ],
+  "jk cement": [
+   "cement"
+  ],
+  "jk copier": [
+   "notebooks-paper"
+  ],
+  "jk tyre": [
+   "tyres"
+  ],
+  "jk white": [
+   "cement"
+  ],
+  "jockey": [
+   "innerwear-socks"
+  ],
+  "jockey t-shirt": [
+   "t-shirts-knitwear"
+  ],
+  "joggers": [
+   "t-shirts-knitwear"
+  ],
+  "john deere": [
+   "tractors-farm-machinery"
+  ],
+  "john jacobs": [
+   "spectacles-optical"
+  ],
+  "johnnie walker": [
+   "spirits-liquor"
+  ],
+  "johnson tiles": [
+   "tiles-sanitaryware"
+  ],
+  "jordans": [
+   "sports-shoes"
+  ],
+  "joyalukkas": [
+   "gold-jewellery"
+  ],
+  "joystick": [
+   "gaming-consoles"
+  ],
+  "jsw colouron": [
+   "steel-sheets-sections"
+  ],
+  "jsw neosteel": [
+   "steel-tmt-bars"
+  ],
+  "juice": [
+   "fruit-juices"
+  ],
+  "juicer": [
+   "mixer-grinders"
+  ],
+  "juicer mixer grinder": [
+   "mixer-grinders"
+  ],
+  "jupiter": [
+   "scooters"
+  ],
+  "juttis": [
+   "leather-footwear"
+  ],
+  "kabuli chana": [
+   "pulses-dal"
+  ],
+  "kachi ghani": [
+   "edible-oils"
+  ],
+  "kadai": [
+   "cookware-utensils"
+  ],
+  "kadhai": [
+   "cookware-utensils"
+  ],
+  "kadi": [
+   "locks-hardware"
+  ],
+  "kajal": [
+   "skin-care-cosmetics"
+  ],
+  "kajaria": [
+   "tiles-sanitaryware"
+  ],
+  "kaju": [
+   "dry-fruits-nuts"
+  ],
+  "kala namak": [
+   "salt"
+  ],
+  "kali mirch": [
+   "spices-masala"
+  ],
+  "kalyan jewellers": [
+   "gold-jewellery"
+  ],
+  "kamdhenu": [
+   "steel-tmt-bars"
+  ],
+  "kangan": [
+   "gold-jewellery"
+  ],
+  "kanjeevaram": [
+   "sarees-fabrics"
+  ],
+  "kapda": [
+   "sarees-fabrics"
+  ],
+  "kapiva": [
+   "ayurvedic-herbal"
+  ],
+  "kapoor": [
+   "incense-pooja"
+  ],
+  "kashmiri carpet": [
+   "carpets-rugs"
+  ],
+  "keema": [
+   "mutton-meat"
+  ],
+  "kegg farms": [
+   "eggs"
+  ],
+  "kei": [
+   "wires-cables"
+  ],
+  "kela": [
+   "fresh-fruits"
+  ],
+  "kellogg's": [
+   "breakfast-cereals"
+  ],
+  "kelloggs": [
+   "breakfast-cereals"
+  ],
+  "kenstar cooler": [
+   "fans-coolers"
+  ],
+  "kent ro": [
+   "water-purifiers"
+  ],
+  "keo karpin": [
+   "shampoo-haircare"
+  ],
+  "kerb stone": [
+   "bricks-blocks"
+  ],
+  "kerosene": [
+   "petrol-diesel"
+  ],
+  "ketchup": [
+   "sauces-pickles-jams"
+  ],
+  "ketchup, sauces, pickles & jams": [
+   "sauces-pickles-jams"
+  ],
+  "keyboard": [
+   "computer-peripherals"
+  ],
+  "keyboard (musical)": [
+   "musical-instruments"
+  ],
+  "khad": [
+   "fertilizers"
+  ],
+  "khadi": [
+   "sarees-fabrics"
+  ],
+  "khaini": [
+   "tobacco-products"
+  ],
+  "khaitan fan": [
+   "fans-coolers"
+  ],
+  "khajur": [
+   "dry-fruits-nuts"
+  ],
+  "khandsari": [
+   "sugar-jaggery"
+  ],
+  "khari": [
+   "bread-bakery"
+  ],
+  "khoa": [
+   "butter-ghee-cheese"
+  ],
+  "kia seltos": [
+   "cars"
+  ],
+  "kids & baby clothing": [
+   "kids-babywear"
+  ],
+  "kids cycle": [
+   "bicycles"
+  ],
+  "kids wear": [
+   "kids-babywear"
+  ],
+  "kidswear": [
+   "kids-babywear"
+  ],
+  "kingfisher": [
+   "beer"
+  ],
+  "kinley": [
+   "packaged-water"
+  ],
+  "kinley soda": [
+   "soft-drinks"
+  ],
+  "kirloskar generator": [
+   "electric-motors-generators"
+  ],
+  "kirloskar pump": [
+   "pumps-motors"
+  ],
+  "kishmish": [
+   "dry-fruits-nuts"
+  ],
+  "kissan": [
+   "sauces-pickles-jams"
+  ],
+  "kit kat": [
+   "chocolate-confectionery"
+  ],
+  "kitab": [
+   "books"
+  ],
+  "kitchen cabinet": [
+   "modular-kitchen"
+  ],
+  "kitchen cabinets": [
+   "modular-kitchen"
+  ],
+  "kitchen chimney": [
+   "gas-stoves-chimneys"
+  ],
+  "kitchen trolley": [
+   "modular-kitchen"
+  ],
+  "kitkat": [
+   "chocolate-confectionery"
+  ],
+  "kiwi": [
+   "fresh-fruits"
+  ],
+  "kleenex": [
+   "diapers-sanitary"
+  ],
+  "knife": [
+   "cookware-utensils"
+  ],
+  "knitting wool": [
+   "yarn-thread"
+  ],
+  "knock out": [
+   "beer"
+  ],
+  "knorr soupy noodles": [
+   "noodles-pasta"
+  ],
+  "kohinoor rice": [
+   "rice"
+  ],
+  "kohler": [
+   "taps-bath-fittings"
+  ],
+  "kolam rice": [
+   "rice"
+  ],
+  "kolhapuri chappal": [
+   "leather-footwear"
+  ],
+  "kookaburra": [
+   "sports-fitness"
+  ],
+  "kota stone": [
+   "stone-granite-marble"
+  ],
+  "krackjack": [
+   "biscuits-cookies"
+  ],
+  "kraft paper": [
+   "paper-packaging"
+  ],
+  "ktm": [
+   "motorcycles"
+  ],
+  "kubota": [
+   "tractors-farm-machinery"
+  ],
+  "kulfi": [
+   "ice-cream"
+  ],
+  "kundan": [
+   "imitation-jewellery"
+  ],
+  "kurkure": [
+   "snacks-namkeen"
+  ],
+  "kurlon": [
+   "mattresses"
+  ],
+  "kurta": [
+   "womens-ethnic-wear"
+  ],
+  "kurtas, dresses & women's wear": [
+   "womens-ethnic-wear"
+  ],
+  "kurti": [
+   "womens-ethnic-wear"
+  ],
+  "kwality walls": [
+   "ice-cream"
+  ],
+  "l shaped sofa": [
+   "sofas-upholstered"
+  ],
+  "la opala": [
+   "glassware-crockery"
+  ],
+  "lactogen": [
+   "milk-powder-malt-drinks"
+  ],
+  "lakdi": [
+   "timber"
+  ],
+  "lakme": [
+   "skin-care-cosmetics"
+  ],
+  "lamb": [
+   "mutton-meat"
+  ],
+  "laminate": [
+   "plywood-boards"
+  ],
+  "laminated glass": [
+   "glass-sheets"
+  ],
+  "landline": [
+   "networking-settop"
+  ],
+  "laptop": [
+   "laptops-computers"
+  ],
+  "laptop bag": [
+   "bags-luggage"
+  ],
+  "laptops, computers & tablets": [
+   "laptops-computers"
+  ],
+  "lassi": [
+   "curd-yogurt"
+  ],
+  "lava": [
+   "smartphones"
+  ],
+  "lavie": [
+   "bags-luggage"
+  ],
+  "lay's": [
+   "snacks-namkeen"
+  ],
+  "lays": [
+   "snacks-namkeen"
+  ],
+  "leather shoes": [
+   "leather-footwear"
+  ],
+  "leather shoes & sandals": [
+   "leather-footwear"
+  ],
+  "led bulb": [
+   "lighting-led"
+  ],
+  "led bulbs, tubelights & lighting": [
+   "lighting-led"
+  ],
+  "led light": [
+   "lighting-led"
+  ],
+  "led tube": [
+   "lighting-led"
+  ],
+  "led tv": [
+   "televisions"
+  ],
+  "leggings": [
+   "womens-ethnic-wear"
+  ],
+  "lego": [
+   "toys"
+  ],
+  "legrand": [
+   "switches-mcb"
+  ],
+  "lehenga": [
+   "womens-ethnic-wear"
+  ],
+  "lenovo": [
+   "laptops-computers"
+  ],
+  "lenskart": [
+   "spectacles-optical"
+  ],
+  "lentils": [
+   "pulses-dal"
+  ],
+  "levi's": [
+   "shirts-trousers-jeans"
+  ],
+  "levis": [
+   "shirts-trousers-jeans"
+  ],
+  "levista": [
+   "coffee"
+  ],
+  "lg ac": [
+   "air-conditioners"
+  ],
+  "lg fridge": [
+   "refrigerators"
+  ],
+  "lg tv": [
+   "televisions"
+  ],
+  "lg washing machine": [
+   "washing-machines"
+  ],
+  "licious": [
+   "chicken-meat"
+  ],
+  "lifebuoy": [
+   "soaps"
+  ],
+  "lighter": [
+   "umbrellas-misc"
+  ],
+  "limca": [
+   "soft-drinks"
+  ],
+  "lime": [
+   "gypsum-pop"
+  ],
+  "lindt": [
+   "chocolate-confectionery"
+  ],
+  "link locks": [
+   "locks-hardware"
+  ],
+  "lipstick": [
+   "skin-care-cosmetics"
+  ],
+  "lipton": [
+   "tea"
+  ],
+  "liquid detergent": [
+   "detergents-cleaners"
+  ],
+  "liquor": [
+   "spirits-liquor"
+  ],
+  "liril": [
+   "soaps"
+  ],
+  "listerine": [
+   "oral-care"
+  ],
+  "lithium battery": [
+   "batteries"
+  ],
+  "livguard": [
+   "inverters-ups-stabilizers"
+  ],
+  "livpure": [
+   "water-purifiers"
+  ],
+  "lizol": [
+   "detergents-cleaners"
+  ],
+  "lloyd": [
+   "air-conditioners"
+  ],
+  "loader rickshaw": [
+   "three-wheelers-erickshaw"
+  ],
+  "loafers": [
+   "leather-footwear"
+  ],
+  "lobia": [
+   "pulses-dal"
+  ],
+  "lock": [
+   "locks-hardware"
+  ],
+  "lock and lock": [
+   "plastic-houseware"
+  ],
+  "locker": [
+   "metal-furniture"
+  ],
+  "locks, hinges & door hardware": [
+   "locks-hardware"
+  ],
+  "loft tank": [
+   "water-tanks"
+  ],
+  "log": [
+   "timber"
+  ],
+  "logitech": [
+   "computer-peripherals"
+  ],
+  "lollipop": [
+   "chocolate-confectionery"
+  ],
+  "loom solar": [
+   "solar-panels"
+  ],
+  "loose / farm milk": [
+   "raw-milk"
+  ],
+  "loose milk": [
+   "raw-milk"
+  ],
+  "lorry": [
+   "trucks-buses"
+  ],
+  "louis philippe": [
+   "shirts-trousers-jeans"
+  ],
+  "lpg": [
+   "lpg"
+  ],
+  "lpg cooking gas": [
+   "lpg"
+  ],
+  "lubi": [
+   "pumps-motors"
+  ],
+  "lubricant": [
+   "lubricants"
+  ],
+  "ludo": [
+   "toys"
+  ],
+  "luggage": [
+   "bags-luggage"
+  ],
+  "luminous battery": [
+   "batteries"
+  ],
+  "luminous inverter": [
+   "inverters-ups-stabilizers"
+  ],
+  "lunch box": [
+   "plastic-houseware"
+  ],
+  "lunch box (steel)": [
+   "cookware-utensils"
+  ],
+  "lux": [
+   "soaps"
+  ],
+  "lux cozi": [
+   "innerwear-socks"
+  ],
+  "m sand": [
+   "sand-aggregates"
+  ],
+  "m-sand": [
+   "sand-aggregates"
+  ],
+  "m-seal": [
+   "adhesives"
+  ],
+  "m20 concrete": [
+   "ready-mix-concrete"
+  ],
+  "m25": [
+   "ready-mix-concrete"
+  ],
+  "maaza": [
+   "fruit-juices"
+  ],
+  "macaroni": [
+   "noodles-pasta"
+  ],
+  "macbook": [
+   "laptops-computers"
+  ],
+  "machli": [
+   "fish-seafood"
+  ],
+  "madhur sugar": [
+   "sugar-jaggery"
+  ],
+  "magazine": [
+   "books"
+  ],
+  "maggi": [
+   "noodles-pasta"
+  ],
+  "maggi sauce": [
+   "sauces-pickles-jams"
+  ],
+  "magic moments": [
+   "spirits-liquor"
+  ],
+  "magnum": [
+   "ice-cream"
+  ],
+  "mahindra": [
+   "cars"
+  ],
+  "mahindra tractor": [
+   "tractors-farm-machinery"
+  ],
+  "mahindra treo": [
+   "three-wheelers-erickshaw"
+  ],
+  "maida": [
+   "atta-flour"
+  ],
+  "main door": [
+   "doors-windows-wood"
+  ],
+  "makeup": [
+   "skin-care-cosmetics"
+  ],
+  "makhana": [
+   "snacks-namkeen"
+  ],
+  "makita": [
+   "power-tools"
+  ],
+  "makrana marble": [
+   "stone-granite-marble"
+  ],
+  "malabar gold": [
+   "gold-jewellery"
+  ],
+  "malt drink": [
+   "milk-powder-malt-drinks"
+  ],
+  "mamaearth": [
+   "skin-care-cosmetics"
+  ],
+  "mamypoko": [
+   "diapers-sanitary"
+  ],
+  "mangaldeep": [
+   "incense-pooja"
+  ],
+  "mangalsutra": [
+   "gold-jewellery"
+  ],
+  "mango": [
+   "fresh-fruits"
+  ],
+  "mango drink": [
+   "fruit-juices"
+  ],
+  "mango wood": [
+   "timber"
+  ],
+  "marble": [
+   "stone-granite-marble"
+  ],
+  "margarine": [
+   "vanaspati-margarine"
+  ],
+  "margo": [
+   "soaps"
+  ],
+  "marie": [
+   "biscuits-cookies"
+  ],
+  "marine plywood": [
+   "plywood-boards"
+  ],
+  "marker": [
+   "pens-stationery"
+  ],
+  "marlboro": [
+   "tobacco-products"
+  ],
+  "mars": [
+   "chocolate-confectionery"
+  ],
+  "marshall": [
+   "audio-headphones"
+  ],
+  "maruti": [
+   "cars"
+  ],
+  "maruti suzuki": [
+   "cars"
+  ],
+  "masala": [
+   "spices-masala"
+  ],
+  "masala chai": [
+   "tea"
+  ],
+  "masoor dal": [
+   "pulses-dal"
+  ],
+  "mathri": [
+   "snacks-namkeen"
+  ],
+  "mattress": [
+   "mattresses"
+  ],
+  "mattresses & pillows": [
+   "mattresses"
+  ],
+  "mawa": [
+   "butter-ghee-cheese"
+  ],
+  "maxima watch": [
+   "watches-clocks"
+  ],
+  "maybelline": [
+   "skin-care-cosmetics"
+  ],
+  "mayonnaise": [
+   "sauces-pickles-jams"
+  ],
+  "mcb": [
+   "switches-mcb"
+  ],
+  "mccain": [
+   "frozen-ready-meals"
+  ],
+  "mcdowell's": [
+   "spirits-liquor"
+  ],
+  "mcdowells": [
+   "spirits-liquor"
+  ],
+  "mdf": [
+   "plywood-boards"
+  ],
+  "mdh": [
+   "spices-masala"
+  ],
+  "measuring tape": [
+   "hand-tools"
+  ],
+  "meat": [
+   "mutton-meat"
+  ],
+  "medical devices & diagnostics": [
+   "medical-devices"
+  ],
+  "medicine": [
+   "medicines"
+  ],
+  "medicines": [
+   "medicines"
+  ],
+  "medicines & pharmaceuticals": [
+   "medicines"
+  ],
+  "medimix": [
+   "soaps"
+  ],
+  "mehendi": [
+   "shampoo-haircare"
+  ],
+  "memory card": [
+   "computer-peripherals"
+  ],
+  "menstrual cup": [
+   "diapers-sanitary"
+  ],
+  "mercedes": [
+   "cars"
+  ],
+  "merino laminate": [
+   "plywood-boards"
+  ],
+  "mesh wifi": [
+   "networking-settop"
+  ],
+  "meswak": [
+   "oral-care"
+  ],
+  "metal bed": [
+   "metal-furniture"
+  ],
+  "metformin": [
+   "medicines"
+  ],
+  "metro shoes": [
+   "leather-footwear"
+  ],
+  "mg windsor": [
+   "electric-cars"
+  ],
+  "mg zs ev": [
+   "electric-cars"
+  ],
+  "mi band": [
+   "smartwatches-wearables"
+  ],
+  "mi robot vacuum": [
+   "vacuum-cleaners"
+  ],
+  "mi tv": [
+   "televisions"
+  ],
+  "mic": [
+   "audio-headphones"
+  ],
+  "michelin": [
+   "tyres"
+  ],
+  "microphone": [
+   "audio-headphones"
+  ],
+  "microtek": [
+   "inverters-ups-stabilizers"
+  ],
+  "microwave": [
+   "kitchen-electric-appliances"
+  ],
+  "microwave oven": [
+   "kitchen-electric-appliances"
+  ],
+  "milk": [
+   "packaged-milk"
+  ],
+  "milk packet": [
+   "packaged-milk"
+  ],
+  "milk powder": [
+   "milk-powder-malt-drinks"
+  ],
+  "milk powder, baby food & malt drinks": [
+   "milk-powder-malt-drinks"
+  ],
+  "milkmaid": [
+   "milk-powder-malt-drinks"
+  ],
+  "milkman": [
+   "raw-milk"
+  ],
+  "milkybar": [
+   "chocolate-confectionery"
+  ],
+  "milma": [
+   "packaged-milk"
+  ],
+  "milton": [
+   "plastic-houseware"
+  ],
+  "milton casserole": [
+   "cookware-utensils"
+  ],
+  "minda": [
+   "auto-parts"
+  ],
+  "mineral water": [
+   "packaged-water"
+  ],
+  "mini fridge": [
+   "refrigerators"
+  ],
+  "mini truck": [
+   "trucks-buses"
+  ],
+  "minimalist": [
+   "skin-care-cosmetics"
+  ],
+  "mints": [
+   "chocolate-confectionery"
+  ],
+  "minute maid": [
+   "fruit-juices"
+  ],
+  "mirchi": [
+   "spices-masala"
+  ],
+  "mirinda": [
+   "soft-drinks"
+  ],
+  "mirror": [
+   "glass-sheets"
+  ],
+  "mirrorless camera": [
+   "cameras-cctv"
+  ],
+  "mishri": [
+   "sugar-jaggery"
+  ],
+  "mishti doi": [
+   "curd-yogurt"
+  ],
+  "mithai packaged": [
+   "chocolate-confectionery"
+  ],
+  "mixer": [
+   "mixer-grinders"
+  ],
+  "mixer grinder": [
+   "mixer-grinders"
+  ],
+  "mixer grinders & food processors": [
+   "mixer-grinders"
+  ],
+  "mixer tap": [
+   "taps-bath-fittings"
+  ],
+  "mixie": [
+   "mixer-grinders"
+  ],
+  "mixture": [
+   "snacks-namkeen"
+  ],
+  "mobil": [
+   "lubricants"
+  ],
+  "mobile": [
+   "smartphones"
+  ],
+  "mobile charger": [
+   "inverters-ups-stabilizers"
+  ],
+  "mobile phone": [
+   "smartphones"
+  ],
+  "mochi": [
+   "leather-footwear"
+  ],
+  "model 3": [
+   "electric-cars"
+  ],
+  "model y": [
+   "electric-cars"
+  ],
+  "modem": [
+   "networking-settop"
+  ],
+  "modern bread": [
+   "bread-bakery"
+  ],
+  "modular kitchen": [
+   "modular-kitchen"
+  ],
+  "modular kitchens & cabinets": [
+   "modular-kitchen"
+  ],
+  "modular switch": [
+   "switches-mcb"
+  ],
+  "moisturiser": [
+   "skin-care-cosmetics"
+  ],
+  "moisturizer": [
+   "skin-care-cosmetics"
+  ],
+  "mojari": [
+   "leather-footwear"
+  ],
+  "monaco": [
+   "biscuits-cookies"
+  ],
+  "monitor": [
+   "computer-peripherals"
+  ],
+  "monoblock pump": [
+   "pumps-motors"
+  ],
+  "monster": [
+   "energy-sports-drinks"
+  ],
+  "moong dal": [
+   "pulses-dal"
+  ],
+  "moongphali tel": [
+   "edible-oils"
+  ],
+  "mop": [
+   "fertilizers",
+   "umbrellas-misc"
+  ],
+  "moped": [
+   "scooters"
+  ],
+  "mortein": [
+   "pesticides-repellents"
+  ],
+  "mosquito coil": [
+   "pesticides-repellents"
+  ],
+  "mosquito repellent": [
+   "pesticides-repellents"
+  ],
+  "mother dairy": [
+   "packaged-milk"
+  ],
+  "mother's recipe": [
+   "sauces-pickles-jams"
+  ],
+  "motor pump": [
+   "pumps-motors"
+  ],
+  "motorbike": [
+   "motorcycles"
+  ],
+  "motorcycle": [
+   "motorcycles"
+  ],
+  "motorcycles": [
+   "motorcycles"
+  ],
+  "motorola": [
+   "smartphones"
+  ],
+  "motul": [
+   "lubricants"
+  ],
+  "moulded furniture": [
+   "plastic-furniture"
+  ],
+  "mountain bike": [
+   "bicycles"
+  ],
+  "mountain dew": [
+   "soft-drinks"
+  ],
+  "mouse": [
+   "computer-peripherals"
+  ],
+  "mouthwash": [
+   "oral-care"
+  ],
+  "mozzarella": [
+   "butter-ghee-cheese"
+  ],
+  "mrf": [
+   "tyres"
+  ],
+  "ms angle": [
+   "steel-sheets-sections"
+  ],
+  "ms pipe": [
+   "steel-pipes-tubes"
+  ],
+  "ms plate": [
+   "steel-sheets-sections"
+  ],
+  "msi": [
+   "laptops-computers"
+  ],
+  "mtb": [
+   "bicycles"
+  ],
+  "mtr": [
+   "frozen-ready-meals"
+  ],
+  "muesli": [
+   "breakfast-cereals"
+  ],
+  "muffin": [
+   "bread-bakery"
+  ],
+  "mug": [
+   "plastic-houseware"
+  ],
+  "multigrain atta": [
+   "atta-flour"
+  ],
+  "multivitamin": [
+   "medicines"
+  ],
+  "munch": [
+   "chocolate-confectionery"
+  ],
+  "murga": [
+   "chicken-meat"
+  ],
+  "murrum": [
+   "sand-aggregates"
+  ],
+  "musical instruments": [
+   "musical-instruments"
+  ],
+  "mustard oil": [
+   "edible-oils"
+  ],
+  "mutton": [
+   "mutton-meat"
+  ],
+  "mutton, buffalo meat & pork": [
+   "mutton-meat"
+  ],
+  "mysore sandal": [
+   "soaps"
+  ],
+  "n95": [
+   "medical-devices"
+  ],
+  "nachos": [
+   "snacks-namkeen"
+  ],
+  "nail polish": [
+   "skin-care-cosmetics"
+  ],
+  "nal": [
+   "taps-bath-fittings"
+  ],
+  "namak": [
+   "salt"
+  ],
+  "namkeen": [
+   "snacks-namkeen"
+  ],
+  "nan pro": [
+   "milk-powder-malt-drinks"
+  ],
+  "nandini": [
+   "packaged-milk"
+  ],
+  "nano urea": [
+   "fertilizers"
+  ],
+  "napkins": [
+   "diapers-sanitary"
+  ],
+  "natraj": [
+   "pens-stationery"
+  ],
+  "naturals ice cream": [
+   "ice-cream"
+  ],
+  "navneet": [
+   "notebooks-paper"
+  ],
+  "navratna oil": [
+   "shampoo-haircare"
+  ],
+  "navy cut": [
+   "tobacco-products"
+  ],
+  "ncert": [
+   "books"
+  ],
+  "nebulizer": [
+   "medical-devices"
+  ],
+  "neckband": [
+   "audio-headphones"
+  ],
+  "necklace": [
+   "gold-jewellery"
+  ],
+  "nerolac": [
+   "paints"
+  ],
+  "nescafe": [
+   "coffee"
+  ],
+  "new balance": [
+   "sports-shoes"
+  ],
+  "new holland": [
+   "tractors-farm-machinery"
+  ],
+  "newspaper": [
+   "books"
+  ],
+  "nightie": [
+   "womens-ethnic-wear"
+  ],
+  "nightwear": [
+   "womens-ethnic-wear"
+  ],
+  "nike": [
+   "sports-shoes"
+  ],
+  "nikon": [
+   "cameras-cctv"
+  ],
+  "nilkamal": [
+   "plastic-furniture"
+  ],
+  "nilon's": [
+   "sauces-pickles-jams"
+  ],
+  "nintendo switch": [
+   "gaming-consoles"
+  ],
+  "nippo": [
+   "batteries"
+  ],
+  "nirma": [
+   "detergents-cleaners"
+  ],
+  "nirma soap": [
+   "soaps"
+  ],
+  "nitco": [
+   "tiles-sanitaryware"
+  ],
+  "nivea": [
+   "skin-care-cosmetics"
+  ],
+  "nivea deo": [
+   "perfumes-deodorants"
+  ],
+  "nivia": [
+   "sports-fitness"
+  ],
+  "noise buds": [
+   "audio-headphones"
+  ],
+  "noise smartwatch": [
+   "smartwatches-wearables"
+  ],
+  "nokia": [
+   "smartphones"
+  ],
+  "non stick": [
+   "cookware-utensils"
+  ],
+  "non-stick pan": [
+   "cookware-utensils"
+  ],
+  "noodles": [
+   "noodles-pasta"
+  ],
+  "nose pin": [
+   "gold-jewellery"
+  ],
+  "notebook": [
+   "notebooks-paper"
+  ],
+  "notebook (printed)": [
+   "books"
+  ],
+  "notebook computer": [
+   "laptops-computers"
+  ],
+  "notebooks, copier paper & paper goods": [
+   "notebooks-paper"
+  ],
+  "nothing phone": [
+   "smartphones"
+  ],
+  "novel": [
+   "books"
+  ],
+  "npk": [
+   "fertilizers"
+  ],
+  "ntorq": [
+   "scooters"
+  ],
+  "nuggets veg": [
+   "frozen-ready-meals"
+  ],
+  "nykaa": [
+   "skin-care-cosmetics"
+  ],
+  "oats": [
+   "breakfast-cereals"
+  ],
+  "odomos": [
+   "pesticides-repellents"
+  ],
+  "odonil": [
+   "perfumes-deodorants"
+  ],
+  "office chair": [
+   "metal-furniture"
+  ],
+  "office table": [
+   "metal-furniture"
+  ],
+  "officer's choice": [
+   "spirits-liquor"
+  ],
+  "oil": [
+   "edible-oils"
+  ],
+  "ointment": [
+   "medicines"
+  ],
+  "okaya battery": [
+   "batteries"
+  ],
+  "okinawa": [
+   "electric-two-wheelers"
+  ],
+  "okra": [
+   "fresh-vegetables"
+  ],
+  "ola electric": [
+   "electric-two-wheelers"
+  ],
+  "ola s1": [
+   "electric-two-wheelers"
+  ],
+  "old monk": [
+   "spirits-liquor"
+  ],
+  "oled tv": [
+   "televisions"
+  ],
+  "olive oil": [
+   "edible-oils"
+  ],
+  "omron": [
+   "medical-devices"
+  ],
+  "oneplus": [
+   "smartphones"
+  ],
+  "onesie": [
+   "kids-babywear"
+  ],
+  "onida": [
+   "televisions"
+  ],
+  "onion": [
+   "fresh-vegetables"
+  ],
+  "opalware": [
+   "glassware-crockery"
+  ],
+  "opc": [
+   "cement"
+  ],
+  "opc 53": [
+   "cement"
+  ],
+  "openwell pump": [
+   "pumps-motors"
+  ],
+  "oppo": [
+   "smartphones"
+  ],
+  "oral b": [
+   "oral-care"
+  ],
+  "orange": [
+   "fresh-fruits"
+  ],
+  "oreo": [
+   "biscuits-cookies"
+  ],
+  "organic honey": [
+   "honey"
+  ],
+  "organic manure": [
+   "fertilizers"
+  ],
+  "orient fan": [
+   "fans-coolers"
+  ],
+  "orientbell": [
+   "tiles-sanitaryware"
+  ],
+  "orthopedic mattress": [
+   "mattresses"
+  ],
+  "oswal wool": [
+   "yarn-thread"
+  ],
+  "otg": [
+   "kitchen-electric-appliances"
+  ],
+  "oven": [
+   "kitchen-electric-appliances"
+  ],
+  "overhead tank": [
+   "water-tanks"
+  ],
+  "oxford shoes": [
+   "leather-footwear"
+  ],
+  "oxidised jewellery": [
+   "imitation-jewellery"
+  ],
+  "oximeter": [
+   "medical-devices"
+  ],
+  "packaged drinking water": [
+   "packaged-water"
+  ],
+  "packaged milk": [
+   "packaged-milk"
+  ],
+  "packaging box": [
+   "paper-packaging"
+  ],
+  "packaging film": [
+   "plastic-packaging"
+  ],
+  "padlock": [
+   "locks-hardware"
+  ],
+  "paint": [
+   "paints"
+  ],
+  "paints": [
+   "paints"
+  ],
+  "paints & coatings": [
+   "paints"
+  ],
+  "palak": [
+   "fresh-vegetables"
+  ],
+  "palang": [
+   "wooden-furniture"
+  ],
+  "palazzo": [
+   "womens-ethnic-wear"
+  ],
+  "palm oil": [
+   "edible-oils"
+  ],
+  "pampers": [
+   "diapers-sanitary"
+  ],
+  "pan 40": [
+   "medicines"
+  ],
+  "panasonic ac": [
+   "air-conditioners"
+  ],
+  "panasonic switch": [
+   "switches-mcb"
+  ],
+  "paneer": [
+   "butter-ghee-cheese"
+  ],
+  "panel light": [
+   "lighting-led"
+  ],
+  "pani ki tanki": [
+   "water-tanks"
+  ],
+  "pankha": [
+   "fans-coolers"
+  ],
+  "pantene": [
+   "shampoo-haircare"
+  ],
+  "panties": [
+   "innerwear-socks"
+  ],
+  "pants": [
+   "shirts-trousers-jeans"
+  ],
+  "papaya": [
+   "fresh-fruits"
+  ],
+  "paper bag": [
+   "paper-packaging"
+  ],
+  "paper boat": [
+   "fruit-juices"
+  ],
+  "paper towel": [
+   "diapers-sanitary"
+  ],
+  "paracetamol": [
+   "medicines"
+  ],
+  "parachute": [
+   "edible-oils"
+  ],
+  "paragon": [
+   "slippers-sandals"
+  ],
+  "parboiled rice": [
+   "rice"
+  ],
+  "park avenue": [
+   "perfumes-deodorants"
+  ],
+  "parker": [
+   "pens-stationery"
+  ],
+  "parle g": [
+   "biscuits-cookies"
+  ],
+  "parle-g": [
+   "biscuits-cookies"
+  ],
+  "parryware": [
+   "tiles-sanitaryware"
+  ],
+  "particle board": [
+   "plywood-boards"
+  ],
+  "pashu aahar": [
+   "pet-food"
+  ],
+  "pasta": [
+   "noodles-pasta"
+  ],
+  "pastry": [
+   "bread-bakery"
+  ],
+  "patanjali": [
+   "ayurvedic-herbal"
+  ],
+  "patanjali ghee": [
+   "butter-ghee-cheese"
+  ],
+  "patanjali honey": [
+   "honey"
+  ],
+  "pateela": [
+   "cookware-utensils"
+  ],
+  "pav": [
+   "bread-bakery"
+  ],
+  "paver block": [
+   "bricks-blocks"
+  ],
+  "payal": [
+   "silver-jewellery"
+  ],
+  "pc": [
+   "laptops-computers"
+  ],
+  "peanuts": [
+   "snacks-namkeen"
+  ],
+  "pears": [
+   "soaps"
+  ],
+  "pedestal fan": [
+   "fans-coolers"
+  ],
+  "pediasure": [
+   "milk-powder-malt-drinks"
+  ],
+  "pedigree": [
+   "pet-food"
+  ],
+  "pen": [
+   "pens-stationery"
+  ],
+  "pen drive": [
+   "computer-peripherals"
+  ],
+  "pencil": [
+   "pens-stationery"
+  ],
+  "pendrive": [
+   "computer-peripherals"
+  ],
+  "pens, pencils & stationery": [
+   "pens-stationery"
+  ],
+  "pepe jeans": [
+   "shirts-trousers-jeans"
+  ],
+  "pepper": [
+   "spices-masala"
+  ],
+  "pepperfry": [
+   "wooden-furniture"
+  ],
+  "pepsi": [
+   "soft-drinks"
+  ],
+  "pepsodent": [
+   "oral-care"
+  ],
+  "perfume": [
+   "perfumes-deodorants"
+  ],
+  "perfumes & deodorants": [
+   "perfumes-deodorants"
+  ],
+  "perk": [
+   "chocolate-confectionery"
+  ],
+  "pesticide": [
+   "pesticides-repellents"
+  ],
+  "pesticides & mosquito repellents": [
+   "pesticides-repellents"
+  ],
+  "pet bottle": [
+   "plastic-packaging"
+  ],
+  "pet food": [
+   "pet-food"
+  ],
+  "pet food & animal feed": [
+   "pet-food"
+  ],
+  "peter england": [
+   "shirts-trousers-jeans"
+  ],
+  "petrol": [
+   "petrol-diesel"
+  ],
+  "petrol, diesel & cng": [
+   "petrol-diesel"
+  ],
+  "phal": [
+   "fresh-fruits"
+  ],
+  "phawda": [
+   "hand-tools"
+  ],
+  "phenyl": [
+   "detergents-cleaners"
+  ],
+  "philips bulb": [
+   "lighting-led"
+  ],
+  "philips mixer": [
+   "mixer-grinders"
+  ],
+  "phone": [
+   "smartphones"
+  ],
+  "piaggio ape": [
+   "three-wheelers-erickshaw"
+  ],
+  "piano": [
+   "musical-instruments"
+  ],
+  "pickle": [
+   "sauces-pickles-jams"
+  ],
+  "pickup": [
+   "trucks-buses"
+  ],
+  "pidilite": [
+   "adhesives"
+  ],
+  "pigeon": [
+   "gas-stoves-chimneys"
+  ],
+  "pigeon cooker": [
+   "cookware-utensils"
+  ],
+  "pillow": [
+   "mattresses"
+  ],
+  "pillow cover": [
+   "home-textiles"
+  ],
+  "pillsbury atta": [
+   "atta-flour"
+  ],
+  "pine wood": [
+   "timber"
+  ],
+  "pineapple": [
+   "fresh-fruits"
+  ],
+  "pista": [
+   "dry-fruits-nuts"
+  ],
+  "pistachio": [
+   "dry-fruits-nuts"
+  ],
+  "pital": [
+   "copper-brass-products"
+  ],
+  "pixel": [
+   "smartphones"
+  ],
+  "pizza box": [
+   "paper-packaging"
+  ],
+  "plaster of paris": [
+   "gypsum-pop"
+  ],
+  "plastic bag": [
+   "plastic-packaging"
+  ],
+  "plastic bags, bottles & packaging": [
+   "plastic-packaging"
+  ],
+  "plastic basket": [
+   "plastic-houseware"
+  ],
+  "plastic chair": [
+   "plastic-furniture"
+  ],
+  "plastic chairs & furniture": [
+   "plastic-furniture"
+  ],
+  "plastic container": [
+   "plastic-houseware"
+  ],
+  "plastic cupboard": [
+   "plastic-furniture"
+  ],
+  "plastic jar": [
+   "plastic-houseware"
+  ],
+  "plastic packaging": [
+   "plastic-packaging"
+  ],
+  "plastic pipe": [
+   "pvc-pipes"
+  ],
+  "plastic stool": [
+   "plastic-furniture"
+  ],
+  "plastic table": [
+   "plastic-furniture"
+  ],
+  "plastic tank": [
+   "water-tanks"
+  ],
+  "plastic tub": [
+   "plastic-houseware"
+  ],
+  "plastic water bottle": [
+   "plastic-houseware"
+  ],
+  "plastic water tanks": [
+   "water-tanks"
+  ],
+  "plates": [
+   "glassware-crockery"
+  ],
+  "platina": [
+   "motorcycles"
+  ],
+  "playing cards": [
+   "toys"
+  ],
+  "playstation": [
+   "gaming-consoles"
+  ],
+  "pleasure": [
+   "scooters"
+  ],
+  "plier": [
+   "hand-tools"
+  ],
+  "pliers": [
+   "hand-tools"
+  ],
+  "plug": [
+   "switches-mcb"
+  ],
+  "plumbing fittings": [
+   "taps-bath-fittings"
+  ],
+  "ply": [
+   "plywood-boards"
+  ],
+  "plywood": [
+   "plywood-boards"
+  ],
+  "plywood, mdf & laminates": [
+   "plywood-boards"
+  ],
+  "pm surya ghar": [
+   "solar-panels"
+  ],
+  "png": [
+   "lpg"
+  ],
+  "poco": [
+   "smartphones"
+  ],
+  "poha (packaged)": [
+   "breakfast-cereals"
+  ],
+  "polar fan": [
+   "fans-coolers"
+  ],
+  "polisher": [
+   "power-tools"
+  ],
+  "polo": [
+   "chocolate-confectionery",
+   "t-shirts-knitwear"
+  ],
+  "polo shirt": [
+   "t-shirts-knitwear"
+  ],
+  "polycab": [
+   "wires-cables"
+  ],
+  "polyester fabric": [
+   "sarees-fabrics"
+  ],
+  "polyester yarn": [
+   "yarn-thread"
+  ],
+  "polythene": [
+   "plastic-packaging"
+  ],
+  "pomegranate": [
+   "fresh-fruits"
+  ],
+  "pomfret": [
+   "fish-seafood"
+  ],
+  "ponds": [
+   "skin-care-cosmetics"
+  ],
+  "ponni rice": [
+   "rice"
+  ],
+  "pooja samagri": [
+   "incense-pooja"
+  ],
+  "pop": [
+   "gypsum-pop"
+  ],
+  "popcorn": [
+   "snacks-namkeen"
+  ],
+  "pork": [
+   "mutton-meat"
+  ],
+  "port wine": [
+   "wine"
+  ],
+  "portable ac": [
+   "air-conditioners"
+  ],
+  "portable generator": [
+   "electric-motors-generators"
+  ],
+  "potash": [
+   "fertilizers"
+  ],
+  "potato": [
+   "fresh-vegetables"
+  ],
+  "pouch milk": [
+   "packaged-milk"
+  ],
+  "poultry feed": [
+   "pet-food"
+  ],
+  "powder": [
+   "skin-care-cosmetics"
+  ],
+  "power bank": [
+   "inverters-ups-stabilizers"
+  ],
+  "power petrol": [
+   "petrol-diesel"
+  ],
+  "power tiller": [
+   "tractors-farm-machinery"
+  ],
+  "power tools": [
+   "power-tools"
+  ],
+  "power tools & compressors": [
+   "power-tools"
+  ],
+  "ppc": [
+   "cement"
+  ],
+  "prawns": [
+   "fish-seafood"
+  ],
+  "preethi": [
+   "mixer-grinders"
+  ],
+  "premium petrol": [
+   "petrol-diesel"
+  ],
+  "press": [
+   "kitchen-electric-appliances"
+  ],
+  "pressure cooker": [
+   "cookware-utensils"
+  ],
+  "pressure cookers, cookware & utensils": [
+   "cookware-utensils"
+  ],
+  "pressure pump": [
+   "pumps-motors"
+  ],
+  "prestige cooker": [
+   "cookware-utensils"
+  ],
+  "prestige gas stove": [
+   "gas-stoves-chimneys"
+  ],
+  "prestige mixer": [
+   "mixer-grinders"
+  ],
+  "pril": [
+   "detergents-cleaners"
+  ],
+  "prime hydration": [
+   "energy-sports-drinks"
+  ],
+  "primer": [
+   "paints"
+  ],
+  "prince pipes": [
+   "pvc-pipes"
+  ],
+  "pringles": [
+   "snacks-namkeen"
+  ],
+  "printer": [
+   "computer-peripherals"
+  ],
+  "printers, monitors & peripherals": [
+   "computer-peripherals"
+  ],
+  "printing paper": [
+   "notebooks-paper"
+  ],
+  "projector": [
+   "computer-peripherals"
+  ],
+  "protein powder": [
+   "milk-powder-malt-drinks"
+  ],
+  "ps4": [
+   "gaming-consoles"
+  ],
+  "ps5": [
+   "gaming-consoles"
+  ],
+  "psc cement": [
+   "cement"
+  ],
+  "pullover": [
+   "t-shirts-knitwear"
+  ],
+  "pulsar": [
+   "motorcycles"
+  ],
+  "pulse candy": [
+   "chocolate-confectionery"
+  ],
+  "pulse oximeter": [
+   "medical-devices"
+  ],
+  "pulses": [
+   "pulses-dal"
+  ],
+  "pulses & dal": [
+   "pulses-dal"
+  ],
+  "puma": [
+   "sports-shoes"
+  ],
+  "pump": [
+   "pumps-motors"
+  ],
+  "punch": [
+   "cars"
+  ],
+  "punch ev": [
+   "electric-cars"
+  ],
+  "pureit": [
+   "water-purifiers"
+  ],
+  "purse": [
+   "bags-luggage"
+  ],
+  "putty": [
+   "paints"
+  ],
+  "puzzle": [
+   "toys"
+  ],
+  "pv module": [
+   "solar-panels"
+  ],
+  "pvc pipe": [
+   "pvc-pipes"
+  ],
+  "pvc, cpvc & hdpe pipes": [
+   "pvc-pipes"
+  ],
+  "pyaz": [
+   "fresh-vegetables"
+  ],
+  "qled": [
+   "televisions"
+  ],
+  "quaker oats": [
+   "breakfast-cereals"
+  ],
+  "quartz countertop": [
+   "stone-granite-marble"
+  ],
+  "quilt": [
+   "home-textiles"
+  ],
+  "rabies vaccine": [
+   "vaccines-biologics"
+  ],
+  "racold": [
+   "water-heaters"
+  ],
+  "radio": [
+   "audio-headphones"
+  ],
+  "ragi flour": [
+   "atta-flour"
+  ],
+  "rail neer": [
+   "packaged-water"
+  ],
+  "raincoat (umbrella shop)": [
+   "umbrellas-misc"
+  ],
+  "raisins": [
+   "dry-fruits-nuts"
+  ],
+  "raita": [
+   "curd-yogurt"
+  ],
+  "rajma": [
+   "pulses-dal"
+  ],
+  "ramco cement": [
+   "cement"
+  ],
+  "rasna": [
+   "fruit-juices"
+  ],
+  "rasoi gas": [
+   "lpg"
+  ],
+  "rat poison": [
+   "pesticides-repellents"
+  ],
+  "rava": [
+   "atta-flour"
+  ],
+  "ray-ban": [
+   "spectacles-optical"
+  ],
+  "rayban": [
+   "spectacles-optical"
+  ],
+  "raymond": [
+   "shirts-trousers-jeans"
+  ],
+  "razai": [
+   "home-textiles"
+  ],
+  "rc car": [
+   "toys"
+  ],
+  "rccb": [
+   "switches-mcb"
+  ],
+  "reading glasses": [
+   "spectacles-optical"
+  ],
+  "ready meals": [
+   "frozen-ready-meals"
+  ],
+  "ready mix concrete": [
+   "ready-mix-concrete"
+  ],
+  "ready to eat": [
+   "frozen-ready-meals"
+  ],
+  "ready-mix concrete": [
+   "ready-mix-concrete"
+  ],
+  "real juice": [
+   "fruit-juices"
+  ],
+  "realme": [
+   "smartphones"
+  ],
+  "rebar": [
+   "steel-tmt-bars"
+  ],
+  "recliner": [
+   "sofas-upholstered"
+  ],
+  "rectangular pipe": [
+   "steel-pipes-tubes"
+  ],
+  "red brick": [
+   "bricks-blocks"
+  ],
+  "red bull": [
+   "energy-sports-drinks"
+  ],
+  "red chief": [
+   "leather-footwear"
+  ],
+  "red label": [
+   "tea"
+  ],
+  "red tape": [
+   "leather-footwear"
+  ],
+  "red wine": [
+   "wine"
+  ],
+  "redmi": [
+   "smartphones"
+  ],
+  "reebok": [
+   "sports-shoes"
+  ],
+  "refined oil": [
+   "edible-oils"
+  ],
+  "refrigerator": [
+   "refrigerators"
+  ],
+  "refrigerators": [
+   "refrigerators"
+  ],
+  "register": [
+   "notebooks-paper"
+  ],
+  "relaxo": [
+   "slippers-sandals"
+  ],
+  "remote control car": [
+   "toys"
+  ],
+  "reti": [
+   "sand-aggregates"
+  ],
+  "revolt": [
+   "electric-two-wheelers"
+  ],
+  "revolving chair": [
+   "metal-furniture"
+  ],
+  "rexona": [
+   "soaps"
+  ],
+  "reynolds": [
+   "pens-stationery"
+  ],
+  "rice": [
+   "rice"
+  ],
+  "rice bran oil": [
+   "edible-oils"
+  ],
+  "rice cooker": [
+   "kitchen-electric-appliances"
+  ],
+  "rin": [
+   "detergents-cleaners"
+  ],
+  "ring": [
+   "gold-jewellery"
+  ],
+  "river sand": [
+   "sand-aggregates"
+  ],
+  "rmc": [
+   "ready-mix-concrete"
+  ],
+  "ro": [
+   "water-purifiers"
+  ],
+  "ro purifier": [
+   "water-purifiers"
+  ],
+  "ro service": [
+   "water-purifiers"
+  ],
+  "road bike": [
+   "bicycles"
+  ],
+  "robot vacuum": [
+   "vacuum-cleaners"
+  ],
+  "rock salt": [
+   "salt"
+  ],
+  "rohu": [
+   "fish-seafood"
+  ],
+  "rolex": [
+   "watches-clocks"
+  ],
+  "romper": [
+   "kids-babywear"
+  ],
+  "roofing (cement)": [
+   "fibre-cement-sheets"
+  ],
+  "roofing sheet": [
+   "steel-sheets-sections"
+  ],
+  "rooftop solar": [
+   "solar-panels"
+  ],
+  "room freshener": [
+   "perfumes-deodorants"
+  ],
+  "room heater": [
+   "kitchen-electric-appliances"
+  ],
+  "rotavator": [
+   "tractors-farm-machinery"
+  ],
+  "router": [
+   "networking-settop"
+  ],
+  "routers, set-top boxes & telecom gear": [
+   "networking-settop"
+  ],
+  "royal canin": [
+   "pet-food"
+  ],
+  "royal enfield": [
+   "motorcycles"
+  ],
+  "royal stag": [
+   "spirits-liquor"
+  ],
+  "royale": [
+   "paints"
+  ],
+  "rr kabel": [
+   "wires-cables"
+  ],
+  "rubber wood": [
+   "timber"
+  ],
+  "ruchi gold vanaspati": [
+   "vanaspati-margarine"
+  ],
+  "rug": [
+   "carpets-rugs"
+  ],
+  "rum": [
+   "spirits-liquor"
+  ],
+  "runner": [
+   "carpets-rugs"
+  ],
+  "running shoes": [
+   "sports-shoes"
+  ],
+  "rupa": [
+   "innerwear-socks"
+  ],
+  "rusk": [
+   "bread-bakery"
+  ],
+  "sabji": [
+   "fresh-vegetables"
+  ],
+  "sabzi": [
+   "fresh-vegetables"
+  ],
+  "safari": [
+   "bags-luggage"
+  ],
+  "saffola": [
+   "edible-oils"
+  ],
+  "saffola honey": [
+   "honey"
+  ],
+  "saffola oats": [
+   "breakfast-cereals"
+  ],
+  "sagwan": [
+   "timber"
+  ],
+  "sail tmt": [
+   "steel-tmt-bars"
+  ],
+  "saint gobain": [
+   "glass-sheets"
+  ],
+  "sal wood": [
+   "timber"
+  ],
+  "salami": [
+   "chicken-meat"
+  ],
+  "salt": [
+   "salt"
+  ],
+  "salwar": [
+   "womens-ethnic-wear"
+  ],
+  "salwar suit": [
+   "womens-ethnic-wear"
+  ],
+  "sambhar masala": [
+   "spices-masala"
+  ],
+  "samsung ac": [
+   "air-conditioners"
+  ],
+  "samsung fridge": [
+   "refrigerators"
+  ],
+  "samsung galaxy": [
+   "smartphones"
+  ],
+  "samsung tv": [
+   "televisions"
+  ],
+  "samsung washing machine": [
+   "washing-machines"
+  ],
+  "sand": [
+   "sand-aggregates"
+  ],
+  "sand, gravel & aggregates": [
+   "sand-aggregates"
+  ],
+  "sandals": [
+   "slippers-sandals"
+  ],
+  "sandisk": [
+   "computer-peripherals"
+  ],
+  "sandstone": [
+   "stone-granite-marble"
+  ],
+  "sandwich maker": [
+   "kitchen-electric-appliances"
+  ],
+  "sanitary napkin": [
+   "diapers-sanitary"
+  ],
+  "sanitary pads": [
+   "diapers-sanitary"
+  ],
+  "santoor": [
+   "soaps"
+  ],
+  "santra": [
+   "fresh-fruits"
+  ],
+  "saree": [
+   "sarees-fabrics"
+  ],
+  "sarees & fabrics": [
+   "sarees-fabrics"
+  ],
+  "sari": [
+   "sarees-fabrics"
+  ],
+  "saria": [
+   "steel-tmt-bars"
+  ],
+  "saridon": [
+   "medicines"
+  ],
+  "sariya": [
+   "steel-tmt-bars"
+  ],
+  "sarson ka tel": [
+   "edible-oils"
+  ],
+  "sauce": [
+   "sauces-pickles-jams"
+  ],
+  "sausages": [
+   "chicken-meat"
+  ],
+  "sawn wood": [
+   "timber"
+  ],
+  "scanner": [
+   "computer-peripherals"
+  ],
+  "schneider": [
+   "switches-mcb"
+  ],
+  "school bag": [
+   "bags-luggage"
+  ],
+  "school shoes": [
+   "sports-shoes"
+  ],
+  "school uniform": [
+   "kids-babywear"
+  ],
+  "scooter": [
+   "scooters"
+  ],
+  "scooters": [
+   "scooters"
+  ],
+  "scooty": [
+   "scooters"
+  ],
+  "scorpio": [
+   "cars"
+  ],
+  "screwdriver": [
+   "hand-tools"
+  ],
+  "sd card": [
+   "computer-peripherals"
+  ],
+  "seafood": [
+   "fish-seafood"
+  ],
+  "seat cover": [
+   "auto-parts"
+  ],
+  "seb": [
+   "fresh-fruits"
+  ],
+  "security camera": [
+   "cameras-cctv"
+  ],
+  "sedan": [
+   "cars"
+  ],
+  "seed drill": [
+   "tractors-farm-machinery"
+  ],
+  "self priming pump": [
+   "pumps-motors"
+  ],
+  "semi automatic washing machine": [
+   "washing-machines"
+  ],
+  "semolina": [
+   "atta-flour"
+  ],
+  "sendha namak": [
+   "salt"
+  ],
+  "sensodyne": [
+   "oral-care"
+  ],
+  "servo": [
+   "lubricants"
+  ],
+  "set top box": [
+   "networking-settop"
+  ],
+  "set wet": [
+   "perfumes-deodorants"
+  ],
+  "set-top box": [
+   "networking-settop"
+  ],
+  "sevai": [
+   "noodles-pasta"
+  ],
+  "sewage pump": [
+   "pumps-motors"
+  ],
+  "sewing machine": [
+   "sewing-machines"
+  ],
+  "sewing machines": [
+   "sewing-machines"
+  ],
+  "sewing thread": [
+   "yarn-thread"
+  ],
+  "sf sonic": [
+   "batteries"
+  ],
+  "sg bat": [
+   "sports-fitness"
+  ],
+  "shahabad stone": [
+   "stone-granite-marble"
+  ],
+  "shahad": [
+   "honey"
+  ],
+  "shakkar": [
+   "sugar-jaggery"
+  ],
+  "shampoo": [
+   "shampoo-haircare"
+  ],
+  "shampoo, hair oil & hair care": [
+   "shampoo-haircare"
+  ],
+  "sharab": [
+   "spirits-liquor"
+  ],
+  "sharpener": [
+   "pens-stationery"
+  ],
+  "sheesham furniture": [
+   "wooden-furniture"
+  ],
+  "sheesham wood": [
+   "timber"
+  ],
+  "shell helix": [
+   "lubricants"
+  ],
+  "sherwani": [
+   "womens-ethnic-wear"
+  ],
+  "shipping box": [
+   "paper-packaging"
+  ],
+  "shirt": [
+   "shirts-trousers-jeans"
+  ],
+  "shirting": [
+   "sarees-fabrics"
+  ],
+  "shirts, trousers & jeans": [
+   "shirts-trousers-jeans"
+  ],
+  "shock absorber": [
+   "auto-parts"
+  ],
+  "shoe rack": [
+   "wooden-furniture"
+  ],
+  "shoes": [
+   "leather-footwear"
+  ],
+  "shorts": [
+   "shirts-trousers-jeans"
+  ],
+  "shovel": [
+   "hand-tools"
+  ],
+  "shower": [
+   "taps-bath-fittings"
+  ],
+  "shree cement": [
+   "cement"
+  ],
+  "shrimp": [
+   "fish-seafood"
+  ],
+  "shuttlecock": [
+   "sports-fitness"
+  ],
+  "shyam steel": [
+   "steel-tmt-bars"
+  ],
+  "sickle": [
+   "hand-tools"
+  ],
+  "signoraware": [
+   "plastic-houseware"
+  ],
+  "silai machine": [
+   "sewing-machines"
+  ],
+  "silencer": [
+   "auto-parts"
+  ],
+  "silicone sealant": [
+   "adhesives"
+  ],
+  "silk": [
+   "chocolate-confectionery"
+  ],
+  "silk saree": [
+   "sarees-fabrics"
+  ],
+  "silver": [
+   "silver-jewellery"
+  ],
+  "silver coin": [
+   "silver-jewellery"
+  ],
+  "silver jewellery": [
+   "silver-jewellery"
+  ],
+  "silver jewellery & articles": [
+   "silver-jewellery"
+  ],
+  "silver ring": [
+   "silver-jewellery"
+  ],
+  "silver utensils": [
+   "silver-jewellery"
+  ],
+  "singer": [
+   "sewing-machines"
+  ],
+  "single door fridge": [
+   "refrigerators"
+  ],
+  "sink": [
+   "tiles-sanitaryware"
+  ],
+  "sintex": [
+   "water-tanks"
+  ],
+  "sintex tank": [
+   "water-tanks"
+  ],
+  "siporex": [
+   "bricks-blocks"
+  ],
+  "sitar": [
+   "musical-instruments"
+  ],
+  "skechers": [
+   "sports-shoes"
+  ],
+  "skin care & cosmetics": [
+   "skin-care-cosmetics"
+  ],
+  "skipping rope": [
+   "sports-fitness"
+  ],
+  "skirt": [
+   "womens-ethnic-wear"
+  ],
+  "skybags": [
+   "bags-luggage"
+  ],
+  "sleek kitchen": [
+   "modular-kitchen"
+  ],
+  "sleepwell": [
+   "mattresses"
+  ],
+  "sleepy owl": [
+   "coffee"
+  ],
+  "sleepyhead": [
+   "mattresses"
+  ],
+  "slice": [
+   "fruit-juices"
+  ],
+  "slides": [
+   "slippers-sandals"
+  ],
+  "slippers": [
+   "slippers-sandals"
+  ],
+  "slippers, flip-flops & chappals": [
+   "slippers-sandals"
+  ],
+  "slotted angle rack": [
+   "metal-furniture"
+  ],
+  "smart tv": [
+   "televisions"
+  ],
+  "smart watch": [
+   "smartwatches-wearables"
+  ],
+  "smartphone": [
+   "smartphones"
+  ],
+  "smartphones & mobile phones": [
+   "smartphones"
+  ],
+  "smartwatch": [
+   "smartwatches-wearables"
+  ],
+  "smartwatches & fitness bands": [
+   "smartwatches-wearables"
+  ],
+  "smirnoff": [
+   "spirits-liquor"
+  ],
+  "smk helmet": [
+   "helmets"
+  ],
+  "smps": [
+   "inverters-ups-stabilizers"
+  ],
+  "sneakers": [
+   "sports-shoes"
+  ],
+  "snickers": [
+   "chocolate-confectionery"
+  ],
+  "soap": [
+   "soaps"
+  ],
+  "society tea": [
+   "tea"
+  ],
+  "socket": [
+   "switches-mcb"
+  ],
+  "socks": [
+   "innerwear-socks"
+  ],
+  "soda": [
+   "soft-drinks"
+  ],
+  "sofa": [
+   "sofas-upholstered"
+  ],
+  "sofa cover": [
+   "home-textiles"
+  ],
+  "sofa cum bed": [
+   "sofas-upholstered"
+  ],
+  "sofa set": [
+   "sofas-upholstered"
+  ],
+  "sofas & upholstered furniture": [
+   "sofas-upholstered"
+  ],
+  "soft drink": [
+   "soft-drinks"
+  ],
+  "soft drinks": [
+   "soft-drinks"
+  ],
+  "soft toy": [
+   "toys"
+  ],
+  "sofy": [
+   "diapers-sanitary"
+  ],
+  "solar cell": [
+   "solar-panels"
+  ],
+  "solar inverter": [
+   "solar-panels"
+  ],
+  "solar light": [
+   "lighting-led"
+  ],
+  "solar module": [
+   "solar-panels"
+  ],
+  "solar panel": [
+   "solar-panels"
+  ],
+  "solar panels": [
+   "solar-panels"
+  ],
+  "solar panels & solar equipment": [
+   "solar-panels"
+  ],
+  "solar plate": [
+   "solar-panels"
+  ],
+  "solar pump": [
+   "pumps-motors"
+  ],
+  "solar system": [
+   "solar-panels"
+  ],
+  "solar water heater": [
+   "water-heaters"
+  ],
+  "solid block": [
+   "bricks-blocks"
+  ],
+  "somany": [
+   "tiles-sanitaryware"
+  ],
+  "sona": [
+   "gold-jewellery"
+  ],
+  "sona masoori": [
+   "rice"
+  ],
+  "sonalika": [
+   "tractors-farm-machinery"
+  ],
+  "sonata": [
+   "watches-clocks"
+  ],
+  "sonet": [
+   "cars"
+  ],
+  "sony bravia": [
+   "televisions"
+  ],
+  "sony camera": [
+   "cameras-cctv"
+  ],
+  "sony headphones": [
+   "audio-headphones"
+  ],
+  "sooji": [
+   "atta-flour"
+  ],
+  "soundbar": [
+   "audio-headphones"
+  ],
+  "soy sauce": [
+   "sauces-pickles-jams"
+  ],
+  "soyabean oil": [
+   "edible-oils"
+  ],
+  "soybean oil": [
+   "edible-oils"
+  ],
+  "spaces": [
+   "home-textiles"
+  ],
+  "spade": [
+   "hand-tools"
+  ],
+  "spaghetti": [
+   "noodles-pasta"
+  ],
+  "spanner": [
+   "hand-tools"
+  ],
+  "spare parts": [
+   "auto-parts"
+  ],
+  "spark plug": [
+   "auto-parts"
+  ],
+  "sparkling wine": [
+   "wine"
+  ],
+  "sparx": [
+   "slippers-sandals"
+  ],
+  "sparx shoes": [
+   "sports-shoes"
+  ],
+  "spatula": [
+   "cookware-utensils"
+  ],
+  "speaker": [
+   "audio-headphones"
+  ],
+  "specs": [
+   "spectacles-optical"
+  ],
+  "spectacle lens": [
+   "spectacles-optical"
+  ],
+  "spectacles": [
+   "spectacles-optical"
+  ],
+  "spectacles, sunglasses & lenses": [
+   "spectacles-optical"
+  ],
+  "speed petrol": [
+   "petrol-diesel"
+  ],
+  "spices": [
+   "spices-masala"
+  ],
+  "spices & masala powders": [
+   "spices-masala"
+  ],
+  "spike buster": [
+   "switches-mcb"
+  ],
+  "spinach": [
+   "fresh-vegetables"
+  ],
+  "splendor": [
+   "motorcycles"
+  ],
+  "split ac": [
+   "air-conditioners"
+  ],
+  "spoons": [
+   "cookware-utensils"
+  ],
+  "sports & fitness equipment": [
+   "sports-fitness"
+  ],
+  "sports drink": [
+   "energy-sports-drinks"
+  ],
+  "sports shoes": [
+   "sports-shoes"
+  ],
+  "sports shoes & sneakers": [
+   "sports-shoes"
+  ],
+  "sprayer": [
+   "tractors-farm-machinery"
+  ],
+  "springfit": [
+   "mattresses"
+  ],
+  "sprinkler pipe": [
+   "pvc-pipes"
+  ],
+  "sprite": [
+   "soft-drinks"
+  ],
+  "spykar": [
+   "shirts-trousers-jeans"
+  ],
+  "square pipe": [
+   "steel-pipes-tubes"
+  ],
+  "sri sri tattva": [
+   "ayurvedic-herbal"
+  ],
+  "ss bat": [
+   "sports-fitness"
+  ],
+  "ss pipe": [
+   "steel-pipes-tubes"
+  ],
+  "ssd": [
+   "computer-peripherals"
+  ],
+  "ssp": [
+   "fertilizers"
+  ],
+  "stabilizer": [
+   "inverters-ups-stabilizers"
+  ],
+  "stainless steel sheet": [
+   "steel-sheets-sections"
+  ],
+  "stanley drill": [
+   "power-tools"
+  ],
+  "stanley tools": [
+   "hand-tools"
+  ],
+  "stapler": [
+   "pens-stationery"
+  ],
+  "stayfree": [
+   "diapers-sanitary"
+  ],
+  "steam iron": [
+   "kitchen-electric-appliances"
+  ],
+  "steel & gi pipes": [
+   "steel-pipes-tubes"
+  ],
+  "steel almirah": [
+   "metal-furniture"
+  ],
+  "steel almirahs & office furniture": [
+   "metal-furniture"
+  ],
+  "steel cupboard": [
+   "metal-furniture"
+  ],
+  "steel furniture": [
+   "metal-furniture"
+  ],
+  "steel pipe": [
+   "steel-pipes-tubes"
+  ],
+  "steel plates": [
+   "cookware-utensils"
+  ],
+  "steel rack": [
+   "metal-furniture"
+  ],
+  "steel rod": [
+   "steel-tmt-bars"
+  ],
+  "steel sheet": [
+   "steel-sheets-sections"
+  ],
+  "steel sheets, roofing & sections": [
+   "steel-sheets-sections"
+  ],
+  "steel tube": [
+   "steel-pipes-tubes"
+  ],
+  "steel utensils": [
+   "cookware-utensils"
+  ],
+  "steelbird": [
+   "helmets"
+  ],
+  "stethoscope": [
+   "medical-devices"
+  ],
+  "sticky notes": [
+   "notebooks-paper"
+  ],
+  "sting": [
+   "energy-sports-drinks"
+  ],
+  "stockings": [
+   "innerwear-socks"
+  ],
+  "stone dust": [
+   "sand-aggregates"
+  ],
+  "stone slab": [
+   "stone-granite-marble"
+  ],
+  "storage container": [
+   "plastic-houseware"
+  ],
+  "storage geyser": [
+   "water-heaters"
+  ],
+  "storage tank": [
+   "water-tanks"
+  ],
+  "street light": [
+   "lighting-led"
+  ],
+  "stretch film": [
+   "plastic-packaging"
+  ],
+  "studds": [
+   "helmets"
+  ],
+  "study table": [
+   "wooden-furniture"
+  ],
+  "su-kam": [
+   "inverters-ups-stabilizers"
+  ],
+  "submersible pump": [
+   "pumps-motors"
+  ],
+  "sugar": [
+   "sugar-jaggery"
+  ],
+  "sugar & jaggery": [
+   "sugar-jaggery"
+  ],
+  "sugar cosmetics": [
+   "skin-care-cosmetics"
+  ],
+  "sugar cubes": [
+   "sugar-jaggery"
+  ],
+  "suit": [
+   "shirts-trousers-jeans"
+  ],
+  "suitcase": [
+   "bags-luggage"
+  ],
+  "suiting": [
+   "sarees-fabrics"
+  ],
+  "sujata": [
+   "mixer-grinders"
+  ],
+  "sula": [
+   "wine"
+  ],
+  "sundrop": [
+   "edible-oils"
+  ],
+  "sunfeast": [
+   "biscuits-cookies"
+  ],
+  "sunflame": [
+   "gas-stoves-chimneys"
+  ],
+  "sunflower oil": [
+   "edible-oils"
+  ],
+  "sunglasses": [
+   "spectacles-optical"
+  ],
+  "sunmica": [
+   "plywood-boards"
+  ],
+  "sunscreen": [
+   "skin-care-cosmetics"
+  ],
+  "sunsilk": [
+   "shampoo-haircare"
+  ],
+  "supreme chair": [
+   "plastic-furniture"
+  ],
+  "supreme pipes": [
+   "pvc-pipes"
+  ],
+  "supreme tank": [
+   "water-tanks"
+  ],
+  "surf excel": [
+   "detergents-cleaners"
+  ],
+  "surmai": [
+   "fish-seafood"
+  ],
+  "suv": [
+   "cars"
+  ],
+  "suzuki access": [
+   "scooters"
+  ],
+  "swaraj": [
+   "tractors-farm-machinery"
+  ],
+  "sweater": [
+   "t-shirts-knitwear"
+  ],
+  "sweatshirt": [
+   "t-shirts-knitwear"
+  ],
+  "swift": [
+   "cars"
+  ],
+  "switch": [
+   "switches-mcb"
+  ],
+  "switchboard": [
+   "switches-mcb"
+  ],
+  "switches": [
+   "switches-mcb"
+  ],
+  "switches, sockets & mcbs": [
+   "switches-mcb"
+  ],
+  "swr pipe": [
+   "pvc-pipes"
+  ],
+  "symphony cooler": [
+   "fans-coolers"
+  ],
+  "syringe": [
+   "medical-devices"
+  ],
+  "syrup": [
+   "medicines"
+  ],
+  "syska": [
+   "lighting-led"
+  ],
+  "t shirt": [
+   "t-shirts-knitwear"
+  ],
+  "t-shirt": [
+   "t-shirts-knitwear"
+  ],
+  "t-shirts, sweatshirts & knitwear": [
+   "t-shirts-knitwear"
+  ],
+  "tabla": [
+   "musical-instruments"
+  ],
+  "table": [
+   "wooden-furniture"
+  ],
+  "table clock": [
+   "watches-clocks"
+  ],
+  "table cloth": [
+   "home-textiles"
+  ],
+  "table fan": [
+   "fans-coolers"
+  ],
+  "tablet": [
+   "laptops-computers",
+   "medicines"
+  ],
+  "tablets": [
+   "medicines"
+  ],
+  "taj mahal tea": [
+   "tea"
+  ],
+  "takht": [
+   "wooden-furniture"
+  ],
+  "talcum powder": [
+   "skin-care-cosmetics"
+  ],
+  "tamatar": [
+   "fresh-vegetables"
+  ],
+  "tamba": [
+   "copper-brass-products"
+  ],
+  "tampons": [
+   "diapers-sanitary"
+  ],
+  "tandur stone": [
+   "stone-granite-marble"
+  ],
+  "tanishq": [
+   "gold-jewellery"
+  ],
+  "tanki valve": [
+   "taps-bath-fittings"
+  ],
+  "tap": [
+   "taps-bath-fittings"
+  ],
+  "taparia": [
+   "hand-tools"
+  ],
+  "taps": [
+   "taps-bath-fittings"
+  ],
+  "taps, valves & bath fittings": [
+   "taps-bath-fittings"
+  ],
+  "taro pump": [
+   "pumps-motors"
+  ],
+  "tata ace": [
+   "trucks-buses"
+  ],
+  "tata coffee": [
+   "coffee"
+  ],
+  "tata nexon": [
+   "cars"
+  ],
+  "tata nexon ev": [
+   "electric-cars"
+  ],
+  "tata play": [
+   "networking-settop"
+  ],
+  "tata power solar": [
+   "solar-panels"
+  ],
+  "tata salt": [
+   "salt"
+  ],
+  "tata sampann": [
+   "pulses-dal"
+  ],
+  "tata shaktee": [
+   "steel-sheets-sections"
+  ],
+  "tata structura": [
+   "steel-pipes-tubes"
+  ],
+  "tata tea": [
+   "tea"
+  ],
+  "tata tea gold": [
+   "tea"
+  ],
+  "tata tiscon": [
+   "steel-tmt-bars"
+  ],
+  "tata truck": [
+   "trucks-buses"
+  ],
+  "tawa": [
+   "cookware-utensils"
+  ],
+  "tcl": [
+   "televisions"
+  ],
+  "tea": [
+   "tea"
+  ],
+  "tea bags": [
+   "tea"
+  ],
+  "tea set": [
+   "glassware-crockery"
+  ],
+  "teak door": [
+   "doors-windows-wood"
+  ],
+  "teak furniture": [
+   "wooden-furniture"
+  ],
+  "teak wood": [
+   "timber"
+  ],
+  "teddy bear": [
+   "toys"
+  ],
+  "tee": [
+   "t-shirts-knitwear"
+  ],
+  "television": [
+   "televisions"
+  ],
+  "televisions": [
+   "televisions"
+  ],
+  "tempo": [
+   "trucks-buses"
+  ],
+  "tennis racket": [
+   "sports-fitness"
+  ],
+  "termite treatment": [
+   "pesticides-repellents"
+  ],
+  "tesla": [
+   "electric-cars"
+  ],
+  "test strips": [
+   "medical-devices"
+  ],
+  "tetley": [
+   "tea"
+  ],
+  "tetra pack milk": [
+   "packaged-milk"
+  ],
+  "texmo": [
+   "pumps-motors"
+  ],
+  "textbook": [
+   "books"
+  ],
+  "thali": [
+   "cookware-utensils"
+  ],
+  "thar": [
+   "cars"
+  ],
+  "the derma co": [
+   "skin-care-cosmetics"
+  ],
+  "thermal wear": [
+   "innerwear-socks"
+  ],
+  "thermometer": [
+   "medical-devices"
+  ],
+  "thermos": [
+   "umbrellas-misc"
+  ],
+  "thinkpad": [
+   "laptops-computers"
+  ],
+  "thread": [
+   "yarn-thread"
+  ],
+  "three wheeler": [
+   "three-wheelers-erickshaw"
+  ],
+  "thresher": [
+   "tractors-farm-machinery"
+  ],
+  "thums up": [
+   "soft-drinks"
+  ],
+  "tiago ev": [
+   "electric-cars"
+  ],
+  "tide": [
+   "detergents-cleaners"
+  ],
+  "tiffin": [
+   "cookware-utensils"
+  ],
+  "tiffin box": [
+   "plastic-houseware"
+  ],
+  "tiger biscuit": [
+   "biscuits-cookies"
+  ],
+  "til oil": [
+   "edible-oils"
+  ],
+  "tile adhesive": [
+   "adhesives"
+  ],
+  "tiles": [
+   "tiles-sanitaryware"
+  ],
+  "tiles & sanitaryware": [
+   "tiles-sanitaryware"
+  ],
+  "timber": [
+   "timber"
+  ],
+  "timber & sawn wood": [
+   "timber"
+  ],
+  "timex": [
+   "watches-clocks"
+  ],
+  "tin shed": [
+   "steel-sheets-sections"
+  ],
+  "tin sheet": [
+   "steel-sheets-sections"
+  ],
+  "tipper": [
+   "trucks-buses"
+  ],
+  "tire": [
+   "tyres"
+  ],
+  "tires": [
+   "tyres"
+  ],
+  "tissue paper": [
+   "diapers-sanitary"
+  ],
+  "titan": [
+   "watches-clocks"
+  ],
+  "titan eye plus": [
+   "spectacles-optical"
+  ],
+  "tmt": [
+   "steel-tmt-bars"
+  ],
+  "tmt bar": [
+   "steel-tmt-bars"
+  ],
+  "tmt bars": [
+   "steel-tmt-bars"
+  ],
+  "tmt bars & steel rods": [
+   "steel-tmt-bars"
+  ],
+  "toast": [
+   "bread-bakery"
+  ],
+  "toaster": [
+   "kitchen-electric-appliances"
+  ],
+  "tobacco": [
+   "tobacco-products"
+  ],
+  "toblerone": [
+   "chocolate-confectionery"
+  ],
+  "toe ring": [
+   "silver-jewellery"
+  ],
+  "toffee": [
+   "chocolate-confectionery"
+  ],
+  "toilet": [
+   "tiles-sanitaryware"
+  ],
+  "toilet cleaner": [
+   "detergents-cleaners"
+  ],
+  "toilet paper": [
+   "diapers-sanitary"
+  ],
+  "tomato": [
+   "fresh-vegetables"
+  ],
+  "tomato ketchup": [
+   "sauces-pickles-jams"
+  ],
+  "toned milk": [
+   "packaged-milk"
+  ],
+  "toner": [
+   "computer-peripherals"
+  ],
+  "tool kit": [
+   "hand-tools"
+  ],
+  "toor dal": [
+   "pulses-dal"
+  ],
+  "tooth powder": [
+   "oral-care"
+  ],
+  "toothbrush": [
+   "oral-care"
+  ],
+  "toothpaste": [
+   "oral-care"
+  ],
+  "toothpaste & oral care": [
+   "oral-care"
+  ],
+  "top": [
+   "womens-ethnic-wear"
+  ],
+  "top load": [
+   "washing-machines"
+  ],
+  "top ramen": [
+   "noodles-pasta"
+  ],
+  "torch": [
+   "lighting-led"
+  ],
+  "toto": [
+   "three-wheelers-erickshaw"
+  ],
+  "toughened glass": [
+   "glass-sheets"
+  ],
+  "towel": [
+   "home-textiles"
+  ],
+  "tower bolt": [
+   "locks-hardware"
+  ],
+  "toy": [
+   "toys"
+  ],
+  "toyota": [
+   "cars"
+  ],
+  "toys": [
+   "toys"
+  ],
+  "toys & games": [
+   "toys"
+  ],
+  "tp-link": [
+   "networking-settop"
+  ],
+  "track pants": [
+   "t-shirts-knitwear"
+  ],
+  "tractor": [
+   "tractors-farm-machinery"
+  ],
+  "tractor emulsion": [
+   "paints"
+  ],
+  "tractor trailer": [
+   "trucks-buses"
+  ],
+  "tractors & farm machinery": [
+   "tractors-farm-machinery"
+  ],
+  "trainers": [
+   "sports-shoes"
+  ],
+  "transit mixer": [
+   "ready-mix-concrete"
+  ],
+  "treadmill": [
+   "sports-fitness"
+  ],
+  "tresemme": [
+   "shampoo-haircare"
+  ],
+  "tricycle": [
+   "bicycles"
+  ],
+  "trimmer": [
+   "kitchen-electric-appliances"
+  ],
+  "triphala": [
+   "ayurvedic-herbal"
+  ],
+  "trolley bag": [
+   "bags-luggage"
+  ],
+  "tropicana": [
+   "fruit-juices"
+  ],
+  "trousers": [
+   "shirts-trousers-jeans"
+  ],
+  "truck": [
+   "trucks-buses"
+  ],
+  "trucks, pickups & buses": [
+   "trucks-buses"
+  ],
+  "tshirt": [
+   "t-shirts-knitwear"
+  ],
+  "tube": [
+   "tyres"
+  ],
+  "tube light": [
+   "lighting-led"
+  ],
+  "tubeless tyre": [
+   "tyres"
+  ],
+  "tubelight": [
+   "lighting-led"
+  ],
+  "tuborg": [
+   "beer"
+  ],
+  "tubular battery": [
+   "batteries"
+  ],
+  "tuk tuk": [
+   "three-wheelers-erickshaw"
+  ],
+  "tullu pump": [
+   "pumps-motors"
+  ],
+  "tupperware": [
+   "plastic-houseware"
+  ],
+  "turmeric": [
+   "spices-masala"
+  ],
+  "tv": [
+   "televisions"
+  ],
+  "tv screen": [
+   "televisions"
+  ],
+  "tv unit": [
+   "wooden-furniture"
+  ],
+  "tvs apache": [
+   "motorcycles"
+  ],
+  "tvs iqube": [
+   "electric-two-wheelers"
+  ],
+  "tvs jupiter": [
+   "scooters"
+  ],
+  "tvs tyres": [
+   "tyres"
+  ],
+  "tvs xl": [
+   "scooters"
+  ],
+  "tws": [
+   "audio-headphones"
+  ],
+  "tyre": [
+   "tyres"
+  ],
+  "tyres": [
+   "tyres"
+  ],
+  "tyres & tubes": [
+   "tyres"
+  ],
+  "uht milk": [
+   "packaged-milk"
+  ],
+  "ukulele": [
+   "musical-instruments"
+  ],
+  "ultratech": [
+   "cement"
+  ],
+  "umbrella": [
+   "umbrellas-misc"
+  ],
+  "umbrellas & misc. goods": [
+   "umbrellas-misc"
+  ],
+  "unani": [
+   "ayurvedic-herbal"
+  ],
+  "uncle chipps": [
+   "snacks-namkeen"
+  ],
+  "underground tank": [
+   "water-tanks"
+  ],
+  "underwear": [
+   "innerwear-socks"
+  ],
+  "unibic": [
+   "biscuits-cookies"
+  ],
+  "uniform": [
+   "shirts-trousers-jeans"
+  ],
+  "uniqlo": [
+   "t-shirts-knitwear"
+  ],
+  "uno cards": [
+   "toys"
+  ],
+  "unstitched suit": [
+   "sarees-fabrics"
+  ],
+  "upholstered chair": [
+   "sofas-upholstered"
+  ],
+  "ups": [
+   "inverters-ups-stabilizers"
+  ],
+  "upvc pipe": [
+   "pvc-pipes"
+  ],
+  "urad dal": [
+   "pulses-dal"
+  ],
+  "urban ladder": [
+   "wooden-furniture"
+  ],
+  "urea": [
+   "fertilizers"
+  ],
+  "usb cable": [
+   "wires-cables"
+  ],
+  "usha fan": [
+   "fans-coolers"
+  ],
+  "usha sewing machine": [
+   "sewing-machines"
+  ],
+  "uv purifier": [
+   "water-purifiers"
+  ],
+  "v-guard geyser": [
+   "water-heaters"
+  ],
+  "v-guard pump": [
+   "pumps-motors"
+  ],
+  "v-guard stabilizer": [
+   "inverters-ups-stabilizers"
+  ],
+  "v-guard wire": [
+   "wires-cables"
+  ],
+  "vaccine": [
+   "vaccines-biologics"
+  ],
+  "vaccines & biologics": [
+   "vaccines-biologics"
+  ],
+  "vacuum cleaner": [
+   "vacuum-cleaners"
+  ],
+  "vacuum cleaners": [
+   "vacuum-cleaners"
+  ],
+  "vacuum flask": [
+   "umbrellas-misc"
+  ],
+  "vadilal": [
+   "ice-cream"
+  ],
+  "valve": [
+   "taps-bath-fittings"
+  ],
+  "valvoline": [
+   "lubricants"
+  ],
+  "van heusen": [
+   "shirts-trousers-jeans"
+  ],
+  "vanaspati": [
+   "vanaspati-margarine"
+  ],
+  "vanaspati & margarine": [
+   "vanaspati-margarine"
+  ],
+  "vardhman": [
+   "yarn-thread"
+  ],
+  "varnish": [
+   "paints"
+  ],
+  "vaseline": [
+   "skin-care-cosmetics"
+  ],
+  "vectus tank": [
+   "water-tanks"
+  ],
+  "veeba": [
+   "sauces-pickles-jams"
+  ],
+  "vega helmet": [
+   "helmets"
+  ],
+  "vegetables": [
+   "fresh-vegetables"
+  ],
+  "veneer": [
+   "plywood-boards"
+  ],
+  "venky's": [
+   "chicken-meat"
+  ],
+  "venue": [
+   "cars"
+  ],
+  "vermicelli": [
+   "noodles-pasta"
+  ],
+  "vermicompost": [
+   "fertilizers"
+  ],
+  "vest": [
+   "innerwear-socks"
+  ],
+  "vicco vajradanti": [
+   "oral-care"
+  ],
+  "vicks": [
+   "medicines"
+  ],
+  "video doorbell": [
+   "cameras-cctv"
+  ],
+  "video game": [
+   "gaming-consoles"
+  ],
+  "videocon": [
+   "televisions"
+  ],
+  "vikram solar": [
+   "solar-panels"
+  ],
+  "vim": [
+   "detergents-cleaners"
+  ],
+  "vincent chase": [
+   "spectacles-optical"
+  ],
+  "vinegar": [
+   "sauces-pickles-jams"
+  ],
+  "vinod cookware": [
+   "cookware-utensils"
+  ],
+  "violin": [
+   "musical-instruments"
+  ],
+  "vip": [
+   "bags-luggage"
+  ],
+  "vip frenchie": [
+   "innerwear-socks"
+  ],
+  "visaka": [
+   "fibre-cement-sheets"
+  ],
+  "visi cooler": [
+   "refrigerators"
+  ],
+  "vitamin": [
+   "medicines"
+  ],
+  "vitrified tiles": [
+   "tiles-sanitaryware"
+  ],
+  "vivo": [
+   "smartphones"
+  ],
+  "vizag steel": [
+   "steel-tmt-bars"
+  ],
+  "vodka": [
+   "spirits-liquor"
+  ],
+  "voltage stabilizer": [
+   "inverters-ups-stabilizers"
+  ],
+  "voltas": [
+   "air-conditioners"
+  ],
+  "vr headset": [
+   "gaming-consoles"
+  ],
+  "vu tv": [
+   "televisions"
+  ],
+  "w for woman": [
+   "womens-ethnic-wear"
+  ],
+  "waaree": [
+   "solar-panels"
+  ],
+  "wagh bakri": [
+   "tea"
+  ],
+  "wagonr": [
+   "cars"
+  ],
+  "wai wai": [
+   "noodles-pasta"
+  ],
+  "wakefit": [
+   "mattresses"
+  ],
+  "walkie talkie": [
+   "networking-settop"
+  ],
+  "wall clock": [
+   "watches-clocks"
+  ],
+  "wall fan": [
+   "fans-coolers"
+  ],
+  "wall plaster": [
+   "gypsum-pop"
+  ],
+  "wall putty": [
+   "paints"
+  ],
+  "wall tiles": [
+   "tiles-sanitaryware"
+  ],
+  "wallet": [
+   "bags-luggage"
+  ],
+  "walnut": [
+   "dry-fruits-nuts"
+  ],
+  "wardrobe": [
+   "wooden-furniture"
+  ],
+  "wash basin": [
+   "tiles-sanitaryware"
+  ],
+  "washing machine": [
+   "washing-machines"
+  ],
+  "washing machines": [
+   "washing-machines"
+  ],
+  "washing powder": [
+   "detergents-cleaners"
+  ],
+  "watch": [
+   "watches-clocks"
+  ],
+  "watches & clocks": [
+   "watches-clocks"
+  ],
+  "water bottle (drinking water)": [
+   "packaged-water"
+  ],
+  "water filter": [
+   "water-purifiers"
+  ],
+  "water heater": [
+   "water-heaters"
+  ],
+  "water pump": [
+   "pumps-motors"
+  ],
+  "water pumps & borewell motors": [
+   "pumps-motors"
+  ],
+  "water purifier": [
+   "water-purifiers"
+  ],
+  "water purifiers (ro/uv)": [
+   "water-purifiers"
+  ],
+  "water softener": [
+   "water-purifiers"
+  ],
+  "water tank": [
+   "water-tanks"
+  ],
+  "watermelon": [
+   "fresh-fruits"
+  ],
+  "waterproofing": [
+   "paints"
+  ],
+  "webcam": [
+   "computer-peripherals"
+  ],
+  "weedicide": [
+   "pesticides-repellents"
+  ],
+  "weighing scale": [
+   "medical-devices"
+  ],
+  "welspun": [
+   "home-textiles"
+  ],
+  "western toilet": [
+   "tiles-sanitaryware"
+  ],
+  "wet and dry vacuum": [
+   "vacuum-cleaners"
+  ],
+  "wet grinder": [
+   "mixer-grinders"
+  ],
+  "wet wipes": [
+   "diapers-sanitary"
+  ],
+  "wheat flour": [
+   "atta-flour"
+  ],
+  "wheel": [
+   "detergents-cleaners"
+  ],
+  "wheelchair": [
+   "medical-devices"
+  ],
+  "whirlpool fridge": [
+   "refrigerators"
+  ],
+  "whirlpool washing machine": [
+   "washing-machines"
+  ],
+  "whiskas": [
+   "pet-food"
+  ],
+  "whiskey": [
+   "spirits-liquor"
+  ],
+  "whisky": [
+   "spirits-liquor"
+  ],
+  "whisky, rum & spirits": [
+   "spirits-liquor"
+  ],
+  "whisper": [
+   "diapers-sanitary"
+  ],
+  "white cement": [
+   "cement"
+  ],
+  "white wine": [
+   "wine"
+  ],
+  "wifi camera": [
+   "cameras-cctv"
+  ],
+  "wifi router": [
+   "networking-settop"
+  ],
+  "wild stone": [
+   "perfumes-deodorants"
+  ],
+  "wildcraft": [
+   "bags-luggage"
+  ],
+  "wills": [
+   "tobacco-products"
+  ],
+  "window ac": [
+   "air-conditioners"
+  ],
+  "window frame": [
+   "doors-windows-wood"
+  ],
+  "window glass": [
+   "glass-sheets"
+  ],
+  "window glass & mirrors": [
+   "glass-sheets"
+  ],
+  "wine": [
+   "wine"
+  ],
+  "wiper": [
+   "auto-parts"
+  ],
+  "wipro lighting": [
+   "lighting-led"
+  ],
+  "wire": [
+   "wires-cables"
+  ],
+  "wires": [
+   "wires-cables"
+  ],
+  "wood": [
+   "timber"
+  ],
+  "wood polish": [
+   "paints"
+  ],
+  "wooden chair": [
+   "wooden-furniture"
+  ],
+  "wooden door": [
+   "doors-windows-wood"
+  ],
+  "wooden doors & windows": [
+   "doors-windows-wood"
+  ],
+  "wooden furniture": [
+   "wooden-furniture"
+  ],
+  "wooden window": [
+   "doors-windows-wood"
+  ],
+  "woodland": [
+   "leather-footwear"
+  ],
+  "wool": [
+   "yarn-thread"
+  ],
+  "workstation": [
+   "metal-furniture"
+  ],
+  "wpc board": [
+   "plywood-boards"
+  ],
+  "wrangler": [
+   "shirts-trousers-jeans"
+  ],
+  "wrench": [
+   "hand-tools"
+  ],
+  "wrist watch": [
+   "watches-clocks"
+  ],
+  "xbox": [
+   "gaming-consoles"
+  ],
+  "xiaomi": [
+   "smartphones"
+  ],
+  "xp95": [
+   "petrol-diesel"
+  ],
+  "xuv400": [
+   "electric-cars"
+  ],
+  "xuv700": [
+   "cars"
+  ],
+  "yamaha r15": [
+   "motorcycles"
+  ],
+  "yarn": [
+   "yarn-thread"
+  ],
+  "yarn, thread & wool": [
+   "yarn-thread"
+  ],
+  "yippee": [
+   "noodles-pasta"
+  ],
+  "yoga mat": [
+   "sports-fitness"
+  ],
+  "yoghurt": [
+   "curd-yogurt"
+  ],
+  "yogurt": [
+   "curd-yogurt"
+  ],
+  "yonex": [
+   "sports-fitness"
+  ],
+  "zandu": [
+   "ayurvedic-herbal"
+  ],
+  "zara": [
+   "shirts-trousers-jeans"
+  ],
+  "zarda": [
+   "tobacco-products"
+  ],
+  "zed black": [
+   "incense-pooja"
+  ],
+  "zincovit": [
+   "medicines"
+  ],
+  "zip lock": [
+   "plastic-packaging"
+  ]
+ },
+ "openFoodFactsCategories": {
+  "source": {
+   "title": "Open Food Facts categories taxonomy",
+   "publisher": "Open Food Facts",
+   "url": "https://static.openfoodfacts.org/data/taxonomies/categories.json",
+   "licence": "ODbL 1.0 (database), CC BY-SA (contents)"
+  },
+  "method": "group keyword equals the tag's English name or synonym (also tried with -s/-es plural)",
+  "tags": {
+   "en:almonds": [
+    "dry-fruits-nuts"
+   ],
+   "en:apples": [
+    "fresh-fruits"
+   ],
+   "en:baby-foods": [
+    "milk-powder-malt-drinks"
+   ],
+   "en:bananas": [
+    "fresh-fruits"
+   ],
+   "en:basmati-rices": [
+    "rice"
+   ],
+   "en:beef": [
+    "mutton-meat"
+   ],
+   "en:beers": [
+    "beer"
+   ],
+   "en:biscuits": [
+    "biscuits-cookies"
+   ],
+   "en:brandys": [
+    "spirits-liquor"
+   ],
+   "en:breads": [
+    "bread-bakery"
+   ],
+   "en:breakfast-cereals": [
+    "breakfast-cereals"
+   ],
+   "en:brown-rices": [
+    "rice"
+   ],
+   "en:brown-sugars": [
+    "sugar-jaggery"
+   ],
+   "en:buffalo-milks": [
+    "raw-milk"
+   ],
+   "en:buttermilks": [
+    "curd-yogurt"
+   ],
+   "en:butters": [
+    "butter-ghee-cheese"
+   ],
+   "en:cabbages": [
+    "fresh-vegetables"
+   ],
+   "en:cakes": [
+    "bread-bakery"
+   ],
+   "en:canned-tunas": [
+    "fish-seafood"
+   ],
+   "en:carbonated-drinks": [
+    "soft-drinks"
+   ],
+   "en:cardamom": [
+    "spices-masala"
+   ],
+   "en:carrots": [
+    "fresh-vegetables"
+   ],
+   "en:cauliflowers": [
+    "fresh-vegetables"
+   ],
+   "en:champagnes": [
+    "wine"
+   ],
+   "en:cheeses": [
+    "butter-ghee-cheese"
+   ],
+   "en:chewing-gums": [
+    "chocolate-confectionery"
+   ],
+   "en:chicken-breasts": [
+    "chicken-meat"
+   ],
+   "en:chicken-nuggets": [
+    "chicken-meat"
+   ],
+   "en:chickens": [
+    "chicken-meat"
+   ],
+   "en:chocolates": [
+    "chocolate-confectionery"
+   ],
+   "en:chutneys": [
+    "sauces-pickles-jams"
+   ],
+   "en:coconut-oils": [
+    "edible-oils"
+   ],
+   "en:coconut-waters": [
+    "fruit-juices"
+   ],
+   "en:coffee-beans": [
+    "coffee"
+   ],
+   "en:coffees": [
+    "coffee"
+   ],
+   "en:colas": [
+    "soft-drinks"
+   ],
+   "en:condensed-milks": [
+    "milk-powder-malt-drinks"
+   ],
+   "en:corn-flakes": [
+    "breakfast-cereals"
+   ],
+   "en:cow-milks": [
+    "raw-milk"
+   ],
+   "en:crab": [
+    "fish-seafood"
+   ],
+   "en:craft-beers": [
+    "beer"
+   ],
+   "en:creams": [
+    "butter-ghee-cheese"
+   ],
+   "en:croissants": [
+    "bread-bakery"
+   ],
+   "en:cumin": [
+    "spices-masala"
+   ],
+   "en:curd": [
+    "curd-yogurt"
+   ],
+   "en:dates": [
+    "dry-fruits-nuts"
+   ],
+   "en:eclairs": [
+    "chocolate-confectionery"
+   ],
+   "en:eggs": [
+    "eggs"
+   ],
+   "en:energy-drinks": [
+    "energy-sports-drinks"
+   ],
+   "en:figs": [
+    "dry-fruits-nuts"
+   ],
+   "en:fish-fillets": [
+    "fish-seafood"
+   ],
+   "en:fishes": [
+    "fish-seafood"
+   ],
+   "en:flavoured-milks": [
+    "packaged-milk"
+   ],
+   "en:flours": [
+    "atta-flour"
+   ],
+   "en:fresh-fruits": [
+    "fresh-fruits"
+   ],
+   "en:fresh-milks": [
+    "raw-milk"
+   ],
+   "en:fresh-vegetables": [
+    "fresh-vegetables"
+   ],
+   "en:frozen-chickens": [
+    "chicken-meat"
+   ],
+   "en:frozen-desserts": [
+    "ice-cream"
+   ],
+   "en:frozen-fishes": [
+    "fish-seafood"
+   ],
+   "en:frozen-foods": [
+    "frozen-ready-meals"
+   ],
+   "en:fruit-juices": [
+    "fruit-juices"
+   ],
+   "en:fruits": [
+    "fresh-fruits"
+   ],
+   "en:garam-masalas": [
+    "spices-masala"
+   ],
+   "en:ghee": [
+    "butter-ghee-cheese"
+   ],
+   "en:gins": [
+    "spirits-liquor"
+   ],
+   "en:goat-meat": [
+    "mutton-meat"
+   ],
+   "en:grapes": [
+    "fresh-fruits"
+   ],
+   "en:green-teas": [
+    "tea"
+   ],
+   "en:guavas": [
+    "fresh-fruits"
+   ],
+   "en:honeys": [
+    "honey"
+   ],
+   "en:ice-creams": [
+    "ice-cream"
+   ],
+   "en:infant-formulas": [
+    "milk-powder-malt-drinks"
+   ],
+   "en:instant-coffees": [
+    "coffee"
+   ],
+   "en:instant-noodles": [
+    "noodles-pasta"
+   ],
+   "en:iodised-salts": [
+    "salt"
+   ],
+   "en:jaggery": [
+    "sugar-jaggery"
+   ],
+   "en:jams": [
+    "sauces-pickles-jams"
+   ],
+   "en:ketchup": [
+    "sauces-pickles-jams"
+   ],
+   "en:kolam-rices": [
+    "rice"
+   ],
+   "en:lassi": [
+    "curd-yogurt"
+   ],
+   "en:lentils": [
+    "pulses-dal"
+   ],
+   "en:lollipops": [
+    "chocolate-confectionery"
+   ],
+   "en:macaronis": [
+    "noodles-pasta"
+   ],
+   "en:mangoes": [
+    "fresh-fruits"
+   ],
+   "en:margarines": [
+    "vanaspati-margarine"
+   ],
+   "en:masalas": [
+    "spices-masala"
+   ],
+   "en:mayonnaises": [
+    "sauces-pickles-jams"
+   ],
+   "en:meats": [
+    "mutton-meat"
+   ],
+   "en:milk-powders": [
+    "milk-powder-malt-drinks"
+   ],
+   "en:milks": [
+    "packaged-milk"
+   ],
+   "en:mineral-waters": [
+    "packaged-water"
+   ],
+   "en:mozzarella": [
+    "butter-ghee-cheese"
+   ],
+   "en:mueslis": [
+    "breakfast-cereals"
+   ],
+   "en:muffins": [
+    "bread-bakery"
+   ],
+   "en:mustard-oils": [
+    "edible-oils"
+   ],
+   "en:noodles": [
+    "noodles-pasta"
+   ],
+   "en:okras": [
+    "fresh-vegetables"
+   ],
+   "en:olive-oils": [
+    "edible-oils"
+   ],
+   "en:onions": [
+    "fresh-vegetables"
+   ],
+   "en:oranges": [
+    "fresh-fruits"
+   ],
+   "en:palm-oils": [
+    "edible-oils"
+   ],
+   "en:paneer": [
+    "butter-ghee-cheese"
+   ],
+   "en:papayas": [
+    "fresh-fruits"
+   ],
+   "en:parboiled-rices": [
+    "rice"
+   ],
+   "en:pastas": [
+    "noodles-pasta"
+   ],
+   "en:peanuts": [
+    "snacks-namkeen"
+   ],
+   "en:peppers": [
+    "spices-masala"
+   ],
+   "en:pickles": [
+    "sauces-pickles-jams"
+   ],
+   "en:pineapples": [
+    "fresh-fruits"
+   ],
+   "en:pistachios": [
+    "dry-fruits-nuts"
+   ],
+   "en:pomegranates": [
+    "fresh-fruits"
+   ],
+   "en:popcorn": [
+    "snacks-namkeen"
+   ],
+   "en:pork": [
+    "mutton-meat"
+   ],
+   "en:potatoes": [
+    "fresh-vegetables"
+   ],
+   "en:prawns": [
+    "fish-seafood"
+   ],
+   "en:protein-powders": [
+    "milk-powder-malt-drinks"
+   ],
+   "en:pulses": [
+    "pulses-dal"
+   ],
+   "en:raisins": [
+    "dry-fruits-nuts"
+   ],
+   "en:red-wines": [
+    "wine"
+   ],
+   "en:rice-bran-oils": [
+    "edible-oils"
+   ],
+   "en:rices": [
+    "rice"
+   ],
+   "en:rock-salts": [
+    "salt"
+   ],
+   "en:rums": [
+    "spirits-liquor"
+   ],
+   "en:rusks": [
+    "bread-bakery"
+   ],
+   "en:salami": [
+    "chicken-meat"
+   ],
+   "en:salts": [
+    "salt"
+   ],
+   "en:sauces": [
+    "sauces-pickles-jams"
+   ],
+   "en:sausages": [
+    "chicken-meat"
+   ],
+   "en:seafood": [
+    "fish-seafood"
+   ],
+   "en:shrimps": [
+    "fish-seafood"
+   ],
+   "en:sodas": [
+    "soft-drinks"
+   ],
+   "en:soft-drinks": [
+    "soft-drinks"
+   ],
+   "en:soy-sauces": [
+    "sauces-pickles-jams"
+   ],
+   "en:soybean-oils": [
+    "edible-oils"
+   ],
+   "en:spaghetti": [
+    "noodles-pasta"
+   ],
+   "en:sparkling-wines": [
+    "wine"
+   ],
+   "en:spices": [
+    "spices-masala"
+   ],
+   "en:spinachs": [
+    "fresh-vegetables"
+   ],
+   "en:sports-drinks": [
+    "energy-sports-drinks"
+   ],
+   "en:sugars": [
+    "sugar-jaggery"
+   ],
+   "en:sunflower-oils": [
+    "edible-oils"
+   ],
+   "en:teas": [
+    "tea"
+   ],
+   "en:toasts": [
+    "bread-bakery"
+   ],
+   "en:tomato-ketchup": [
+    "sauces-pickles-jams"
+   ],
+   "en:tomatoes": [
+    "fresh-vegetables"
+   ],
+   "en:toned-milks": [
+    "packaged-milk"
+   ],
+   "en:turmeric": [
+    "spices-masala"
+   ],
+   "en:uht-milks": [
+    "packaged-milk"
+   ],
+   "en:vanaspati": [
+    "vanaspati-margarine"
+   ],
+   "en:vegetables": [
+    "fresh-vegetables"
+   ],
+   "en:vinegars": [
+    "sauces-pickles-jams"
+   ],
+   "en:vodka": [
+    "spirits-liquor"
+   ],
+   "en:walnuts": [
+    "dry-fruits-nuts"
+   ],
+   "en:watermelons": [
+    "fresh-fruits"
+   ],
+   "en:wheat-flours": [
+    "atta-flour"
+   ],
+   "en:whisky": [
+    "spirits-liquor"
+   ],
+   "en:white-wines": [
+    "wine"
+   ],
+   "en:wines": [
+    "wine"
+   ],
+   "en:yogurts": [
+    "curd-yogurt"
+   ]
+  }
+ },
+ "wikidataItems": {
+  "source": {
+   "title": "Wikidata (wbsearchentities API)",
+   "publisher": "Wikimedia Foundation",
+   "url": "https://www.wikidata.org/w/api.php",
+   "licence": "CC0 1.0"
+  },
+  "method": "search each group's generic terms; keep the hit whose English label equals the term exactly; map an item whose 'instance of'/'subclass of' chain reaches one of these QIDs to the listed groups",
+  "items": {
+   "Q195": {
+    "label": "chocolate",
+    "description": "nutritionally dense or sweet food product from the seed of Theobroma cacao - cocoa bean",
+    "groups": [
+     "chocolate-confectionery"
+    ]
+   },
+   "Q281": {
+    "label": "whisky",
+    "description": "type of distilled alcoholic beverage made from fermented grain mash",
+    "groups": [
+     "spirits-liquor"
+    ]
+   },
+   "Q282": {
+    "label": "wine",
+    "description": "alcoholic drink typically made from grapes through the fermentation process",
+    "groups": [
+     "wine"
+    ]
+   },
+   "Q289": {
+    "label": "television",
+    "description": "telecommunication medium for transmitting and receiving moving images",
+    "groups": [
+     "televisions"
+    ]
+   },
+   "Q571": {
+    "label": "book",
+    "description": "medium for recording information (words or images) typically on bound pages or more abstractly in electronic or audio form",
+    "groups": [
+     "books"
+    ]
+   },
+   "Q646": {
+    "label": "thermometer",
+    "description": "device that measures temperature or a temperature gradient",
+    "groups": [
+     "medical-devices"
+    ]
+   },
+   "Q753": {
+    "label": "copper",
+    "description": "chemical element with symbol Cu and atomic number 29",
+    "groups": [
+     "copper-brass-products"
+    ]
+   },
+   "Q780": {
+    "label": "chicken",
+    "description": "domesticated bird kept by humans primarily as a food source",
+    "groups": [
+     "chicken-meat"
+    ]
+   },
+   "Q1090": {
+    "label": "silver",
+    "description": "chemical element with symbol Ag and atomic number 47",
+    "groups": [
+     "silver-jewellery"
+    ]
+   },
+   "Q1420": {
+    "label": "car",
+    "description": "motorized road vehicle designed to carry one to eight people rather than primarily goods",
+    "groups": [
+     "cars"
+    ]
+   },
+   "Q1578": {
+    "label": "cigarette",
+    "description": "small roll of cut drug (typically tobacco) designed to be smoked",
+    "groups": [
+     "tobacco-products"
+    ]
+   },
+   "Q1827": {
+    "label": "red wine",
+    "description": "wine made from dark-coloured grape varieties with colour from the skin",
+    "groups": [
+     "wine"
+    ]
+   },
+   "Q4287": {
+    "label": "margarine",
+    "description": "semi-solid oily spread often used as a butter substitute",
+    "groups": [
+     "vanaspati-margarine"
+    ]
+   },
+   "Q6607": {
+    "label": "guitar",
+    "description": "fretted string instrument",
+    "groups": [
+     "musical-instruments"
+    ]
+   },
+   "Q8486": {
+    "label": "coffee",
+    "description": "brewed beverage made from seeds of Coffea genus",
+    "groups": [
+     "coffee"
+    ]
+   },
+   "Q8495": {
+    "label": "milk",
+    "description": "white liquid produced by the mammary glands of mammals",
+    "groups": [
+     "packaged-milk"
+    ]
+   },
+   "Q10210": {
+    "label": "white wine",
+    "description": "wine produced by fermentation of uncoloured grape juice without skin contact",
+    "groups": [
+     "wine"
+    ]
+   },
+   "Q10677": {
+    "label": "PlayStation",
+    "description": "1994 5th generation video game console by Sony Interactive Entertainment",
+    "groups": [
+     "gaming-consoles"
+    ]
+   },
+   "Q11002": {
+    "label": "sugar",
+    "description": "short-chain, water-soluble carbohydrate",
+    "groups": [
+     "sugar-jaggery"
+    ]
+   },
+   "Q11190": {
+    "label": "medicine",
+    "description": "field of study for diagnosing, treating and preventing disease",
+    "groups": [
+     "medicines"
+    ]
+   },
+   "Q11379": {
+    "label": "energy",
+    "description": "quantitative property of a physical system, recognizable in the performance of work and in the form of heat and light",
+    "groups": [
+     "energy-sports-drinks"
+    ]
+   },
+   "Q11427": {
+    "label": "steel",
+    "description": "alloy made by combining iron and other elements",
+    "groups": [
+     "steel-pipes-tubes"
+    ]
+   },
+   "Q11442": {
+    "label": "bicycle",
+    "description": "pedal-driven two-wheel vehicle",
+    "groups": [
+     "bicycles"
+    ]
+   },
+   "Q13270": {
+    "label": "biscuit",
+    "description": "sweet baked product",
+    "groups": [
+     "biscuits-cookies"
+    ]
+   },
+   "Q13317": {
+    "label": "yogurt",
+    "description": "food produced by bacterial fermentation of milk",
+    "groups": [
+     "curd-yogurt"
+    ]
+   },
+   "Q14745": {
+    "label": "furniture",
+    "description": "movable objects used to equip households, offices, or shops for purposes such as storage, seating, sleeping",
+    "groups": [
+     "wooden-furniture",
+     "plastic-furniture"
+    ]
+   },
+   "Q15026": {
+    "label": "Chair",
+    "description": "piece of furniture for sitting on",
+    "groups": [
+     "wooden-furniture"
+    ]
+   },
+   "Q22645": {
+    "label": "smartphone",
+    "description": "handheld mobile telephone/computer",
+    "groups": [
+     "smartphones"
+    ]
+   },
+   "Q22731": {
+    "label": "stone",
+    "description": "rock; building material",
+    "groups": [
+     "stone-granite-marble"
+    ]
+   },
+   "Q34493": {
+    "label": "motorcycle",
+    "description": "two- or three-wheeled motor vehicle",
+    "groups": [
+     "motorcycles"
+    ]
+   },
+   "Q35855": {
+    "label": "toothpaste",
+    "description": "paste or gel dentifrice used to clean and maintain the health of teeth",
+    "groups": [
+     "oral-care"
+    ]
+   },
+   "Q37828": {
+    "label": "refrigerator",
+    "description": "household or industrial appliance for preserving food at a low temperature",
+    "groups": [
+     "refrigerators"
+    ]
+   },
+   "Q38420": {
+    "label": "dog food",
+    "description": "food intended for consumption by dogs",
+    "groups": [
+     "pet-food"
+    ]
+   },
+   "Q39495": {
+    "label": "tractor",
+    "description": "engineering vehicle specifically designed to deliver a high tractive effort",
+    "groups": [
+     "tractors-farm-machinery"
+    ]
+   },
+   "Q39908": {
+    "label": "trousers",
+    "description": "clothing for the legs and lower body",
+    "groups": [
+     "shirts-trousers-jeans"
+    ]
+   },
+   "Q40089": {
+    "label": "brick",
+    "description": "block or a single unit of a ceramic material used in masonry construction",
+    "groups": [
+     "bricks-blocks"
+    ]
+   },
+   "Q40861": {
+    "label": "marble",
+    "description": "foliated metamorphic rock of carbonatic minerals",
+    "groups": [
+     "stone-granite-marble"
+    ]
+   },
+   "Q41177": {
+    "label": "granite",
+    "description": "common type of intrusive, felsic, igneous rock with grained texture",
+    "groups": [
+     "stone-granite-marble"
+    ]
+   },
+   "Q41713": {
+    "label": "Anda",
+    "description": "municipality of the Philippines in the province of Pangasinan",
+    "groups": [
+     "eggs"
+    ]
+   },
+   "Q49013": {
+    "label": "sewing machine",
+    "description": "a machine used to sew fabric and materials together with thread",
+    "groups": [
+     "sewing-machines"
+    ]
+   },
+   "Q64877": {
+    "label": "Egg",
+    "description": "municipality in Switzerland",
+    "groups": [
+     "eggs"
+    ]
+   },
+   "Q72313": {
+    "label": "electric motor",
+    "description": "electromechanical device",
+    "groups": [
+     "electric-motors-generators"
+    ]
+   },
+   "Q83323": {
+    "label": "fertilizer",
+    "description": "material of natural or synthetic origin (other than liming materials) applied to soils or to plants to supply essential nutrients",
+    "groups": [
+     "fertilizers"
+    ]
+   },
+   "Q83471": {
+    "label": "geyser",
+    "description": "hot spring characterized by intermittent discharge of water ejected turbulently and accompanied by steam",
+    "groups": [
+     "water-heaters"
+    ]
+   },
+   "Q101674": {
+    "label": "vacuum cleaner",
+    "description": "device that uses air to suck up dirt and other substances",
+    "groups": [
+     "vacuum-cleaners"
+    ]
+   },
+   "Q124441": {
+    "label": "washing machine",
+    "description": "machine which washes clothes automatically",
+    "groups": [
+     "washing-machines"
+    ]
+   },
+   "Q131207": {
+    "label": "cosmetics",
+    "description": "substances used to enhance the appearance or odor of the human body",
+    "groups": [
+     "skin-care-cosmetics"
+    ]
+   },
+   "Q131656": {
+    "label": "pesticide",
+    "description": "substance used to destroy pests",
+    "groups": [
+     "pesticides-repellents"
+    ]
+   },
+   "Q147538": {
+    "label": "soft drink",
+    "description": "non-alcoholic drink, often carbonated (sparkling)",
+    "groups": [
+     "soft-drinks"
+    ]
+   },
+   "Q155447": {
+    "label": "Umbrella",
+    "description": "2007 single by Rihanna",
+    "groups": [
+     "umbrellas-misc"
+    ]
+   },
+   "Q156255": {
+    "label": "Scooter",
+    "description": "German techno band",
+    "groups": [
+     "scooters"
+    ]
+   },
+   "Q163446": {
+    "label": "carpet",
+    "description": "textile floor covering",
+    "groups": [
+     "carpets-rugs"
+    ]
+   },
+   "Q171495": {
+    "label": "mattress",
+    "description": "large pad for supporting the reclining body, used as or on a bed",
+    "groups": [
+     "mattresses"
+    ]
+   },
+   "Q174219": {
+    "label": "paint",
+    "description": "pigmented liquid applied over a surface that dries as a solid film",
+    "groups": [
+     "paints"
+    ]
+   },
+   "Q178143": {
+    "label": "ketchup",
+    "description": "table condiment usually made of tomatoes",
+    "groups": [
+     "sauces-pickles-jams"
+    ]
+   },
+   "Q210064": {
+    "label": "lighting",
+    "description": "deliberate use of light to achieve a practical or aesthetic effect",
+    "groups": [
+     "lighting-led"
+    ]
+   },
+   "Q215754": {
+    "label": "energy drink",
+    "description": "any beverage that contains high levels of a stimulant ingredient, usually caffeine, as well as sugar, and often supplements, such as vitamins or carnitine",
+    "groups": [
+     "energy-sports-drinks"
+    ]
+   },
+   "Q217541": {
+    "label": "sunglasses",
+    "description": "protective eyewear designed to protect the eyes from bright sunlight and ultraviolet rays",
+    "groups": [
+     "spectacles-optical"
+    ]
+   },
+   "Q219803": {
+    "label": "plywood",
+    "description": "manufactured wood panel made from thin sheets of wood veneer",
+    "groups": [
+     "plywood-boards"
+    ]
+   },
+   "Q245685": {
+    "label": "Sports",
+    "description": "Album by Huey Lewis and the News",
+    "groups": [
+     "sports-fitness"
+    ]
+   },
+   "Q246283": {
+    "label": "Frozen",
+    "description": "2013 animated film directed by Chris Buck and Jennifer Lee",
+    "groups": [
+     "frozen-ready-meals"
+    ]
+   },
+   "Q274393": {
+    "label": "bakery",
+    "description": "establishment that produces and sells flour-based food baked in an oven",
+    "groups": [
+     "bread-bakery"
+    ]
+   },
+   "Q323840": {
+    "label": "lubricant",
+    "description": "substance introduced to reduce friction between surfaces in mutual contact",
+    "groups": [
+     "lubricants"
+    ]
+   },
+   "Q334637": {
+    "label": "detergent",
+    "description": "purifying or cleansing agent",
+    "groups": [
+     "detergents-cleaners"
+    ]
+   },
+   "Q361132": {
+    "label": "roofing",
+    "description": "outer material of a roof",
+    "groups": [
+     "steel-sheets-sections"
+    ]
+   },
+   "Q427457": {
+    "label": "cooking oil",
+    "description": "oil consumed by humans, from vegetable or animal origin",
+    "groups": [
+     "edible-oils"
+    ]
+   },
+   "Q494703": {
+    "label": "Perfume",
+    "description": "Japanese music group",
+    "groups": [
+     "perfumes-deodorants"
+    ]
+   },
+   "Q496696": {
+    "label": "milk powder",
+    "description": "dehydrated milk",
+    "groups": [
+     "milk-powder-malt-drinks"
+    ]
+   },
+   "Q577263": {
+    "label": "cricket bat",
+    "description": "in cricket, a blade with a handle used by batsmen to hit the ball",
+    "groups": [
+     "sports-fitness"
+    ]
+   },
+   "Q610672": {
+    "label": "Budweiser",
+    "description": "American-style pale lager, a brand of Belgian company AB InBev",
+    "groups": [
+     "beer"
+    ]
+   },
+   "Q646426": {
+    "label": "Kids",
+    "description": "1995 film by Larry Clark",
+    "groups": [
+     "kids-babywear"
+    ]
+   },
+   "Q686375": {
+    "label": "RMC",
+    "description": "French-Monegasque radio station",
+    "groups": [
+     "ready-mix-concrete"
+    ]
+   },
+   "Q751728": {
+    "label": "frozen food",
+    "description": "type of food conservation",
+    "groups": [
+     "frozen-ready-meals"
+    ]
+   },
+   "Q774332": {
+    "label": "gas cylinder",
+    "description": "cylindrical container for storing pressurised gases",
+    "groups": [
+     "lpg"
+    ]
+   },
+   "Q774583": {
+    "label": "solar panel",
+    "description": "device that transforms solar radiation into electrical or thermal energy",
+    "groups": [
+     "solar-panels"
+    ]
+   },
+   "Q797971": {
+    "label": "baby food",
+    "description": "food made especially for infants",
+    "groups": [
+     "milk-powder-malt-drinks"
+    ]
+   },
+   "Q851407": {
+    "label": "Namkeen",
+    "description": "1982 film directed by Gulzar",
+    "groups": [
+     "snacks-namkeen"
+    ]
+   },
+   "Q875696": {
+    "label": "stationery",
+    "description": "variety of office or domestic supplies including paper",
+    "groups": [
+     "pens-stationery"
+    ]
+   },
+   "Q941811": {
+    "label": "home textiles",
+    "description": "",
+    "groups": [
+     "home-textiles"
+    ]
+   },
+   "Q957147": {
+    "label": "Headphones",
+    "description": "2012 single by Little Boots",
+    "groups": [
+     "audio-headphones"
+    ]
+   },
+   "Q970088": {
+    "label": "Chips",
+    "description": "Swedish countrypop and schlager group between 1979-1983",
+    "groups": [
+     "snacks-namkeen"
+    ]
+   },
+   "Q1021677": {
+    "label": "office furniture",
+    "description": "furniture designed for use in workplaces",
+    "groups": [
+     "metal-furniture"
+    ]
+   },
+   "Q1058822": {
+    "label": "ready-mix concrete",
+    "description": "concrete that is manufactured in a batch plant, according to a set engineered mix design",
+    "groups": [
+     "ready-mix-concrete"
+    ]
+   },
+   "Q1059038": {
+    "label": "Cars",
+    "description": "commune in Gironde, France",
+    "groups": [
+     "cars"
+    ]
+   },
+   "Q1131737": {
+    "label": "imitation",
+    "description": "behavior whereby an individual observes and replicates another's behavior",
+    "groups": [
+     "imitation-jewellery"
+    ]
+   },
+   "Q1139546": {
+    "label": "paneer",
+    "description": "fresh cheese common in the Indian subcontinent",
+    "groups": [
+     "butter-ghee-cheese"
+    ]
+   },
+   "Q1148077": {
+    "label": "jaggery",
+    "description": "traditional non-centrifugal cane sugar consumed in Asia and Africa",
+    "groups": [
+     "sugar-jaggery"
+    ]
+   },
+   "Q1195592": {
+    "label": "AA battery",
+    "description": "standardized type of battery",
+    "groups": [
+     "batteries"
+    ]
+   },
+   "Q1218503": {
+    "label": "Wool",
+    "description": "village and civil parish in Dorset, England, UK",
+    "groups": [
+     "yarn-thread"
+    ]
+   },
+   "Q1294114": {
+    "label": "skin care",
+    "description": "grooming behavior",
+    "groups": [
+     "skin-care-cosmetics"
+    ]
+   },
+   "Q1327012": {
+    "label": "electric scooter",
+    "description": "motor scooter driven by an electric motor",
+    "groups": [
+     "electric-two-wheelers"
+    ]
+   },
+   "Q1376113": {
+    "label": "Atta",
+    "description": "genus of insects",
+    "groups": [
+     "atta-flour"
+    ]
+   },
+   "Q1391831": {
+    "label": "thread",
+    "description": "continuous strand formed of filament fiber or spun, twisted, and plied short fibers, used for sewing and needlework",
+    "groups": [
+     "yarn-thread"
+    ]
+   },
+   "Q1412298": {
+    "label": "Helmet",
+    "description": "American musical group; alternative metal band",
+    "groups": [
+     "helmets"
+    ]
+   },
+   "Q1429077": {
+    "label": "float glass",
+    "description": "material; type of glass",
+    "groups": [
+     "glass-sheets"
+    ]
+   },
+   "Q1534188": {
+    "label": "Shampoo",
+    "description": "1975 film by Hal Ashby",
+    "groups": [
+     "shampoo-haircare"
+    ]
+   },
+   "Q1649635": {
+    "label": "basmati",
+    "description": "variety of long-grain rice",
+    "groups": [
+     "rice"
+    ]
+   },
+   "Q1702311": {
+    "label": "Diesel",
+    "description": "Australian musician",
+    "groups": [
+     "petrol-diesel"
+    ]
+   },
+   "Q1869423": {
+    "label": "Luggage",
+    "description": "war memorial and sculpture in Leiden, the Netherlands",
+    "groups": [
+     "bags-luggage"
+    ]
+   },
+   "Q1946176": {
+    "label": "Watch",
+    "description": "1978 studio album by Manfred Mann's Earth Band",
+    "groups": [
+     "watches-clocks"
+    ]
+   },
+   "Q2245442": {
+    "label": "water pump",
+    "description": "machine for pumping water",
+    "groups": [
+     "pumps-motors"
+    ]
+   },
+   "Q2357309": {
+    "label": "Gypsum",
+    "description": "human settlement in Saline County, Kansas, United States of America",
+    "groups": [
+     "gypsum-pop"
+    ]
+   },
+   "Q2534732": {
+    "label": "Mirrors",
+    "description": "1979 studio album by Blue Öyster Cult",
+    "groups": [
+     "glass-sheets"
+    ]
+   },
+   "Q2836947": {
+    "label": "animal feed",
+    "description": "food for various animals",
+    "groups": [
+     "pet-food"
+    ]
+   },
+   "Q3500685": {
+    "label": "audio",
+    "description": "HTML element",
+    "groups": [
+     "audio-headphones"
+    ]
+   },
+   "Q3522298": {
+    "label": "Vanaspati",
+    "description": "fourth raga in the Melakarta",
+    "groups": [
+     "vanaspati-margarine"
+    ]
+   },
+   "Q3536083": {
+    "label": "Toys",
+    "description": "1993 video game",
+    "groups": [
+     "toys"
+    ]
+   },
+   "Q3561314": {
+    "label": "window glass",
+    "description": "any type of glass used in a window",
+    "groups": [
+     "glass-sheets"
+    ]
+   },
+   "Q3569289": {
+    "label": "Windows",
+    "description": "1980 film by Gordon Willis",
+    "groups": [
+     "doors-windows-wood"
+    ]
+   },
+   "Q3633540": {
+    "label": "hair care",
+    "description": "hygiene and cosmetology involving human hair",
+    "groups": [
+     "shampoo-haircare"
+    ]
+   },
+   "Q3897473": {
+    "label": "Pasta",
+    "description": "family name",
+    "groups": [
+     "noodles-pasta"
+    ]
+   },
+   "Q4838235": {
+    "label": "Baby Clothes",
+    "description": "1926 film by Robert F. McGowan",
+    "groups": [
+     "kids-babywear"
+    ]
+   },
+   "Q5099424": {
+    "label": "Chimneys",
+    "description": "play written by Agatha Christie",
+    "groups": [
+     "gas-stoves-chimneys"
+    ]
+   },
+   "Q5159627": {
+    "label": "confectionery",
+    "description": "elaborate sweets or baked goods",
+    "groups": [
+     "chocolate-confectionery"
+    ]
+   },
+   "Q5446092": {
+    "label": "Fevicol",
+    "description": "Indian adhesive brand",
+    "groups": [
+     "adhesives"
+    ]
+   },
+   "Q6501028": {
+    "label": "water tank",
+    "description": "container for storing water",
+    "groups": [
+     "water-tanks"
+    ]
+   },
+   "Q6648982": {
+    "label": "pet food",
+    "description": "food for domestic animals",
+    "groups": [
+     "pet-food"
+    ]
+   },
+   "Q6945721": {
+    "label": "Dalda",
+    "description": "village in Tatvan, Bitlis, southeastern Turkey",
+    "groups": [
+     "vanaspati-margarine"
+    ]
+   },
+   "Q6961220": {
+    "label": "Namak",
+    "description": "1996 film by Kawal Sharma",
+    "groups": [
+     "salt"
+    ]
+   },
+   "Q7396527": {
+    "label": "Sabzi",
+    "description": "family name",
+    "groups": [
+     "fresh-vegetables"
+    ]
+   },
+   "Q7687826": {
+    "label": "Tata Salt",
+    "description": "Indian brand of salt",
+    "groups": [
+     "salt"
+    ]
+   },
+   "Q7811452": {
+    "label": "Tobacco",
+    "description": "American electronic musician",
+    "groups": [
+     "tobacco-products"
+    ]
+   },
+   "Q7883885": {
+    "label": "Underwear",
+    "description": "debut album by Swedish pianist Bobo Stenson recorded in 1971",
+    "groups": [
+     "innerwear-socks"
+    ]
+   },
+   "Q7907941": {
+    "label": "Vaccine",
+    "description": "scientific journal",
+    "groups": [
+     "vaccines-biologics"
+    ]
+   },
+   "Q10348999": {
+    "label": "Petrol",
+    "description": "2005 debut studio album by Monoral",
+    "groups": [
+     "petrol-diesel"
+    ]
+   },
+   "Q11066463": {
+    "label": "PVC",
+    "description": "Norwegian musical group",
+    "groups": [
+     "pvc-pipes"
+    ]
+   },
+   "Q11673344": {
+    "label": "hair oil",
+    "description": "Additive for human hair",
+    "groups": [
+     "shampoo-haircare"
+    ]
+   },
+   "Q12434631": {
+    "label": "Dhoop",
+    "description": "2003 film",
+    "groups": [
+     "incense-pooja"
+    ]
+   },
+   "Q12476007": {
+    "label": "Besan",
+    "description": "village in Klungkung Regency, Bali, Indonesia",
+    "groups": [
+     "atta-flour"
+    ]
+   },
+   "Q13553585": {
+    "label": "Gold",
+    "description": "family name",
+    "groups": [
+     "gold-jewellery"
+    ]
+   },
+   "Q13557324": {
+    "label": "Rice",
+    "description": "family name",
+    "groups": [
+     "rice"
+    ]
+   },
+   "Q14535469": {
+    "label": "Camera",
+    "description": "genus of wasp",
+    "groups": [
+     "cameras-cctv"
+    ]
+   },
+   "Q14566073": {
+    "label": "mutton",
+    "description": "meat of an adult sheep",
+    "groups": [
+     "mutton-meat"
+    ]
+   },
+   "Q15622268": {
+    "label": "Pulses",
+    "description": "album by Karmin",
+    "groups": [
+     "pulses-dal"
+    ]
+   },
+   "Q15750667": {
+    "label": "Pharmaceuticals",
+    "description": "journal",
+    "groups": [
+     "medicines"
+    ]
+   },
+   "Q15885810": {
+    "label": "Tea",
+    "description": "female given name",
+    "groups": [
+     "tea"
+    ]
+   },
+   "Q16278686": {
+    "label": "Maggi",
+    "description": "family name",
+    "groups": [
+     "noodles-pasta"
+    ]
+   },
+   "Q16408637": {
+    "label": "Cookies",
+    "description": "Estonian musical group",
+    "groups": [
+     "biscuits-cookies"
+    ]
+   },
+   "Q16429679": {
+    "label": "Valves",
+    "description": "male given name",
+    "groups": [
+     "taps-bath-fittings"
+    ]
+   },
+   "Q16851294": {
+    "label": "Jewellery",
+    "description": "album by Micachu",
+    "groups": [
+     "gold-jewellery"
+    ]
+   },
+   "Q16870283": {
+    "label": "Gravel",
+    "description": "family name",
+    "groups": [
+     "sand-aggregates"
+    ]
+   },
+   "Q16871155": {
+    "label": "Jeans",
+    "description": "family name",
+    "groups": [
+     "shirts-trousers-jeans"
+    ]
+   },
+   "Q16881206": {
+    "label": "Pickles",
+    "description": "family name",
+    "groups": [
+     "sauces-pickles-jams"
+    ]
+   },
+   "Q16884868": {
+    "label": "Toy",
+    "description": "family name",
+    "groups": [
+     "toys"
+    ]
+   },
+   "Q16941740": {
+    "label": "Face Cream",
+    "description": "musical group of Argentina",
+    "groups": [
+     "skin-care-cosmetics"
+    ]
+   },
+   "Q16988960": {
+    "label": "Cycle",
+    "description": "2014 studio album by Bucketheadland",
+    "groups": [
+     "bicycles"
+    ]
+   },
+   "Q17995682": {
+    "label": "Sockets",
+    "description": "",
+    "groups": [
+     "switches-mcb"
+    ]
+   },
+   "Q18163867": {
+    "label": "SmartPhones",
+    "description": "2014 single by Trey Songz",
+    "groups": [
+     "smartphones"
+    ]
+   },
+   "Q18324538": {
+    "label": "Carton",
+    "description": "family name",
+    "groups": [
+     "paper-packaging"
+    ]
+   },
+   "Q18331020": {
+    "label": "Honey",
+    "description": "family name",
+    "groups": [
+     "honey"
+    ]
+   },
+   "Q18611962": {
+    "label": "T-shirts",
+    "description": "23rd strip of the webcomic xkcd",
+    "groups": [
+     "t-shirts-knitwear"
+    ]
+   },
+   "Q18612614": {
+    "label": "Floor Tiles",
+    "description": "245th strip of the webcomic xkcd",
+    "groups": [
+     "tiles-sanitaryware"
+    ]
+   },
+   "Q18614887": {
+    "label": "Plastic Bags",
+    "description": "990th strip of the webcomic xkcd",
+    "groups": [
+     "plastic-packaging"
+    ]
+   },
+   "Q18615401": {
+    "label": "Smartwatches",
+    "description": "1372nd strip of the webcomic xkcd",
+    "groups": [
+     "smartwatches-wearables"
+    ]
+   },
+   "Q18615458": {
+    "label": "Watches",
+    "description": "1420th strip of the webcomic xkcd",
+    "groups": [
+     "watches-clocks"
+    ]
+   },
+   "Q20000576": {
+    "label": "Maida",
+    "description": "female given name",
+    "groups": [
+     "atta-flour"
+    ]
+   },
+   "Q20195908": {
+    "label": "Cakes",
+    "description": "painting by Wayne Thiebaud",
+    "groups": [
+     "bread-bakery"
+    ]
+   },
+   "Q20825828": {
+    "label": "knitwear",
+    "description": "fashion category of clothing produced by hand or machine knitting",
+    "groups": [
+     "t-shirts-knitwear"
+    ]
+   },
+   "Q21045124": {
+    "label": "dry fruit",
+    "description": "pericarp dry at maturity",
+    "groups": [
+     "dry-fruits-nuts"
+    ]
+   },
+   "Q21513187": {
+    "label": "Sand",
+    "description": "family name",
+    "groups": [
+     "sand-aggregates"
+    ]
+   },
+   "Q22262072": {
+    "label": "Spirits",
+    "description": "2010 video game developed by Spaces of Play",
+    "groups": [
+     "spirits-liquor"
+    ]
+   },
+   "Q23044244": {
+    "label": "processed meat",
+    "description": "meat which has been modified in order either to improve its taste or to extend its shelf life",
+    "groups": [
+     "chicken-meat"
+    ]
+   },
+   "Q23304769": {
+    "label": "Curd",
+    "description": "male given name",
+    "groups": [
+     "curd-yogurt"
+    ]
+   },
+   "Q23808610": {
+    "label": "buffalo meat",
+    "description": "flesh from Bubalus bubalis",
+    "groups": [
+     "mutton-meat"
+    ]
+   },
+   "Q25056413": {
+    "label": "Battery",
+    "description": "American musical group",
+    "groups": [
+     "batteries"
+    ]
+   },
+   "Q25114513": {
+    "label": "Bru",
+    "description": "family name",
+    "groups": [
+     "coffee"
+    ]
+   },
+   "Q25301108": {
+    "label": "Tubes",
+    "description": "village in South Manokwari Regency, West Papua, Indonesia",
+    "groups": [
+     "tyres"
+    ]
+   },
+   "Q25452112": {
+    "label": "Generators",
+    "description": "Finnish band",
+    "groups": [
+     "electric-motors-generators"
+    ]
+   },
+   "Q25641002": {
+    "label": "Daal",
+    "description": "hamlet in Voeren, Belgium",
+    "groups": [
+     "pulses-dal"
+    ]
+   },
+   "Q26327900": {
+    "label": "Pesticides",
+    "description": "chapter published in 1977",
+    "groups": [
+     "pesticides-repellents"
+    ]
+   },
+   "Q26934461": {
+    "label": "Wire",
+    "description": "instant messaging client",
+    "groups": [
+     "wires-cables"
+    ]
+   },
+   "Q27725508": {
+    "label": "Vaccines",
+    "description": "scientific journal",
+    "groups": [
+     "vaccines-biologics"
+    ]
+   },
+   "Q27726498": {
+    "label": "Diagnostics",
+    "description": "journal",
+    "groups": [
+     "medical-devices"
+    ]
+   },
+   "Q27726946": {
+    "label": "Medicines",
+    "description": "scientific journal published by MDPI",
+    "groups": [
+     "medicines"
+    ]
+   },
+   "Q27727031": {
+    "label": "Ayurvedic",
+    "description": "journal",
+    "groups": [
+     "ayurvedic-herbal"
+    ]
+   },
+   "Q27866035": {
+    "label": "Spectacles",
+    "description": "pair of smartglasses developed and manufactured by Snap Inc.",
+    "groups": [
+     "spectacles-optical"
+    ]
+   },
+   "Q28518314": {
+    "label": "Yarn",
+    "description": "JavaScript package manager",
+    "groups": [
+     "yarn-thread"
+    ]
+   },
+   "Q29653225": {
+    "label": "Salt",
+    "description": "family name",
+    "groups": [
+     "salt"
+    ]
+   },
+   "Q30250614": {
+    "label": "Dal",
+    "description": "family name",
+    "groups": [
+     "pulses-dal"
+    ]
+   },
+   "Q34524935": {
+    "label": "Water pumps",
+    "description": "scientific article published on 01 July 2002",
+    "groups": [
+     "pumps-motors"
+    ]
+   },
+   "Q37049374": {
+    "label": "Trucks",
+    "description": "family name",
+    "groups": [
+     "trucks-buses"
+    ]
+   },
+   "Q37071431": {
+    "label": "Pork",
+    "description": "family name",
+    "groups": [
+     "mutton-meat"
+    ]
+   },
+   "Q37238222": {
+    "label": "Timber",
+    "description": "family name",
+    "groups": [
+     "timber"
+    ]
+   },
+   "Q37294472": {
+    "label": "Ghee",
+    "description": "family name",
+    "groups": [
+     "butter-ghee-cheese"
+    ]
+   },
+   "Q37450699": {
+    "label": "Locks",
+    "description": "family name",
+    "groups": [
+     "locks-hardware"
+    ]
+   },
+   "Q37459892": {
+    "label": "Socks",
+    "description": "family name",
+    "groups": [
+     "innerwear-socks"
+    ]
+   },
+   "Q37469374": {
+    "label": "Drinks",
+    "description": "family name",
+    "groups": [
+     "fruit-juices"
+    ]
+   },
+   "Q37472851": {
+    "label": "Phal",
+    "description": "family name",
+    "groups": [
+     "fresh-fruits"
+    ]
+   },
+   "Q37472897": {
+    "label": "Tyre",
+    "description": "family name",
+    "groups": [
+     "tyres"
+    ]
+   },
+   "Q37473760": {
+    "label": "Soap",
+    "description": "family name",
+    "groups": [
+     "soaps"
+    ]
+   },
+   "Q37483081": {
+    "label": "Fridge",
+    "description": "family name",
+    "groups": [
+     "refrigerators"
+    ]
+   },
+   "Q37492867": {
+    "label": "Cables",
+    "description": "family name",
+    "groups": [
+     "wires-cables"
+    ]
+   },
+   "Q37500178": {
+    "label": "Shirts",
+    "description": "family name",
+    "groups": [
+     "shirts-trousers-jeans"
+    ]
+   },
+   "Q37500225": {
+    "label": "Foil",
+    "description": "family name",
+    "groups": [
+     "aluminium-products"
+    ]
+   },
+   "Q37504207": {
+    "label": "Kettles",
+    "description": "family name",
+    "groups": [
+     "kitchen-electric-appliances"
+    ]
+   },
+   "Q37537637": {
+    "label": "Bricks",
+    "description": "family name",
+    "groups": [
+     "bricks-blocks"
+    ]
+   },
+   "Q37571892": {
+    "label": "Kingfisher",
+    "description": "family name",
+    "groups": [
+     "beer"
+    ]
+   },
+   "Q37575878": {
+    "label": "Oats",
+    "description": "family name",
+    "groups": [
+     "breakfast-cereals"
+    ]
+   },
+   "Q43079469": {
+    "label": "Ultratech",
+    "description": "international technology company based in San Jose, California",
+    "groups": [
+     "cement"
+    ]
+   },
+   "Q47505958": {
+    "label": "Accessories",
+    "description": "1983 fiction film directed by Inna Tumanyan",
+    "groups": [
+     "auto-parts"
+    ]
+   },
+   "Q48780201": {
+    "label": "Chai",
+    "description": "Japanese musical group; rock band",
+    "groups": [
+     "tea"
+    ]
+   },
+   "Q50806893": {
+    "label": "Lubricants",
+    "description": "Academic journal published by MDPI AG , covering the subjects: Science",
+    "groups": [
+     "lubricants"
+    ]
+   },
+   "Q50806987": {
+    "label": "Coatings",
+    "description": "Academic journal published by MDPI AG , covering the subjects: Technology: Engineering (General). Civil engineering (General)",
+    "groups": [
+     "paints"
+    ]
+   },
+   "Q50808407": {
+    "label": "Computers",
+    "description": "Academic journal published by MDPI AG , covering the subjects: Science: Mathematics: Instruments and machines: Electronic computers. Computer science",
+    "groups": [
+     "laptops-computers"
+    ]
+   },
+   "Q50816784": {
+    "label": "Batteries",
+    "description": "academic journal published by MDPI AG , covering the subjects: Technology: Electrical engineering. Electronics. Nuclear engineering: Production of electric energy or power. Powerplants. Central stations | Technology: Chemical technology: I",
+    "groups": [
+     "batteries"
+    ]
+   },
+   "Q51159494": {
+    "label": "Tissues",
+    "description": "episode of Everybody Loves Raymond (S6 E13)",
+    "groups": [
+     "diapers-sanitary"
+    ]
+   },
+   "Q51506993": {
+    "label": "Mosquito repellents",
+    "description": "Boston, MA: Massachusetts Dept. of Public Health, [1992]",
+    "groups": [
+     "pesticides-repellents"
+    ]
+   },
+   "Q57581913": {
+    "label": "Sections",
+    "description": "sculpture by Menashe Kadishman",
+    "groups": [
+     "steel-sheets-sections"
+    ]
+   },
+   "Q59503538": {
+    "label": "Tablets",
+    "description": "painting by Charles Gagnon",
+    "groups": [
+     "laptops-computers"
+    ]
+   },
+   "Q60332061": {
+    "label": "Rugs",
+    "description": "painting by Nikola Marinov",
+    "groups": [
+     "carpets-rugs"
+    ]
+   },
+   "Q60749309": {
+    "label": "Snacks",
+    "description": "2018 EP by Jax Jones",
+    "groups": [
+     "snacks-namkeen"
+    ]
+   },
+   "Q61392711": {
+    "label": "IceCream",
+    "description": "Estonian musical group",
+    "groups": [
+     "ice-cream"
+    ]
+   },
+   "Q64432014": {
+    "label": "Ceramics",
+    "description": "Academic journal published by MDPI",
+    "groups": [
+     "glassware-crockery"
+    ]
+   },
+   "Q64778875": {
+    "label": "Juice",
+    "description": "unisex given name",
+    "groups": [
+     "fruit-juices"
+    ]
+   },
+   "Q65022024": {
+    "label": "Monitors",
+    "description": "print in the National Gallery of Art (NGA 11105)",
+    "groups": [
+     "computer-peripherals"
+    ]
+   },
+   "Q65228603": {
+    "label": "HARMONIUM",
+    "description": "Album by Yoko Takahashi",
+    "groups": [
+     "musical-instruments"
+    ]
+   },
+   "Q66498579": {
+    "label": "Containers",
+    "description": "1988th strip of the webcomic xkcd",
+    "groups": [
+     "plastic-houseware"
+    ]
+   },
+   "Q66498698": {
+    "label": "Mattresses",
+    "description": "2096th strip of the webcomic xkcd",
+    "groups": [
+     "mattresses"
+    ]
+   },
+   "Q67429143": {
+    "label": "Musical Instruments",
+    "description": "curatorial department of The Metropolitan Museum of Art in New York, USA",
+    "groups": [
+     "musical-instruments"
+    ]
+   },
+   "Q68352220": {
+    "label": "Sandals",
+    "description": "sandals by Salvatore Ferragamo (MET, 1973.282.2)",
+    "groups": [
+     "leather-footwear"
+    ]
+   },
+   "Q68732516": {
+    "label": "Running shoes",
+    "description": "scientific article published on 01 July 1986",
+    "groups": [
+     "sports-shoes"
+    ]
+   },
+   "Q69080073": {
+    "label": "Sealants",
+    "description": "scientific article published on 01 May 1973",
+    "groups": [
+     "adhesives"
+    ]
+   },
+   "Q71019564": {
+    "label": "Compressors",
+    "description": "scientific article published on 01 January 1970",
+    "groups": [
+     "power-tools"
+    ]
+   },
+   "Q72369210": {
+    "label": "Deodorants",
+    "description": "scientific article published on 01 January 1969",
+    "groups": [
+     "perfumes-deodorants"
+    ]
+   },
+   "Q72414877": {
+    "label": "Masala",
+    "description": "family name",
+    "groups": [
+     "spices-masala"
+    ]
+   },
+   "Q75115362": {
+    "label": "Video Games",
+    "description": "vocal track by Lana Del Rey; 2011 studio recording",
+    "groups": [
+     "gaming-consoles"
+    ]
+   },
+   "Q75134895": {
+    "label": "Bisleri",
+    "description": "family name",
+    "groups": [
+     "packaged-water"
+    ]
+   },
+   "Q75400326": {
+    "label": "Chocolates",
+    "description": "print in the National Gallery of Art (NGA 97428)",
+    "groups": [
+     "chocolate-confectionery"
+    ]
+   },
+   "Q76345918": {
+    "label": "Cameras",
+    "description": "print in the National Gallery of Art (NGA 121182)",
+    "groups": [
+     "cameras-cctv"
+    ]
+   },
+   "Q76645688": {
+    "label": "FRUIT JUICES",
+    "description": "scientific article published on 01 September 1963",
+    "groups": [
+     "fruit-juices"
+    ]
+   },
+   "Q79935567": {
+    "label": "Speakers",
+    "description": "photograph by Gilbert and George (British) (1984.170.i)",
+    "groups": [
+     "audio-headphones"
+    ]
+   },
+   "Q79947441": {
+    "label": "Articles",
+    "description": "print by Edward Landon (American, 1911-1984) (1993.249)",
+    "groups": [
+     "silver-jewellery"
+    ]
+   },
+   "Q79999177": {
+    "label": "Bikes",
+    "description": "film",
+    "groups": [
+     "electric-two-wheelers"
+    ]
+   },
+   "Q85019000": {
+    "label": "Steel Rods",
+    "description": "song by Kevin MacLeod",
+    "groups": [
+     "steel-tmt-bars"
+    ]
+   },
+   "Q85338971": {
+    "label": "Pencils",
+    "description": "sculpture in Pilsen",
+    "groups": [
+     "pens-stationery"
+    ]
+   },
+   "Q91805755": {
+    "label": "Electric scooters",
+    "description": "scientific article published on 01 December 2019",
+    "groups": [
+     "electric-two-wheelers"
+    ]
+   },
+   "Q91901792": {
+    "label": "Perfumes",
+    "description": "2019 film directed by Grégory Magne",
+    "groups": [
+     "perfumes-deodorants"
+    ]
+   },
+   "Q96324689": {
+    "label": "Microwaves",
+    "description": "US scientific journal",
+    "groups": [
+     "kitchen-electric-appliances"
+    ]
+   },
+   "Q98669276": {
+    "label": "Kinley",
+    "description": "female given name",
+    "groups": [
+     "packaged-water"
+    ]
+   },
+   "Q100319373": {
+    "label": "Tiles",
+    "description": "2017 video game",
+    "groups": [
+     "tiles-sanitaryware"
+    ]
+   },
+   "Q100347829": {
+    "label": "Slippers",
+    "description": "slippers by E.D. Burt & Co. Fine Shoes (MET, 2009.300.1517a, b)",
+    "groups": [
+     "slippers-sandals"
+    ]
+   },
+   "Q100372239": {
+    "label": "Umbrellas",
+    "description": "",
+    "groups": [
+     "umbrellas-misc"
+    ]
+   },
+   "Q103889187": {
+    "label": "Adhesives",
+    "description": "encyclopedia article",
+    "groups": [
+     "adhesives"
+    ]
+   },
+   "Q103899715": {
+    "label": "A/C",
+    "description": "aircraft wreck imported from Canmore, Nov 2020",
+    "groups": [
+     "air-conditioners"
+    ]
+   },
+   "Q105037662": {
+    "label": "Nuts",
+    "description": "2021 video game",
+    "groups": [
+     "dry-fruits-nuts"
+    ]
+   },
+   "Q106468799": {
+    "label": "Vegetables",
+    "description": "2021 studio album by Lina Allemano Four",
+    "groups": [
+     "fresh-vegetables"
+    ]
+   },
+   "Q106565908": {
+    "label": "Leather shoes",
+    "description": "artwork by Aziz Islamaj",
+    "groups": [
+     "leather-footwear"
+    ]
+   },
+   "Q106928594": {
+    "label": "Butter",
+    "description": "vocal track by BTS; 2021 studio recording",
+    "groups": [
+     "butter-ghee-cheese"
+    ]
+   },
+   "Q107380531": {
+    "label": "packaging",
+    "description": "Python library",
+    "groups": [
+     "plastic-packaging"
+    ]
+   },
+   "Q107420994": {
+    "label": "paper packaging",
+    "description": "",
+    "groups": [
+     "paper-packaging"
+    ]
+   },
+   "Q108208571": {
+    "label": "SUVs",
+    "description": "2021 single by Jack Harlow and Pooh Shiesty",
+    "groups": [
+     "cars"
+    ]
+   },
+   "Q108911640": {
+    "label": "wooden door",
+    "description": "door made of wood",
+    "groups": [
+     "doors-windows-wood"
+    ]
+   },
+   "Q110014643": {
+    "label": "Utensils",
+    "description": "drawing by Gangaram Chintaman Tambat",
+    "groups": [
+     "cookware-utensils"
+    ]
+   },
+   "Q110262493": {
+    "label": "Bicycles",
+    "description": "Stack Exchange site for people who build and repair bicycles, people who train cycling, or commute on bicycles",
+    "groups": [
+     "bicycles"
+    ]
+   },
+   "Q110933401": {
+    "label": "Cigarettes",
+    "description": "2022 single by Juice Wrld",
+    "groups": [
+     "tobacco-products"
+    ]
+   },
+   "Q112879390": {
+    "label": "Ayurvedic medicine",
+    "description": "Traditional medicines of Ayurveda",
+    "groups": [
+     "ayurvedic-herbal"
+    ]
+   },
+   "Q114527313": {
+    "label": "Motorcycles",
+    "description": "episode of Modern Marvels (S6 E43)",
+    "groups": [
+     "motorcycles"
+    ]
+   },
+   "Q114541489": {
+    "label": "Buses",
+    "description": "episode of Modern Marvels (S7 E19)",
+    "groups": [
+     "trucks-buses"
+    ]
+   },
+   "Q115173467": {
+    "label": "Auto Parts",
+    "description": "Series of murals depicting car parts on the wall of Roper's Auto Repair in Dorchester",
+    "groups": [
+     "auto-parts"
+    ]
+   },
+   "Q117755338": {
+    "label": "Water purifier",
+    "description": "US patent 11401176",
+    "groups": [
+     "water-purifiers"
+    ]
+   },
+   "Q117836202": {
+    "label": "Front Load",
+    "description": "2015 single by Arca",
+    "groups": [
+     "washing-machines"
+    ]
+   },
+   "Q122850435": {
+    "label": "SPICES",
+    "description": "learning objectives of Scouting organisations",
+    "groups": [
+     "spices-masala"
+    ]
+   },
+   "Q123021044": {
+    "label": "Notebooks",
+    "description": "written work by Simone Weil",
+    "groups": [
+     "notebooks-paper"
+    ]
+   },
+   "Q123190457": {
+    "label": "Sewing Machines",
+    "description": "superseded SIC industry classification",
+    "groups": [
+     "sewing-machines"
+    ]
+   },
+   "Q123308896": {
+    "label": "Farm Machinery",
+    "description": "superseded SIC industry classification",
+    "groups": [
+     "tractors-farm-machinery"
+    ]
+   },
+   "Q123449297": {
+    "label": "Eggs",
+    "description": "family name",
+    "groups": [
+     "eggs"
+    ]
+   },
+   "Q126078397": {
+    "label": "Lenses",
+    "description": "episode of Peppa Pig (S8 E12)",
+    "groups": [
+     "spectacles-optical"
+    ]
+   },
+   "Q130341536": {
+    "label": "Blocks",
+    "description": "instrumental track by C418; 2013 studio recording",
+    "groups": [
+     "bricks-blocks"
+    ]
+   },
+   "Q131108714": {
+    "label": "Diapers",
+    "description": "episode of Rock Paper Scissors (S1 E35)",
+    "groups": [
+     "diapers-sanitary"
+    ]
+   },
+   "Q131171907": {
+    "label": "TAPS",
+    "description": "science fiction APA",
+    "groups": [
+     "taps-bath-fittings"
+    ]
+   },
+   "Q131345170": {
+    "label": "Dry fruits",
+    "description": "group of fruits with a hard, dry pericarp",
+    "groups": [
+     "dry-fruits-nuts"
+    ]
+   },
+   "Q131631913": {
+    "label": "Medical devices",
+    "description": "US patent 11439494",
+    "groups": [
+     "medical-devices"
+    ]
+   },
+   "Q133270058": {
+    "label": "CCTV",
+    "description": "2023 EP by Ari Abdul",
+    "groups": [
+     "cameras-cctv"
+    ]
+   },
+   "Q136348702": {
+    "label": "Irons",
+    "description": "community in Lake County, Michigan",
+    "groups": [
+     "kitchen-electric-appliances"
+    ]
+   },
+   "Q137592170": {
+    "label": "Sauces",
+    "description": "town in Toluca municipality, State of Mexico, Mexico",
+    "groups": [
+     "sauces-pickles-jams"
+    ]
+   },
+   "Q139495804": {
+    "label": "Solar Panels",
+    "description": "Renewable energy information service",
+    "groups": [
+     "solar-panels"
+    ]
+   },
+   "Q141709091": {
+    "label": "fertiliser",
+    "description": "conjugation table for French verb",
+    "groups": [
+     "fertilizers"
+    ]
+   },
+   "Q142091518": {
+    "label": "Fruits",
+    "description": "painting by Paul Cézanne (1839–1906)",
+    "groups": [
+     "fresh-fruits"
+    ]
+   },
+   "Q142543445": {
+    "label": "Biscuits",
+    "description": "painting by David Petrovich Shterenberg",
+    "groups": [
+     "biscuits-cookies"
+    ]
+   },
+   "Q142955546": {
+    "label": "Fresh Vegetables",
+    "description": "episode of Oishinbo",
+    "groups": [
+     "fresh-vegetables"
+    ]
+   }
+  }
+ }
+}
