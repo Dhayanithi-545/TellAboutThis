@@ -32,7 +32,7 @@ const { records, caption, showStage = false } = Astro.props;
             ) : r.formula ? (
               <span>Calculated: <code>{r.formula}</code></span>
             ) : (
-              <span class="muted">No public source found</span>
+              <span class="muted">{r.label === 'illustrative' ? 'Editorial assumption (see notes)' : 'No public source found'}</span>
             )}
             {r.source && <span class="muted small"> · {r.source.publisher}{r.source.year ? `, ${r.source.year}` : ''} · {domainOf(r.source.url)}</span>}
             {r.quote && <blockquote class="small">“{r.quote}”</blockquote>}

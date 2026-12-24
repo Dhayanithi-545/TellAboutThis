@@ -1,0 +1,63 @@
+---
+import Base from '../../layouts/Base.astro';
+import { allFigures, rawIndustries, snapshots, taxRows } from '../../lib/data';
+import { OBJECTS } from '../../content/catalog';
+import { domainOf } from '../../lib/format';
+import { url } from '../../lib/url';
+
+type Src = { title: string; publisher: string; url: string; year?: unknown; uses: Set<string>; labels: Set<string> };
+const map = new Map<string, Src>();
+const add = (s: { title?: unknown; publisher?: unknown; url?: unknown; year?: unknown } | null | undefined, use: string, label: string) => {
+  if (!s || typeof s.url !== 'string') return;
+  const k = s.url;
+  if (!map.has(k)) map.set(k, { title: String(s.title ?? s.url), publisher: String(s.publisher ?? domainOf(s.url)), url: s.url, year: s.year, uses: new Set(), labels: new Set() });
+  map.get(k)!.uses.add(use);
+  map.get(k)!.labels.add(label);
+};
+for (const f of allFigures()) add(f.source, OBJECTS.find((o) => o.slug === f.object)?.name ?? f.object, f.label);
+for (const g of rawIndustries()) {
+  for (const v of Object.values(g.stages ?? {})) add((v as { source?: never }).source, 'Industry baselines', 'calculated');
+  for (const v of Object.values(g.margins ?? {})) add((v as { source?: never }).source, 'Industry baselines', 'calculated');
+  add((g.carbon as { source?: never } | undefined)?.source, 'Industry carbon factors', 'calculated');
+}
+for (const t of taxRows()) add(t.source, 'GST rules', t.label ?? 'verified');
+const list = [...map.values()].sort((a, b) => a.publisher.localeCompare(b.publisher) || a.title.localeCompare(b.title));
+const snaps = [
+  { s: snapshots.fx, use: 'Currency switcher and simulator FX default (live in the browser, snapshot fallback)' },
+  { s: snapshots.worldbank, use: 'Inflation panel (live in the browser, snapshot fallback)' },
+  { s: snapshots.commodities, use: 'Commodity charts and simulator defaults (weekly refresh)' },
+];
+---
+<Base title="Sources" description="Every source behind the figures on Tell About This, with licences and where each is used.">
+  <section class="wrap section first">
+    <p class="eyebrow">Sources</p>
+    <h1 class="h">Where every number comes from</h1>
+    <p class="lede">{list.length} sources across {allFigures().length} curated figures, the industry baselines and the live data feeds. Each figure on an object page links to its exact source, quote and access date.</p>
+  </section>
+  <section class="wrap section">
+    <h2>Live and scheduled data</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Feed</th><th>Licence / terms</th><th>Snapshot</th><th>Used for</th></tr></thead>
+      <tbody>
+        {snaps.map(({ s, use }) => <tr><td><a href={s.source_url} rel="noopener">{s.source}</a></td><td>{s.licence}</td><td class="mono small">{s.snapshot_date}</td><td>{use}</td></tr>)}
+        <tr><td><a href="https://world.openfoodfacts.org/" rel="noopener">Open Food Facts</a></td><td>ODbL 1.0 (database). Queried live, not stored in our dataset</td><td class="mono small">live</td><td>Packaged-food facts in the explorer</td></tr>
+        <tr><td><a href="https://www.wikidata.org/" rel="noopener">Wikidata</a></td><td>CC0</td><td class="mono small">live</td><td>Product facts (maker, mass, battery) in the explorer</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+  <section class="wrap section">
+    <h2>Research and statistical sources</h2>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Source</th><th>Publisher</th><th>Used in</th><th>Labels</th></tr></thead>
+      <tbody>
+        {list.map((s) => <tr><td><a href={s.url} rel="noopener">{s.title}</a>{s.year ? <span class="muted small"> · {String(s.year)}</span> : null}</td><td>{s.publisher}</td><td class="small">{[...s.uses].join(', ')}</td><td class="small mono">{[...s.labels].join(', ')}</td></tr>)}
+      </tbody>
+    </table></div>
+    <p class="small muted">Licences: World Bank data CC BY 4.0; Our World in Data CC BY 4.0 (Poore and Nemecek 2018); IEA Global EV Outlook 2026 CC BY 4.0; MoSPI material reproducible with acknowledgement (GIGW policy); US BEA and US EPA data are US government works; Indian government notifications are public legal texts. Third-party research and news figures are quoted briefly with attribution. See <a href={url('methodology')}>methodology</a>.</p>
+  </section>
+</Base>
+<style>
+  .first { border-top: 0; }
+  .h { font-size: var(--step-3); }
+  td { overflow-wrap: anywhere; }
+</style>

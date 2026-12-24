@@ -15,12 +15,12 @@ export interface Resolution {
 }
 
 export const ARCHETYPE_DEFAULT_GROUP: Record<string, string> = {
-  'packaged-food': 'packaged-foods-snacks',
-  'beverage-commodity': 'soft-drinks-beverages',
-  'apparel-footwear': 'apparel',
-  'consumer-electronics': 'consumer-electronics',
-  vehicle: 'motor-vehicles',
-  'household-durable': 'household-appliances',
+  'packaged-food': 'snacks-namkeen',
+  'beverage-commodity': 'soft-drinks',
+  'apparel-footwear': 'shirts-trousers-jeans',
+  'consumer-electronics': 'televisions',
+  vehicle: 'cars',
+  'household-durable': 'kitchen-electric-appliances',
 };
 
 export const norm = (s: string) =>

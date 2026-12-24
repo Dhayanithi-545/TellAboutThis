@@ -1,0 +1,70 @@
+---
+import Base from '../../layouts/Base.astro';
+import LabelBadge from '../../components/LabelBadge.astro';
+import { LABELS, LABEL_TEXT } from '../../lib/labels';
+import { url } from '../../lib/url';
+---
+<Base title="Methodology" description="How Tell About This labels, calculates and sources every figure.">
+  <article class="narrow section first prose">
+    <p class="eyebrow">Methodology</p>
+    <h1 class="h">How we know what we know</h1>
+    <p class="lede">Most of a product’s cost structure is private. Our job is to show what is public, calculate what can be calculated, and say clearly what nobody knows.</p>
+
+    <h2 id="labels">Four labels, always visible</h2>
+    <dl class="labels">
+      {LABELS.map((l) => <div><dt><LabelBadge label={l} /> <span class="muted small">drawn as {LABEL_TEXT[l].pattern}</span></dt><dd>{LABEL_TEXT[l].definition}</dd></div>)}
+    </dl>
+    <p>Labels are never carried by colour alone: every bar has a pattern and every badge has text. A separate <strong>confidence</strong> level (high, medium, low) reflects agreement between sources, closeness of scope and age. A verified figure can still have low confidence, for example a company’s own claim about its farmers’ share.</p>
+    <p>Every figure records its value or range, unit, currency, label, confidence, source (title, publisher, URL), the exact quote or table locator, access date, checked date and notes. The build fails if a record is missing these (see <code>scripts/validate-data.mjs</code>). Derived figures carry their formula instead of a quote.</p>
+
+    <h2 id="layers">Three layers, best first</h2>
+    <ol>
+      <li><strong>Curated dossier.</strong> Hand-checked ledgers in <code>data/ledger/</code>. A figure is Verified only if we opened the page and recorded the quote. Anything seen only in a search snippet was downgraded to Illustrative or Unavailable.</li>
+      <li><strong>Product data.</strong> Facts about the exact product from Open Food Facts (ingredients, net weight) and Wikidata (maker, mass, battery), plus optional page-verified facts and live prices from our AI gateway. AI output is always labelled “AI guess, not verified” and Illustrative unless a real source confirms it.</li>
+      <li><strong>Industry average.</strong> How the product’s whole industry spends money, from India’s Supply and Use Tables (MoSPI 2022-23 and 2023-24) and US BEA input-output and margin tables (2017), with US EPA USEEIO emission factors. Always labelled “industry average, not this exact product”.</li>
+    </ol>
+    <p>Each stage of a breakdown takes the best available layer, and the page says how many stages came from each, for example “6 stages from our curated dossier, 3 unavailable”.</p>
+
+    <h2 id="formulas">Formulas</h2>
+    <h3>Tax share of a price</h3>
+    <p class="formula mono">GST share = rate ÷ (100 + rate). At 5% GST: 5 ÷ 105 = 4.76% of the price.</p>
+    <h3>Industry baseline to consumer price</h3>
+    <p class="formula mono">stage share = (stage % of producer output) × (producer share of pre-tax shelf price) × 100 ÷ (100 + GST)</p>
+    <p>The producer share comes from US household (PCE) margin shares where available, otherwise BEA margins or India’s trade-and-transport margins. Labour, energy and other inputs are shown under manufacturing; operating surplus (profit, depreciation, brand) under brand. Wholesale and retail margins carry a ±20% range because they vary by channel and country.</p>
+    <h3>Commodity cost of a packaged food</h3>
+    <p class="formula mono">Σ (ingredient % × net weight × world price per kg)</p>
+    <p>Only ingredients with a free monthly world price (World Bank Pink Sheet) are counted. If any percentage is Open Food Facts’ estimate rather than the label, the result is Illustrative.</p>
+    <h3>Price-driver simulator</h3>
+    <p class="formula mono">Δretail% ≈ Σ ( cost share × Δinput% × pass-through ); new price = pre-tax price × (1 + Δretail%) × (1 + GST)</p>
+    <p>Cost shares keep the label of the breakdown they come from. Pass-through defaults to 100% and is widened by ±25% to reflect uncertainty, so the output is always a range, always labelled Illustrative. Defaults come from real data: the 12-month change of the relevant Pink Sheet commodity, USD/INR over 12 months, and crude oil as a labelled proxy for fuel and freight.</p>
+
+    <h2 id="freshness">Freshness</h2>
+    <p>Prices and taxes are checked against a 12-month window, life-cycle figures against 36 months. Exchange rates and inflation are fetched live in your browser from Frankfurter and the World Bank; if that fails, the page uses the dated snapshot and says so. Commodity snapshots refresh weekly via a scheduled GitHub Action. The <a href={url('changelog')}>changelog</a> lists every change.</p>
+
+    <h2 id="limits">Limits</h2>
+    <ul>
+      <li>Factory costs, brand margins and retail margins for a single product are almost never public. We show the gap rather than fill it.</li>
+      <li>Industry averages mix many products. A premium brand and a budget brand in the same group can differ widely.</li>
+      <li>US input-output margins and emission factors are used as proxies where India publishes no equivalent; each figure says so.</li>
+      <li>Value-chain splits from campaign or academic studies are single, dated examples, so they are Illustrative.</li>
+      <li>Coverage of Indian products in Open Food Facts and Wikidata is partial.</li>
+    </ul>
+
+    <h2 id="ai">Use of AI</h2>
+    <p>The core site works without AI. When configured, an AI gateway helps identify a product from text or a photo and proposes facts. A fact counts as Verified only when the gateway re-fetched the cited page and found the quote; everything else is labelled “AI guess, not verified”. Photos are resized in your browser, stripped of location data, and sent only for recognition. Free AI tiers may use inputs to improve their services.</p>
+
+    <h2 id="licence">Licences</h2>
+    <p>Code: MIT. Our compiled dataset (ledgers, labels, notes): CC BY 4.0, compatible with World Bank, OWID and IEA data (all CC BY 4.0). Quotes from third-party research are brief, attributed excerpts. Open Food Facts data (ODbL) is queried live and not stored in our dataset.</p>
+  </article>
+</Base>
+<style>
+  .first { border-top: 0; }
+  .h { font-size: var(--step-4); }
+  .prose h2 { font-size: var(--step-2); margin-top: 2.6rem; }
+  .prose h3 { font-size: var(--step-1); margin-top: 1.6rem; font-family: var(--f-text); font-weight: 600; letter-spacing: 0; }
+  .prose li { margin: .5rem 0; max-width: var(--measure); }
+  .labels { display: grid; gap: 1rem; margin: 1.5rem 0; }
+  .labels dt { display: flex; gap: .6rem; align-items: center; flex-wrap: wrap; }
+  .labels dd { margin: .35rem 0 0; color: var(--ink-2); }
+  .formula { background: var(--paper-2); border-left: 3px solid var(--ink); padding: .8rem 1rem; overflow-wrap: anywhere; }
+</style>

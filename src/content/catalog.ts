@@ -195,7 +195,7 @@ export const OBJECTS: ObjectMeta[] = [
     scopeNote: 'Generic café cup. Farmer-share figures are global estimates.',
   },
   {
-    slug: 'milk-india',
+    slug: 'litre-of-milk',
     name: 'Litre of milk',
     kicker: 'A litre of packaged milk in India',
     unit: 'one litre',
@@ -221,7 +221,7 @@ export const OBJECTS: ObjectMeta[] = [
     scopeNote: 'India only. Farmer-share figure is a cooperative\'s own claim.',
   },
   {
-    slug: 'cooking-oil-india',
+    slug: 'cooking-oil',
     name: 'Litre of cooking oil',
     kicker: 'Palm, soybean or sunflower oil in India',
     unit: 'one litre',
@@ -277,7 +277,7 @@ export const ARCHETYPES: ArchetypeMeta[] = [
       { stage: 'brand', name: 'Brand & marketing', what: 'Advertising, trade promotions, profit', why: 'Reported at company level only.' },
       ...commonTail,
     ],
-    closest: ['chocolate-bar', 'cooking-oil-india', 'milk-india'],
+    closest: ['chocolate-bar', 'cooking-oil', 'litre-of-milk'],
     drivers: ['Grain, sugar and vegetable-oil prices', 'Fuel and freight', 'Packaging (plastics follow crude oil)', 'GST changes'],
   },
   {
@@ -291,7 +291,7 @@ export const ARCHETYPES: ArchetypeMeta[] = [
       { stage: 'brand', name: 'Brand & marketing', what: 'Advertising and profit', why: 'Company-level only.' },
       ...commonTail,
     ],
-    closest: ['cup-of-coffee', 'milk-india'],
+    closest: ['cup-of-coffee', 'litre-of-milk'],
     drivers: ['Crop prices', 'Sugar price', 'Aluminium and plastics for packaging', 'Fuel and freight'],
   },
   {

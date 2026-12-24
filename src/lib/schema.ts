@@ -53,7 +53,9 @@ export const FigureSchema = z
       ctx.addIssue({ code: 'custom', message: `${f.id}: a ${f.label} figure needs value, low/high or a bound` });
     }
     const derived = !!(f.formula && f.formula.trim());
-    const exempt = derived || f.label === 'unavailable';
+    // An explicit editorial assumption may stand without an outside source, but only as Illustrative and only if the notes say so.
+    const assumption = f.label === 'illustrative' && /assum/i.test(f.notes);
+    const exempt = derived || f.label === 'unavailable' || assumption;
     if (!f.source && !exempt) {
       ctx.addIssue({ code: 'custom', message: `${f.id}: source (title, publisher, url) is required unless the figure is derived by a formula or unavailable` });
     }

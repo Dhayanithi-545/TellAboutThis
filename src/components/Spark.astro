@@ -1,0 +1,23 @@
+---
+import { scaleLinear } from 'd3-scale';
+import { line, area } from 'd3-shape';
+interface Props { points: { label: string; value: number }[]; w?: number; h?: number; color?: string; title: string }
+const { points, w = 280, h = 80, color = 'var(--ink)', title } = Astro.props;
+const xs = scaleLinear().domain([0, Math.max(1, points.length - 1)]).range([2, w - 2]);
+const vals = points.map((p) => p.value);
+const ys = scaleLinear().domain([Math.min(...vals), Math.max(...vals)]).nice().range([h - 4, 4]);
+const d = line<{ value: number }>().x((_, i) => xs(i)).y((p) => ys(p.value))(points) ?? '';
+const a = area<{ value: number }>().x((_, i) => xs(i)).y0(h).y1((p) => ys(p.value))(points) ?? '';
+const last = points.at(-1)!;
+const first = points[0];
+---
+<svg viewBox={`0 0 ${w} ${h}`} class="spark" role="img" aria-label={`${title}: from ${first?.value} (${first?.label}) to ${last?.value} (${last?.label})`}>
+  <path d={a} fill={color} opacity=".08" />
+  <path d={d} fill="none" stroke={color} stroke-width="1.6" class="spark-line" pathLength="1" />
+  <circle cx={xs(points.length - 1)} cy={ys(last.value)} r="3" fill={color} />
+</svg>
+<style>
+  .spark { width: 100%; height: auto; display: block; overflow: visible; }
+  :global(.js) .spark-line { stroke-dasharray: 1; stroke-dashoffset: 1; animation: draw 1.6s var(--ease) forwards .2s; }
+  @keyframes draw { to { stroke-dashoffset: 0; } }
+</style>

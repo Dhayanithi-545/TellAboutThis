@@ -1,0 +1,29 @@
+---
+import Base from '../../layouts/Base.astro';
+import { CHANGES } from '../../content/changelog';
+import { snapshots } from '../../lib/data';
+import { fmtDate } from '../../lib/format';
+---
+<Base title="Changelog" description="Every change to the dataset and method, with date and reason.">
+  <section class="narrow section first">
+    <p class="eyebrow">Changelog</p>
+    <h1 class="h">What changed, and why</h1>
+    <p class="lede">Numbers go stale: duties are cut, commodity prices swing. Every change to a figure or method is logged here with its reason.</p>
+    <p class="small muted">Latest data snapshots: FX {snapshots.fx.snapshot_date}, inflation {snapshots.worldbank.snapshot_date}, commodities {snapshots.commodities.snapshot_date} ({snapshots.commodities.edition}).</p>
+    <ol class="log">
+      {CHANGES.map((c) => (
+        <li><time class="mono small" datetime={c.date}>{fmtDate(c.date)}</time><span class={`kind kind-${c.kind}`}>{c.kind}</span><p class="what">{c.what}</p><p class="small muted">Why: {c.why}</p></li>
+      ))}
+    </ol>
+    <p class="small">Full history of every file: <a href="https://github.com/Dhayanithi-545/TellAboutThis/commits/main" rel="noopener">commit log on GitHub</a>.</p>
+  </section>
+</Base>
+<style>
+  .first { border-top: 0; }
+  .h { font-size: var(--step-3); }
+  .log { list-style: none; padding: 0; border-left: 2px solid var(--ink); margin: 2rem 0; }
+  .log li { padding: 0 0 1.6rem 1.4rem; position: relative; }
+  .log li::before { content: ''; position: absolute; left: -7px; top: .3rem; width: 12px; height: 12px; border-radius: 50%; background: var(--paper); border: 2px solid var(--ink); }
+  .kind { font: 500 .62rem var(--f-mono); text-transform: uppercase; letter-spacing: .1em; margin-left: .6rem; padding: .2em .45em; border: 1px solid var(--rule); }
+  .what { margin: .3rem 0; font-weight: 500; }
+</style>

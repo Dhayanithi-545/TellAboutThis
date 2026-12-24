@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import Compare from '../../islands/Compare.svelte';
+import { OBJECTS } from '../../content/catalog';
+import { ledgerFor, rawIndustries, gstForGroup } from '../../lib/data';
+import { buildBreakdown, gstFromRecords, type Breakdown } from '../../lib/engine';
+import { anyProfile } from '../../lib/industry';
+import { url } from '../../lib/url';
+
+const slim = (bd: Breakdown) => bd.rows.map((r) => ({ stage: r.stage, name: r.name, low: r.low, high: r.high, mid: r.mid, label: r.label, layer: r.layer }));
+const items = [
+  ...OBJECTS.map((o) => {
+    const rs = ledgerFor(o.slug);
+    const bd = buildBreakdown({ dossier: rs, gst: gstFromRecords(rs) });
+    return { id: o.slug, name: o.name, kind: 'dossier' as const, rows: slim(bd), summary: bd.summary, href: url(`objects/${o.slug}`) };
+  }),
+  ...rawIndustries().map((g) => {
+    const t = gstForGroup(g.id);
+    const bd = buildBreakdown({ industry: anyProfile(g, t?.gst_rate ?? null), gst: t ? { rate: t.gst_rate, label: (t.label ?? 'verified') as 'verified' } : null });
+    return { id: `g:${g.id}`, name: g.name, kind: 'group' as const, rows: slim(bd), summary: bd.summary, href: url(`categories/${g.id}`) };
+  }),
+];
+---
+<Base title="Compare" description="Compare where the money goes in two products, on one scale.">
+  <section class="wrap section first">
+    <p class="eyebrow">Compare</p>
+    <h1 class="h">Two prices, one scale</h1>
+    <p class="lede">Pick two objects or product groups. Each bar is 100% of its price, split by stage, with the evidence label for every slice.</p>
+    <div class="tool"><Compare client:load items={items} defaultA="chocolate-bar" defaultB="cotton-tshirt" /></div>
+  </section>
+</Base>
+<style>
+  .first { border-top: 0; }
+  .h { font-size: var(--step-3); }
+  .tool { margin-top: 2rem; }
+</style>

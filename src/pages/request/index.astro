@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import { ISSUE_REQUEST, ISSUE_CORRECTION, CONTACT_EMAIL } from '../../lib/site';
+---
+<Base title="Request a product" description="Ask for a curated dossier, or send a correction with evidence.">
+  <section class="narrow section first">
+    <p class="eyebrow">Requests &amp; corrections</p>
+    <h1 class="h">Ask for a product, or fix a figure</h1>
+    <p class="lede">Curated dossiers take real research: every figure is opened, quoted and labelled. Tell us what to take apart next.</p>
+    <div class="opts">
+      <div class="card opt"><h2>Request a product</h2><p>Opens a short GitHub form. Say what the product is and where you buy it.</p><a class="btn" href={ISSUE_REQUEST} rel="noopener">Request on GitHub</a></div>
+      <div class="card opt"><h2>Send a correction</h2><p>Every correction needs an evidence link: a page that states the right figure. We log accepted changes in the changelog.</p><a class="btn" href={ISSUE_CORRECTION} rel="noopener">Correct on GitHub</a></div>
+    </div>
+    {CONTACT_EMAIL ? <p>No GitHub account? Email <a href={`mailto:${CONTACT_EMAIL}?subject=Tell%20About%20This`}>{CONTACT_EMAIL}</a>.</p> : <p class="small muted">A GitHub account is needed for the forms. An email contact will be added here when one is configured.</p>}
+    <p class="small muted">We never publish personal details from requests. There are no accounts or tracking on this site.</p>
+  </section>
+</Base>
+<style>
+  .first { border-top: 0; }
+  .h { font-size: var(--step-3); }
+  .opts { display: grid; gap: 1.2rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin: 2rem 0; }
+  .opt { padding: 1.4rem; }
+  .opt h2 { font-size: var(--step-1); }
+</style>

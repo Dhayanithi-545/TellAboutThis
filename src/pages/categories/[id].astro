@@ -7,7 +7,7 @@ import FigureTable from '../../components/FigureTable.astro';
 import FactoryCost from '../../components/FactoryCost.astro';
 import LabelBadge from '../../components/LabelBadge.astro';
 import { rawIndustries, gstForGroup } from '../../lib/data';
-import { toProfile } from '../../lib/industry';
+import { anyProfile } from '../../lib/industry';
 import { buildBreakdown } from '../../lib/engine';
 import { buildDrivers } from '../../lib/objectModel';
 import { seriesForGroup } from '../../lib/explore';
@@ -21,7 +21,7 @@ export function getStaticPaths() {
 }
 const raw = rawIndustries().find((g) => g.id === Astro.params.id)!;
 const tax = gstForGroup(raw.id);
-const profile = toProfile(raw, tax?.gst_rate ?? 0);
+const profile = anyProfile(raw, tax?.gst_rate ?? null);
 const gst = tax ? { rate: tax.gst_rate, label: (tax.label ?? 'verified') as 'verified', source: tax.source.title } : null;
 const bd = buildBreakdown({ industry: profile, gst });
 const s = seriesForGroup(raw.id);

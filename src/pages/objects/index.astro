@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import Glyph from '../../components/Glyph.astro';
+import { OBJECTS, ARCHETYPES } from '../../content/catalog';
+import { ledgerFor } from '../../lib/data';
+import { url } from '../../lib/url';
+---
+<Base title="Objects" description="Curated, source-checked dossiers for everyday objects.">
+  <section class="wrap section first">
+    <p class="eyebrow">Curated dossiers</p>
+    <h1 class="h">Objects</h1>
+    <p class="lede">Each dossier is a hand-checked ledger: a source, a quote and a label for every figure. For anything else, <a href={url('explore')}>explore any product</a> or browse <a href={url('categories')}>product groups</a>.</p>
+    <ul class="list">
+      {OBJECTS.map((o) => (
+        <li style={`--hue:${o.hue}`}>
+          <a href={url(`objects/${o.slug}`)} class="row">
+            <span class="pl"><Glyph name={o.glyph} size={64} /></span>
+            <span class="tx"><span class="nm">{o.name}</span><span class="small muted">{o.kicker} · {ARCHETYPES.find((a) => a.key === o.archetype)?.name}</span></span>
+            <span class="small mono muted ct">{ledgerFor(o.slug).length} figures</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</Base>
+<style>
+  .first { border-top: 0; }
+  .h { font-size: var(--step-4); }
+  .list { list-style: none; padding: 0; margin: 2rem 0 0; border-top: 2px solid var(--ink); }
+  .row { display: grid; grid-template-columns: auto 1fr auto; gap: 1rem; align-items: center; padding: 1rem .2rem; border-bottom: 1px solid var(--rule); text-decoration: none; transition: background .2s, padding .3s var(--ease); }
+  .row:hover { background: var(--paper-2); padding-left: .8rem; color: inherit; }
+  .pl { color: var(--hue); }
+  .tx { display: grid; }
+  .nm { font: 400 var(--step-2)/1.1 var(--f-display); }
+  @media (max-width: 520px) { .ct { display: none; } .row { grid-template-columns: auto 1fr; } }
+</style>

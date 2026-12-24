@@ -157,3 +157,53 @@ export function toProfile(p: RawProfile, gstRate = 0): IndustryProfile {
     records: [...profileShares(p, gstRate), ...(carbon ? [carbon] : [])],
   };
 }
+
+/* ---------- record-format profiles (data/industry/<id>.json with `records`) ---------- */
+export interface RecordProfile {
+  id: string;
+  name: string;
+  parent?: string;
+  keywords?: string[];
+  aliases?: string[];
+  hsn?: string[];
+  disclaimer?: string;
+  notes?: string;
+  records: FigureRecord[];
+}
+
+/**
+ * Re-scale share records built for `assumed_gst_rate` to an actual GST rate:
+ * non-tax shares × (100 + assumed) / (100 + actual); the tax share becomes actual/(100+actual).
+ */
+export function rescaleShares(records: FigureRecord[], actualGst: number | null): FigureRecord[] {
+  return records.map((r) => {
+    if (r.metric !== 'share_of_retail_price' || r.label === 'unavailable') return r;
+    const assumed = typeof r.assumed_gst_rate === 'number' ? (r.assumed_gst_rate as number) : null;
+    if (assumed == null || actualGst == null || assumed === actualGst) return r;
+    if (r.stage === 'taxes') {
+      const s = r1((actualGst / (100 + actualGst)) * 100);
+      return { ...r, value: s, low: s, high: s, assumed_gst_rate: actualGst, notes: `${r.notes} Re-scaled to GST ${actualGst}%.` };
+    }
+    const k = (100 + assumed) / (100 + actualGst);
+    const sc = (x: number | null | undefined) => (typeof x === 'number' ? Math.round(x * k * 1000) / 1000 : x);
+    return { ...r, value: sc(r.value), low: sc(r.low), high: sc(r.high), assumed_gst_rate: actualGst, notes: `${r.notes} Re-scaled from GST ${assumed}% to ${actualGst}%.` };
+  });
+}
+
+export function recordProfile(p: RecordProfile, actualGst: number | null = null): IndustryProfile {
+  return {
+    id: p.id,
+    name: p.name,
+    parent: p.parent,
+    keywords: [...new Set([...(p.keywords ?? []), ...(p.aliases ?? [])].map((k) => k.toLowerCase()))],
+    hsn: p.hsn ?? [],
+    records: rescaleShares(p.records, actualGst),
+  };
+}
+
+/** Any supported profile shape → engine profile. */
+export type AnyProfile = RecordProfile | RawProfile;
+export const isRecordProfile = (p: AnyProfile): p is RecordProfile => Array.isArray((p as RecordProfile).records);
+export function anyProfile(p: AnyProfile, actualGst: number | null): IndustryProfile {
+  return isRecordProfile(p) ? recordProfile(p, actualGst) : toProfile(p as RawProfile, actualGst ?? 0);
+}

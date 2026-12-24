@@ -1,0 +1,11 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/url';
+---
+<Base title="Not found">
+  <section class="narrow section" style="border-top:0">
+    <p class="eyebrow">404 · Unavailable information</p>
+    <h1>This page isn’t in the atlas.</h1>
+    <p class="lede">Like a factory cost, it simply isn’t published. Try <a href={url('explore')}>exploring any product</a> or go <a href={url()}>home</a>.</p>
+  </section>
+</Base>

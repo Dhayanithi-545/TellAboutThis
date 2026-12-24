@@ -3,7 +3,7 @@
   import Waterfall from './Waterfall.svelte';
   import Simulator from './Simulator.svelte';
   import { buildBreakdown, type Breakdown, type ProductShare } from '../lib/engine';
-  import { toProfile, type RawProfile } from '../lib/industry';
+  import { anyProfile, type AnyProfile } from '../lib/industry';
   import { resolveQuery, buildIndex, groupFor, type Resolution } from '../lib/resolve';
   import { identify, facts as getFacts, price as getPrice, resizeImage, detectBarcode, gatewayConfigured, type Identify, type Fact, type PriceRange } from '../lib/gateway';
   import { offSearch, offByBarcode, rawMaterialCost, wikidataLookup, type OffProduct, type RawCost, type WikiFacts } from '../lib/openData';
@@ -49,7 +49,7 @@
   });
 
   const groupIds = $derived(data ? data.groups.map((g) => g.id) : []);
-  const raw = $derived<RawProfile | null>(data && group ? data.groups.find((g) => g.id === group) ?? null : null);
+  const raw = $derived<AnyProfile | null>(data && group ? data.groups.find((g) => g.id === group) ?? null : null);
   const gstRow = $derived(data ? gstFor(data.tax, group) : null);
   const usdInr = $derived($fx.rates.INR ?? 92);
 
@@ -73,7 +73,7 @@
   const bd = $derived.by<Breakdown | null>(() => {
     if (!raw) return null;
     const gst = gstRow ? { rate: gstRow.gst_rate, label: (gstRow.label ?? 'verified') as 'verified', source: gstRow.source.title } : null;
-    return buildBreakdown({ industry: toProfile(raw, gst?.rate ?? 0), productShares, gst });
+    return buildBreakdown({ industry: anyProfile(raw, gst?.rate ?? null), productShares, gst });
   });
 
   const drivers = $derived.by(() => {
@@ -89,7 +89,8 @@
   });
 
   const carbon = $derived.by(() => {
-    const c = raw?.carbon as { value?: number; unit?: string; source?: { title: string; url: string } } | undefined;
+    const rec = raw && 'records' in raw ? raw.records.find((r) => r.metric === 'co2e_per_usd') : null;
+    const c = (rec ? { value: rec.value ?? undefined, unit: rec.unit, source: rec.source ?? undefined } : (raw as { carbon?: unknown } | null)?.carbon) as { value?: number; unit?: string; source?: { title: string; url: string } } | undefined;
     if (!c?.value || !anchor) return null;
     const usdLo = anchor.low / usdInr, usdHi = anchor.high / usdInr;
     return { lo: c.value * usdLo, hi: c.value * usdHi, factor: c.value, unit: c.unit, source: c.source };

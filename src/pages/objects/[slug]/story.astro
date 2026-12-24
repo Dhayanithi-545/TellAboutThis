@@ -1,0 +1,56 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Story from '../../../islands/Story.svelte';
+import FigureTable from '../../../components/FigureTable.astro';
+import { STORIES } from '../../../content/stories';
+import { objectBySlug } from '../../../content/catalog';
+import { ledgerFor } from '../../../lib/data';
+import { buildBreakdown, gstFromRecords } from '../../../lib/engine';
+import { fmtFigure } from '../../../lib/format';
+import { LABEL_TEXT } from '../../../lib/labels';
+import { url } from '../../../lib/url';
+
+export function getStaticPaths() {
+  return STORIES.map((s) => ({ params: { slug: s.slug } }));
+}
+const story = STORIES.find((s) => s.slug === Astro.params.slug)!;
+const meta = objectBySlug(story.slug)!;
+const records = ledgerFor(story.slug);
+const byId = new Map(records.map((r) => [r.id, r]));
+const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const used = new Set<string>();
+const fill = (t: string) => esc(t).replace(/\{\{([a-z0-9-]+)\}\}/g, (_, id: string) => {
+  const r = byId.get(id);
+  if (!r) return '<span class="fig">[unavailable]</span>';
+  used.add(id);
+  return `<a class="fig" href="#fig-${id}">${esc(fmtFigure(r))}<small>${LABEL_TEXT[r.label].short}</small></a>`;
+});
+const bd = buildBreakdown({ dossier: records, gst: gstFromRecords(records) });
+const segs = bd.rows.map((r) => ({ stage: r.stage, name: r.name, mid: r.mid, low: r.low, high: r.high, label: r.label }));
+const steps = story.steps.map((s) => ({ highlight: s.highlight, kicker: s.kicker, title: s.title, html: fill(s.body) }));
+const outro = fill(story.outro);
+const cited = records.filter((r) => used.has(r.id));
+---
+<Base title={story.title} description={story.dek}>
+  <header class="wrap s-head">
+    <p class="eyebrow"><a href={url(`objects/${story.slug}`)}>{meta.name}</a> / Story</p>
+    <h1>{story.title}</h1>
+    <p class="lede">{story.dek}</p>
+    <p class="small muted">Every number below links to its ledger record, with source and label. Scroll slowly.</p>
+  </header>
+  <section class="wrap"><Story client:visible segs={segs} steps={steps} hue={meta.hue} /></section>
+  <section class="wrap section">
+    <p class="lede" set:html={outro} />
+    <p><a class="btn" href={url(`objects/${story.slug}`)}>Open the full dossier →</a></p>
+  </section>
+  <section class="wrap section">
+    <h2>Figures cited in this story</h2>
+    <FigureTable records={cited} caption="Figures cited" showStage />
+  </section>
+</Base>
+<style>
+  .s-head { padding-block: clamp(32px, 7vw, 96px) 2rem; }
+  .s-head h1 { max-width: 16ch; }
+  .lede :global(.fig) { font-family: var(--f-mono); font-size: .9em; }
+  .lede :global(.fig small) { font-size: .6rem; text-transform: uppercase; margin-left: .3em; color: var(--ink-3); }
+</style>

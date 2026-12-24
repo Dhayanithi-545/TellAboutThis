@@ -5,7 +5,7 @@ import type { RawCost } from './openData';
 
 export interface EngineData {
   generated: string;
-  groups: import('./industry').RawProfile[];
+  groups: import('./industry').AnyProfile[];
   tax: TaxRow[];
   docs: import('./resolve').IndexDoc[];
   refs?: Record<string, { value: number; unit: string; label: Label; source: { title: string; url: string }; id: string }>;

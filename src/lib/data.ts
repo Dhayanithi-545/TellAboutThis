@@ -5,7 +5,7 @@
 import type { FigureRecord } from './types';
 import { parseLedger } from './schema';
 import type { IndustryProfile, TaxRow } from './engine';
-import { toProfile, type RawProfile } from './industry';
+import { anyProfile, isRecordProfile, type AnyProfile, type RecordProfile } from './industry';
 import fx from '../../data/snapshots/fx.json';
 import worldbank from '../../data/snapshots/worldbank.json';
 import commodities from '../../data/snapshots/commodities.json';
@@ -28,22 +28,27 @@ export function ledgers(): Map<string, FigureRecord[]> {
 export const ledgerFor = (slug: string): FigureRecord[] => ledgers().get(slug) ?? [];
 export const allFigures = (): FigureRecord[] => [...ledgers().values()].flat();
 
-/** Raw industry profiles from data/industry (index.json is skipped). */
-let _raw: RawProfile[] | null = null;
-export function rawIndustries(): RawProfile[] {
+/** Industry profiles from data/industry (index/category maps without records or stages are skipped). */
+let _raw: AnyProfile[] | null = null;
+export function rawIndustries(): AnyProfile[] {
   if (_raw) return _raw;
-  _raw = Object.entries(industryFiles)
-    .filter(([p]) => !p.endsWith('/index.json'))
-    .map(([, j]) => j as RawProfile)
-    .filter((j) => j && typeof j === 'object' && typeof j.id === 'string' && !!j.stages)
-    .sort((a, b) => a.name.localeCompare(b.name));
+  const out: AnyProfile[] = [];
+  for (const [p, j] of Object.entries(industryFiles)) {
+    const o = j as Record<string, unknown>;
+    if (!o || typeof o !== 'object' || Array.isArray(o) || typeof o.id !== 'string') continue;
+    if (Array.isArray(o.records)) {
+      out.push({ ...(o as unknown as RecordProfile), records: parseLedger(o.records, `${base(p)}.json`) as FigureRecord[] });
+    } else if (o.stages) out.push(o as unknown as AnyProfile);
+  }
+  _raw = out.sort((a, b) => a.name.localeCompare(b.name));
   return _raw;
 }
-/** Engine-ready profiles. GST is applied per profile when a tax rule is known. */
+/** Engine-ready profiles, re-scaled to the group's statutory GST where one is mapped. */
 export function industries(): IndustryProfile[] {
-  return rawIndustries().map((p) => toProfile(p, gstForGroup(p.id)?.gst_rate ?? 0));
+  return rawIndustries().map((p) => anyProfile(p, gstForGroup(p.id)?.gst_rate ?? null));
 }
 export const industryById = (id: string) => industries().find((p) => p.id === id) ?? null;
+export { isRecordProfile };
 
 let _tax: TaxRow[] | null = null;
 export function taxRows(): TaxRow[] {
