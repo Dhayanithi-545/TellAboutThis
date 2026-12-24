@@ -1,0 +1,12 @@
+# Excerpts from apple-iphone17-per (keyword context only; full text not redistributed)
+## "55 kg CO2e"
+256GB          55 kg CO2e                                                     savings based on various pallet configurations: Andorra, Canada, Cyprus, Greece, Italy, Portugal, South Korea, Spain,
+
+## "61 kg CO2e"
+512GB          61 kg CO2e                                                     Switzerland, U.S. 
+
+## "life cycle assessment"
+Greenhouse gas emissions were calculated using a life cycle assessment     1 Product recycled or renewable content is the mass of certified recycled material relative to the overall mass of the device,
+We model different configurations of our products to show the potential    4 Greenhouse gas emissions were calculated using a life cycle assessment methodology in accordance with ISO 14040,
+range of carbon emissions. There is inherent uncertainty in modeling          14044, and 14067 standards. The life cycle assessment boundary for this product includes the physical product and all of
+

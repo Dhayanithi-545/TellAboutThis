@@ -35,7 +35,7 @@ export const FigureSchema = z
     currency: nonEmpty('currency (use "none" for non-monetary figures)'),
     label: z.enum(['verified', 'calculated', 'illustrative', 'unavailable']),
     confidence: z.enum(['high', 'medium', 'low']),
-    source: SourceSchema,
+    source: SourceSchema.nullable(),
     quote: z.string(),
     locator: z.string(),
     accessed: isoDate,
@@ -48,13 +48,22 @@ export const FigureSchema = z
   .superRefine((f, ctx) => {
     const hasValue = typeof f.value === 'number';
     const hasRange = typeof f.low === 'number' && typeof f.high === 'number';
-    if (f.label !== 'unavailable' && !hasValue && !hasRange) {
-      ctx.addIssue({ code: 'custom', message: `${f.id}: a ${f.label} figure needs value or low+high` });
+    const hasBound = typeof f.low === 'number' || typeof f.high === 'number';
+    if (f.label !== 'unavailable' && !hasValue && !hasBound) {
+      ctx.addIssue({ code: 'custom', message: `${f.id}: a ${f.label} figure needs value, low/high or a bound` });
+    }
+    const derived = !!(f.formula && f.formula.trim());
+    const exempt = derived || f.label === 'unavailable';
+    if (!f.source && !exempt) {
+      ctx.addIssue({ code: 'custom', message: `${f.id}: source (title, publisher, url) is required unless the figure is derived by a formula or unavailable` });
+    }
+    if (f.label === 'verified' && !f.source) {
+      ctx.addIssue({ code: 'custom', message: `${f.id}: a verified figure must name its source` });
     }
     if (hasRange && (f.low as number) > (f.high as number)) {
       ctx.addIssue({ code: 'custom', message: `${f.id}: low > high` });
     }
-    if (!f.quote.trim() && !f.locator.trim()) {
+    if (!exempt && !f.quote.trim() && !f.locator.trim()) {
       ctx.addIssue({ code: 'custom', message: `${f.id}: quote or locator is required` });
     }
     if (f.label === 'verified' && !f.quote.trim()) {

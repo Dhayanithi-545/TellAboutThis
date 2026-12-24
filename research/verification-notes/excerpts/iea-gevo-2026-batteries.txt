@@ -1,2 +1,10 @@
 # Excerpts from iea-gevo-2026-batteries (keyword context only; full text not redistributed)
 ## "average battery size"
+and developing economies (EMDEs) other than China also continued – they represented 6% of global EV battery deployment in 2025, highlighting the increasingly global nature of road transport electrification. In 2025, the average battery size of battery electric cars remained broadly stable in the European Union and China, at close to 70 kWh and below 60 kWh, respectively. By contrast, average plug-in hybrid electric car battery sizes increased by almost 10%
+ in China, to reach more than 25 kWh, and by almost 15% in the European Union, reaching just over 20 kWh. In the United States, average battery sizes for both battery electric and plug-in hybrid electric cars grew at a similar pace of around 5%, reaching 90 kWh for battery electric cars and less than 20 kWh for plug-in hybrid electric cars. Battery industry trends B
+rio, 2025-2035 Open expand Notes Chevron down 16 CPS = Current Policies Scenario; STEPS = Stated Policies Scenario; LDV = light-duty vehicle, including cars and vans. Battery deployment is defined as the volume-weighted average battery size multiplied by vehicle sales by mode and region. China, the European Union and the United States are expected to remain the main drivers of EV battery deployment, but their combined share is set to decline over the comin
+
+## "90 kWh"
+h, and by almost 15% in the European Union, reaching just over 20 kWh. In the United States, average battery sizes for both battery electric and plug-in hybrid electric cars grew at a similar pace of around 5%, reaching 90 kWh for battery electric cars and less than 20 kWh for plug-in hybrid electric cars. Battery industry trends Battery prices continued to decrease, albeit unevenly Average battery prices declined by 8% in 2025, supported by 
+
+## "declined by 8%"

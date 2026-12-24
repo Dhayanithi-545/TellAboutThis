@@ -1,0 +1,182 @@
+{
+  "source": "World Bank World Development Indicators: Inflation, consumer prices (annual %), FP.CPI.TOTL.ZG",
+  "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
+  "api": "https://api.worldbank.org/v2/country/IND;USA;CHN;EUU;GBR;WLD/indicator/FP.CPI.TOTL.ZG?format=json&mrv=6&per_page=200",
+  "licence": "CC BY 4.0 (World Bank Open Data)",
+  "label": "verified",
+  "snapshot_date": "2026-12-24",
+  "last_updated": "2026-12-16",
+  "indicator": "FP.CPI.TOTL.ZG",
+  "series": {
+    "CHN": {
+      "name": "China",
+      "points": [
+        {
+          "year": 2020,
+          "value": 2.42
+        },
+        {
+          "year": 2021,
+          "value": 0.98
+        },
+        {
+          "year": 2022,
+          "value": 1.97
+        },
+        {
+          "year": 2023,
+          "value": 0.23
+        },
+        {
+          "year": 2024,
+          "value": 0.22
+        },
+        {
+          "year": 2025,
+          "value": 0.06
+        }
+      ]
+    },
+    "EUU": {
+      "name": "European Union",
+      "points": [
+        {
+          "year": 2020,
+          "value": 0.48
+        },
+        {
+          "year": 2021,
+          "value": 2.55
+        },
+        {
+          "year": 2022,
+          "value": 8.83
+        },
+        {
+          "year": 2023,
+          "value": 6.3
+        },
+        {
+          "year": 2024,
+          "value": 2.44
+        },
+        {
+          "year": 2025,
+          "value": 2.47
+        }
+      ]
+    },
+    "GBR": {
+      "name": "United Kingdom",
+      "points": [
+        {
+          "year": 2020,
+          "value": 0.99
+        },
+        {
+          "year": 2021,
+          "value": 2.52
+        },
+        {
+          "year": 2022,
+          "value": 7.92
+        },
+        {
+          "year": 2023,
+          "value": 6.79
+        },
+        {
+          "year": 2024,
+          "value": 3.27
+        },
+        {
+          "year": 2025,
+          "value": 3.88
+        }
+      ]
+    },
+    "IND": {
+      "name": "India",
+      "points": [
+        {
+          "year": 2020,
+          "value": 6.62
+        },
+        {
+          "year": 2021,
+          "value": 5.13
+        },
+        {
+          "year": 2022,
+          "value": 6.7
+        },
+        {
+          "year": 2023,
+          "value": 5.65
+        },
+        {
+          "year": 2024,
+          "value": 4.95
+        },
+        {
+          "year": 2025,
+          "value": 2.4
+        }
+      ]
+    },
+    "USA": {
+      "name": "United States",
+      "points": [
+        {
+          "year": 2020,
+          "value": 1.23
+        },
+        {
+          "year": 2021,
+          "value": 4.7
+        },
+        {
+          "year": 2022,
+          "value": 8
+        },
+        {
+          "year": 2023,
+          "value": 4.12
+        },
+        {
+          "year": 2024,
+          "value": 2.95
+        }
+      ]
+    },
+    "WLD": {
+      "name": "World",
+      "points": [
+        {
+          "year": 2020,
+          "value": 1.92
+        },
+        {
+          "year": 2021,
+          "value": 3.5
+        },
+        {
+          "year": 2022,
+          "value": 8.16
+        },
+        {
+          "year": 2023,
+          "value": 5.73
+        },
+        {
+          "year": 2024,
+          "value": 3.07
+        },
+        {
+          "year": 2025,
+          "value": 3.17
+        }
+      ]
+    }
+  }
+}

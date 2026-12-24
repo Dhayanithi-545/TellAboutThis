@@ -2,10 +2,10 @@
 import { defineConfig } from 'astro/config';
 import svelte from '@astrojs/svelte';
 
-// GitHub Pages project site: https://dhayanithi-545.github.io/tellaboutthis/
+// GitHub Pages project site: https://dhayanithi-545.github.io/TellAboutThis/
 export default defineConfig({
   site: 'https://dhayanithi-545.github.io',
-  base: '/tellaboutthis',
+  base: '/TellAboutThis',
   trailingSlash: 'always',
   build: { format: 'directory' },
   integrations: [svelte()],

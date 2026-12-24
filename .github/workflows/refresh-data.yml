@@ -1,0 +1,44 @@
+name: Refresh data snapshots
+
+# Weekly: refresh FX (Frankfurter), inflation (World Bank) and commodity prices
+# (World Bank Pink Sheet) into data/snapshots/, commit if anything changed.
+on:
+  schedule:
+    - cron: '17 3 * * 1' # Mondays 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: Fetch snapshots (no keys needed)
+        run: node scripts/snapshot.mjs
+      - name: Validate snapshots
+        run: node scripts/validate-data.mjs
+      - name: Commit refreshed snapshots
+        run: |
+          if git diff --quiet -- data/snapshots; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "tat-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/snapshots
+          git commit -m "Refresh data snapshots ($(date -u +%Y-%m-%d))"
+          git push
+          # pushes made with GITHUB_TOKEN do not trigger other workflows, so start the deploy explicitly
+          gh workflow run deploy.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}
