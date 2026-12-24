@@ -1,0 +1,37 @@
+{
+  "name": "tellaboutthis",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Tell About This: the Price of Everything. A source-labelled atlas of where a product's price goes.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "validate": "node scripts/validate-data.mjs",
+    "snapshot": "node scripts/snapshot.mjs",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "check": "npm run validate && npm run test && npm run build"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@astrojs/svelte": "^9.1.7",
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@fontsource-variable/instrument-sans": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "astro": "^7.5.3",
+    "d3-array": "^3.2.5",
+    "d3-interpolate": "^3.0.2",
+    "d3-sankey": "^0.12.3",
+    "d3-scale": "^4.0.3",
+    "d3-shape": "^3.2.1",
+    "minisearch": "^7.3.0",
+    "svelte": "^5.63.0",
+    "typescript": "^5.9.3",
+    "zod": "^4.6.7"
+  }
+}

@@ -1,0 +1,11 @@
+# Excerpts from bnef-2025-battery-survey (keyword context only; full text not redistributed)
+## "\$108"
+ Lithium-Ion Battery Pack Prices Fall to $108 Per Kilowatt-Hour, Despite Rising Metal Prices: BloombergNEF | BloombergNEF Skip to content Bloomberg the Company & Its Products The Company & its Products Bloomberg Terminal Demo Request Bloomberg Anywhere Remote Login
+oss Bloomberg. BNEF Pioneers Enter the world's leading climate-tech innovation competition and learn about our past winners. Learn more Contact Us Log In Search MENU PRESS RELEASE Lithium-Ion Battery Pack Prices Fall to $108 Per Kilowatt-Hour, Despite Rising Metal Prices: BloombergNEF Clean Energy Clean Transport December 9, 2025 New York, December 9, 2025 – l ithium-ion battery pack prices have dropped 8% since 2024 to a record low of $108
+
+## "BEVs\) packs"
+or stationary storage dropped to $70/kWh in 2025, 45% lower than in 2024. This is the sharpest drop across all segments, making stationary storage the lowest-priced segment for the first time. Battery electric vehicles (BEVs) packs were the cheapest in the transport segment at $99/kWh – the second year that they were below the $100/kWh threshold. Average LFP battery pack prices across all segments came in at $81/kWh while nickel manganese cobalt (
+
+## "LFP battery pack prices"
+y storage the lowest-priced segment for the first time. Battery electric vehicles (BEVs) packs were the cheapest in the transport segment at $99/kWh – the second year that they were below the $100/kWh threshold. Average LFP battery pack prices across all segments came in at $81/kWh while nickel manganese cobalt (NMC) packs were at $128/kWh. BNEF clients can find the full breakdown by chemistry, application and country here. Evelina Stoikou, the head of BNEF’s
+

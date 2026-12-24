@@ -1,0 +1,104 @@
+---
+import '../styles/global.css';
+import { url } from '../lib/url';
+interface Props { title: string; description?: string; wide?: boolean; ogType?: string }
+const { title, description = 'Where the money goes, from raw material to your hands. Every figure sourced and labelled Verified, Calculated, Illustrative or Unavailable.' } = Astro.props;
+const fullTitle = title === 'Tell About This' ? 'Tell About This · The Price of Everything' : `${title} · Tell About This`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const path = Astro.url.pathname;
+const nav = [
+  { href: url('objects'), label: 'Objects' },
+  { href: url('compare'), label: 'Compare' },
+  { href: url('drivers'), label: 'Price drivers' },
+  { href: url('methodology'), label: 'Method' },
+  { href: url('sources'), label: 'Sources' },
+];
+---
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
+    <meta name="theme-color" content="#f4efe4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#13120e" media="(prefers-color-scheme: dark)" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={new URL(url('og.png'), Astro.site)} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script is:inline>document.documentElement.classList.add('js');try{var t=localStorage.getItem('tat-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap bar">
+        <a class="brand" href={url()} aria-label="Tell About This, home">
+          <svg viewBox="0 0 40 40" aria-hidden="true" class="mark"><circle cx="20" cy="20" r="18.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 1.5v37M1.5 20h37" stroke="currentColor" stroke-width=".8" opacity=".5"/><path d="M20 20 L20 1.5 A18.5 18.5 0 0 1 36.6 12 Z" fill="var(--accent)"/></svg>
+          <span class="wordmark"><span>Tell About This</span><em>The Price of Everything</em></span>
+        </a>
+        <nav class="site" aria-label="Main">
+          <ul>
+            {nav.map((n) => <li><a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a></li>)}
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap foot">
+        <div>
+          <p class="foot-title">Tell About This</p>
+          <p class="muted small">An independent, source-labelled atlas of where a product's price goes. Stage cost breakdowns come from published research and estimates, not from a live feed; exchange rates and inflation are fetched live where possible, with dated snapshots as a fallback.</p>
+        </div>
+        <ul class="foot-links small">
+          <li><a href={url('methodology')}>Methodology</a></li>
+          <li><a href={url('sources')}>All sources</a></li>
+          <li><a href={url('changelog')}>Changelog</a></li>
+          <li><a href={url('categories')}>Product categories</a></li>
+          <li><a href={url('request')}>Request a product</a></li>
+          <li><a href="https://github.com/Dhayanithi-545/tellaboutthis/issues/new?template=correction.yml" rel="noopener">Report a correction</a></li>
+          <li><a href="https://github.com/Dhayanithi-545/tellaboutthis" rel="noopener">Source code (MIT)</a></li>
+        </ul>
+        <div class="small muted foot-legal">
+          Code MIT. Dataset CC BY 4.0, with third-party figures quoted under their own terms (see <a href={url('sources')}>Sources</a>). No tracking, no ads, no accounts.
+        </div>
+      </div>
+    </footer>
+    <script>
+      import { initReveal } from '../lib/reveal';
+      initReveal();
+    </script>
+  </body>
+</html>
+
+<style>
+  .site-header { position: sticky; top: 0; z-index: 20; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(10px) saturate(1.2); border-bottom: 1px solid var(--rule); }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 60px; flex-wrap: wrap; padding-block: .5rem; }
+  .brand { display: inline-flex; align-items: center; gap: .65rem; text-decoration: none; }
+  .mark { width: 32px; height: 32px; flex: none; transition: transform .8s var(--ease); }
+  .brand:hover .mark { transform: rotate(-90deg); }
+  .wordmark { display: grid; line-height: 1; }
+  .wordmark span { font: 600 1.06rem/1 var(--f-display); letter-spacing: -.01em; font-variation-settings: 'opsz' 48; }
+  .wordmark em { font: 400 .62rem/1.4 var(--f-mono); font-style: normal; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-3); margin-top: 3px; }
+  nav.site ul { display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; list-style: none; margin: 0; padding: 0; }
+  nav.site a { text-decoration: none; font-size: .88rem; font-weight: 500; padding: .3rem 0; border-bottom: 1.5px solid transparent; }
+  nav.site a:hover, nav.site a[aria-current='page'] { border-color: var(--accent); color: var(--ink); }
+  @media (max-width: 640px) {
+    .bar { gap: .35rem; }
+    nav.site { width: 100%; overflow-x: auto; }
+    nav.site ul { flex-wrap: nowrap; gap: 1rem; padding-bottom: .2rem; }
+    nav.site a { white-space: nowrap; font-size: .84rem; }
+  }
+  .site-footer { border-top: 2px solid var(--ink); margin-top: 0; padding-block: 3rem 4rem; background: var(--paper-2); }
+  .foot { display: grid; gap: 2rem; grid-template-columns: 1fr; }
+  @media (min-width: 800px) { .foot { grid-template-columns: 2fr 1fr; } .foot-legal { grid-column: 1 / -1; } }
+  .foot-title { font: 500 var(--step-1) var(--f-display); margin-bottom: .3rem; }
+  .foot-links { list-style: none; padding: 0; margin: 0; display: grid; gap: .35rem; }
+</style>
