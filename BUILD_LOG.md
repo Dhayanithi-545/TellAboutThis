@@ -88,18 +88,21 @@ Downgrades applied in the ledgers:
 | bb051ff | Story mode, compare, drivers, methodology, sources, changelog, request, 404 |
 | 5ffc62d | Gateway client to final contracts, 37 unit tests |
 | ba5e83d | Issue forms |
+| b62ad81 | README, LICENSE, research addendum, Playwright E2E suite |
+| f305dfb | 360 px overflow fixes; all E2E pass |
+| (this commit) | categories.json keyword map (2,627 terms incl. Hinglish and brands) in search; caveat panels; E2E for borewell motor, sintex tank, dairy milk, tesla model 3, wooden chair, brick |
 
 All pushes so far succeeded, after `git pull --rebase --autostash`. Other agents commit to the same working tree.
 
 ### Tests
-- **Unit (vitest): 37/37 pass.**
+- **Unit (vitest): 43/43 pass.**
   - Schema: good and bad fixtures, CLI exit codes, all ledgers and industry records valid, every verified figure has a URL and quote.
   - Simulator: hand-checked cases, GST re-application, spread, clamping.
   - Formulas: every computable calculated figure recomputes from its inputs.
   - Breakdowns: all 8 dossiers render all 9 stages, layer priority, GST re-scaling.
   - Search: ≥3 synonyms per dossier, unknown query lands on a group, nonsense returns none.
   - Gateway wrapped shapes and sanitisers; Frankfurter and World Bank parsers; ingredient costing.
-- **E2E (Playwright, installed Edge via `PW_CHANNEL=msedge`, against the built site).** Covers:
+- **E2E (Playwright, installed Edge via `PW_CHANNEL=msedge`, against the built site): 14/14 pass.** Covers:
   - search → dossier → labelled waterfall → slider → range updates and stays Illustrative
   - compare
   - unknown product → group with industry-average breakdown
@@ -108,11 +111,21 @@ All pushes so far succeeded, after `git pull --rebase --autostash`. Other agents
   - no third-party hosts beyond the allowed live APIs
   - 360 px no horizontal scroll on 11 pages
   - JS-disabled render
+  - six real-world queries (borewell motor, sintex tank, dairy milk, tesla model 3, wooden chair, brick) each landing on a full 9-stage breakdown
 - `npm run build`: 180 pages, clean.
+- Screenshots: mobile (390 px) and desktop (1440 px), saved outside the repo and reviewed. Polish passes made from them:
+  - stage-total share selection
+  - simulator range spread
+  - cocoa driver selection
+  - story and compare overflow
+  - single price input in the explorer
+  - smaller mobile plate
 
 ### Known limitations and remaining work
 - The gateway's `tat-facts` and `tat-price` need search/shopping keys. Without them the UI hides those parts (they return not_configured).
 - Photo identification needs the Supabase secrets in the Pages build.
 - Lighthouse was not run in CI; the budgets in the research doc are unverified.
 - Wikidata rarely has a battery capacity (P4140) for car models, so the battery calculation in the explorer usually stays Unavailable.
-- Industry averages use US PCE margins as a proxy for consumer trade margins in India.
+- Industry averages use US PCE margins as a proxy for consumer trade margins in India. Broad India industry columns are flagged as low confidence in the UI; carbon factors are US-based.
+- The home page inlines the search index (about 160 KB of HTML). A lazy-loaded index would cut that.
+- Search/AI-identify mapping uses categories.json keywords. Its Wikidata QIDs are not used (some point to the wrong sense).

@@ -45,3 +45,22 @@ describe('search', () => {
     expect(resolveQuery('', docs, ms).kind).toBe('none');
   });
 });
+
+describe('category keyword map (data/industry/categories.json)', () => {
+  const cases: [string, string][] = [
+    ['borewell motor', 'pumps-motors'],
+    ['sintex tank', 'water-tanks'],
+    ['dairy milk silk', 'chocolate-confectionery'],
+    ['brick', 'bricks-blocks'],
+    ['mixie', 'mixer-grinders'],
+  ];
+  for (const [q, g] of cases) {
+    it(`${q} → ${g}`, () => {
+      expect(groupFor(resolveQuery(q, docs, ms), ids)).toBe(g);
+    });
+  }
+  it('tesla model 3 goes to the electric-car dossier', () => {
+    const r = resolveQuery('tesla model 3', docs, ms);
+    expect(r.kind === 'dossier' ? r.target : groupFor(r, ids)).toMatch(/electric-car/);
+  });
+});

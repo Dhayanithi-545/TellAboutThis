@@ -47,6 +47,7 @@ const dossiers = OBJECTS.filter((o) => (ledgers().get(o.slug) ?? []).some((r) =>
     <Waterfall client:visible rows={bd.rows} remainder={bd.remainder} anchor={null} id="wf-cat" />
     <p class="small">Tax rule: {tax ? <><LabelBadge label={tax.label ?? 'verified'} compact /> GST {tax.gst_rate}% · <a href={tax.source.url} rel="noopener">{tax.notification ?? tax.source.title}</a>{tax.conditions ? ` (${tax.conditions})` : ''}</> : <><LabelBadge label="unavailable" compact /> No GST rate mapped to this group yet; the taxes stage is left out.</>}</p>
     {raw.notes && <p class="small muted">{raw.notes}</p>}
+    <p class="small caveat"><strong>Read with care.</strong> {(raw as { mapping?: { india_fit?: string; india_sut_industry?: string } }).mapping?.india_fit && (raw as { mapping?: { india_fit?: string } }).mapping?.india_fit !== 'exact' ? `India's tables only have a broader industry for this group (${(raw as { mapping?: { india_sut_industry?: string } }).mapping?.india_sut_industry}), so the split is low confidence. ` : ''}Shares are re-scaled to the statutory GST rate; consumer margins use US household-purchase data as a proxy; carbon factors are US-based and probably understate Indian goods.{tax?.notes ? ` GST note: ${tax.notes}` : ''}</p>
   </section>
   <section class="wrap section">
     <h2>What moves prices in this group</h2>
@@ -62,5 +63,6 @@ const dossiers = OBJECTS.filter((o) => (ledgers().get(o.slug) ?? []).some((r) =>
 <style>
   .first { border-top: 0; }
   .h { font-size: var(--step-3); }
+  .caveat { padding: .7rem .9rem; border: 1px dashed var(--amber); }
   .layers { padding: .5rem .8rem; border-left: 3px solid var(--accent); background: var(--paper-2); margin-bottom: 1.2rem; }
 </style>

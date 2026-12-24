@@ -13,8 +13,10 @@
     id?: string;
     compact?: boolean;
     title?: string;
+    /** When set, the parent owns the price (no input shown here). */
+    externalPrice?: number | null;
   }
-  let { rows, remainder, anchor = null, id = 'wf', compact = false, title }: Props = $props();
+  let { rows, remainder, anchor = null, id = 'wf', compact = false, title, externalPrice = undefined }: Props = $props();
 
   let mounted = $state(false);
   let userPrice = $state<number | null>(null);
@@ -27,8 +29,9 @@
 
   const sym = $derived(CURRENCY_SYMBOL[$currency] ?? '');
   const anchorInCur = $derived(anchor ? convert(anchor.value, anchor.currency, $currency, $fx.rates) : null);
-  const basis = $derived(userPrice && userPrice > 0 ? userPrice : 100);
-  const basisIsPrice = $derived(!!(userPrice && userPrice > 0));
+  const chosen = $derived(externalPrice !== undefined ? externalPrice : userPrice);
+  const basis = $derived(chosen && chosen > 0 ? chosen : 100);
+  const basisIsPrice = $derived(!!(chosen && chosen > 0));
 
   // cumulative layout
   const layout = $derived.by(() => {
@@ -57,7 +60,7 @@
         {#if title}{title}{:else}Where your <span class="num accent">{basisIsPrice ? fmtMoney(basis, $currency) : `${sym}100`}</span> goes{/if}
       </h3>
     </div>
-    {#if !compact}
+    {#if !compact && externalPrice === undefined}
       <div class="wf-controls no-print">
         <label class="price-input">
           <span class="small muted">Price you paid</span>

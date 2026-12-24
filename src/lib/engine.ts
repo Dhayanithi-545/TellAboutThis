@@ -74,6 +74,7 @@ export interface TaxRow {
   accessed?: string;
   checked?: string;
   label?: Label;
+  notes?: string;
 }
 
 export interface ProductShare {

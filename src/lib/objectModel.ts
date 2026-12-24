@@ -37,7 +37,7 @@ export interface MetaLike {
 export function buildDrivers(meta: MetaLike, records: FigureRecord[], bd: Breakdown): DriverSpec[] {
   const taxRow = bd.rows.find((r) => r.stage === 'taxes');
   const taxShare = taxRow?.mid ?? 0;
-  const toPreTax = (x: number) => (x / (1 - taxShare / 100));
+  const toPreTax = (x: number) => Math.min(100, x / (1 - taxShare / 100));
   const row = (s: string) => bd.rows.find((r) => r.stage === s && r.mid != null);
 
   return meta.drivers.map((d) => {

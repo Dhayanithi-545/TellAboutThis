@@ -116,3 +116,13 @@ test('core pages render with JavaScript disabled', async ({ browser }) => {
   await expect(page.getByRole('heading', { name: 'Or browse' })).toBeVisible();
   await ctx.close();
 });
+
+for (const q of ['borewell motor', 'sintex tank', 'dairy milk', 'tesla model 3', 'wooden chair', 'brick']) {
+  test(`"${q}" lands on a full breakdown`, async ({ page, context }) => {
+    await context.route(/openfoodfacts|wikidata|supabase/, (r) => r.abort());
+    await page.goto(`explore/?q=${encodeURIComponent(q)}`);
+    await expect(page.locator('#wf-x-title')).toBeVisible({ timeout: 20000 });
+    expect(await page.locator('#wf-x-title').locator('xpath=ancestor::figure').locator('li.row').count()).toBeGreaterThanOrEqual(9);
+    await expect(page.locator('#grp')).not.toHaveValue('');
+  });
+}

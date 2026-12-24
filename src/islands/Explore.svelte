@@ -246,7 +246,16 @@
         </label>
       </div>
 
-      <Waterfall rows={bd.rows} remainder={bd.remainder} anchor={waterfallAnchor} id="wf-x" />
+      <aside class="caveats small" aria-label="Caveats">
+        <strong>Read with care.</strong>
+        {#if raw && 'mapping' in raw && (raw as { mapping?: { india_fit?: string } }).mapping?.india_fit && (raw as { mapping?: { india_fit?: string } }).mapping?.india_fit !== 'exact'}
+          India's input-output tables only have a broader industry for this group ({(raw as { mapping?: { india_sut_industry?: string } }).mapping?.india_sut_industry}), so the split is low confidence.
+        {/if}
+        Industry shares are re-scaled to this product's GST rate. Consumer margins use US household-purchase data as a proxy. Carbon factors are US-based and probably understate Indian goods.
+        {#if gstRow?.notes} GST note: {gstRow.notes}{/if}
+      </aside>
+
+      <Waterfall rows={bd.rows} remainder={bd.remainder} anchor={waterfallAnchor} id="wf-x" externalPrice={anchor ? convert((anchor.low + anchor.high) / 2, anchor.currency, $currency, $fx.rates) : null} />
 
       <div class="kv">
         <div>
@@ -332,4 +341,5 @@
   .facts { list-style: none; padding: 0; margin: 0; display: grid; gap: .6rem; }
   .facts li { font-size: .9rem; border-top: 1px solid var(--rule); padding-top: .5rem; overflow-wrap: anywhere; }
   .sim-h { margin-bottom: -1rem; }
+  .caveats { padding: .7rem .9rem; border: 1px dashed var(--amber); background: color-mix(in srgb, var(--amber) 8%, transparent); }
 </style>
